@@ -5112,6 +5112,26 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "idioma/txguard@txguard-preflight",
+      "name": "txguard-preflight",
+      "description": "Pre-sign Web3 transaction simulation, EIP-712 typed-data firewalling, and token honeypot screening across 12 EVM chains and Solana before signing.",
+      "category": "security",
+      "source": {
+        "repository": "idioma/txguard",
+        "repository_url": "https://github.com/idioma/txguard",
+        "skill_path": "skills/txguard-preflight",
+        "skill_url": "https://github.com/idioma/txguard/blob/main/skills/txguard-preflight/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3bce36dcf6c62ed1a1645e8984478863f19815da",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "031d2be47128dc3f2490c1f73415030ba96cb38c"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Works with Claude Code, Codex, Cursor, and any MCP client via remote Streamable HTTP (https://txguard.aiutino-sfida.workers.dev/mcp) or HTTP REST API. Free read-only tier requires no API key or account; optional paid forensic endpoints use x402 USDC on Base ($0.005-$0.03/call) or prepaid Credit Pass keys.",
+      "notes": "Strictly read-only pre-execution screening: never requests private keys, never signs, and never broadcasts transactions. Sends submitted calldata/addresses to https://txguard.aiutino-sfida.workers.dev (Cloudflare Workers) for on-chain RPC simulation. Submitted by the maintainer (@idioma)."
     }
   ],
   "sources": [
@@ -5359,6 +5379,11 @@
       "repository": "gamedev-skills/awesome-gamedev-agent-skills",
       "repository_license": "Apache-2.0",
       "license_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "idioma/txguard",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/idioma/txguard/blob/main/LICENSE"
     }
   ]
 }

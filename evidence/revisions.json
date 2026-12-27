@@ -4900,6 +4900,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/procedural-gen"
       }
+    },
+    {
+      "skill_id": "idioma/txguard@txguard-preflight",
+      "commit": "031d2be47128dc3f2490c1f73415030ba96cb38c",
+      "manifest_blob": "3bce36dcf6c62ed1a1645e8984478863f19815da",
+      "directory_tree": "bc8eda4f1788c6859eea9eeb583f0fefe2590c3e",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "idioma/txguard",
+        "skill_path": "skills/txguard-preflight"
+      }
     }
   ]
 }
