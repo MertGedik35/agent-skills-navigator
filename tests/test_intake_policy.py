@@ -153,6 +153,18 @@ class PolicyTests(unittest.TestCase):
         self.assertEqual(plan_originals(internal + [fork], self.policy,
                                         merged_originals={110}), [])
 
+    def test_automatic_queue_prefers_longest_waiting_forks(self):
+        def row(number, created):
+            return {"number": number, "state": "open", "draft": False,
+                    "created_at": created,
+                    "base": {"ref": "main", "repo": {"full_name": REPO}},
+                    "head": {"sha": HEAD, "ref": "add-skill",
+                             "repo": {"full_name": "contributor/catalog"}}}
+        newer = row(174, "2026-12-27T20:10:52Z")
+        older = row(90, "2026-12-25T14:09:48Z")
+        planned = plan_originals([newer, older], dict(self.policy, max_prs_per_run=1))
+        self.assertEqual(planned, [{"pr": 90, "head": HEAD}])
+
     def test_disabled_revoked_and_kill_switch_fail_closed(self):
         disabled = dict(self.policy, emergency_disable=True)
         self.assertFalse(self.publication(policy=disabled)["authorized"])
@@ -202,6 +214,8 @@ class PolicyTests(unittest.TestCase):
                      GITHUB_TRIGGERING_ACTOR="MertGedik35")
         self.assertEqual(publication_context(owner), "owner")
         self.assertTrue(owner_context(owner))
+        owner_policy = dict(owner, INTAKE_POLICY_GATE="publication")
+        self.assertEqual(publication_context(owner_policy), "policy")
         contributor = dict(owner, GITHUB_ACTOR="contributor", GITHUB_TRIGGERING_ACTOR="contributor",
                            INTAKE_POLICY_GATE="publication")
         self.assertIsNone(publication_context(contributor))

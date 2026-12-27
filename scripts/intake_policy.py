@@ -255,11 +255,18 @@ def _jobs_passed(jobs, required):
     return all(isinstance(row, dict) and row.get("conclusion") == "success" for row in jobs)
 
 
+def _queue_key(pr):
+    created = pr.get("created_at")
+    stamp = created if isinstance(created, str) else ""
+    number = pr["number"] if type(pr.get("number")) is int else 0
+    return (stamp, number)
+
+
 def plan_originals(rows, policy, *, merged_originals=()):
     if not policy_active(policy, gate="intake") and not policy_active(policy, gate="publication"):
         return []
-    chosen = []
     blocked = set(merged_originals) | set(policy["revoked_prs"])
+    eligible = []
     for pr in rows:
         if not eligible_original(pr) or pr["number"] in blocked:
             continue
@@ -269,6 +276,10 @@ def plan_originals(rows, policy, *, merged_originals=()):
         head_repo = pr["head"]["repo"]["full_name"]
         if head_repo.casefold() == REPO.casefold():
             continue
+        eligible.append(pr)
+    eligible.sort(key=_queue_key)
+    chosen = []
+    for pr in eligible:
         chosen.append({"pr": pr["number"], "head": checked_sha(pr["head"]["sha"])})
         if len(chosen) >= policy["max_prs_per_run"]:
             break
@@ -312,6 +323,10 @@ def owner_context(env):
 
 
 def publication_context(env):
+    # Policy jobs set INTAKE_POLICY_GATE even when the owner dispatches the
+    # standing-policy workflow. That dispatch must stay on the policy gate.
+    if env.get("INTAKE_POLICY_GATE") == "publication" and policy_publication_context(env):
+        return "policy"
     if owner_context(env):
         return "owner"
     if policy_publication_context(env):
