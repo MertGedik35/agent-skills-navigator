@@ -5017,6 +5017,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "name": "game-visuals",
+      "description": "Turn everyday look requests into lighting, materials, particles and rendering choices for a target device.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-visuals",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-visuals/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [

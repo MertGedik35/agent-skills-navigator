@@ -4840,6 +4840,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/game-ui-ux"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
+      "directory_tree": "46730420efa3784d3613fddd89a37222bd42a59b",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-visuals"
+      }
     }
   ]
 }
