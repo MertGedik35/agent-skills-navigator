@@ -23,7 +23,7 @@ def summarize(inspection, bundle):
         "skills": len(reviews),
         "files": sum(len(r["inventory"]) for r in reviews),
         "license_candidates": sum(len(r["licenses"]["candidates"]) for r in reviews),
-        "static_signals": sum(len(f["signals"]) for r in reviews for f in r["static"]["files"]),
+        "static_signals": sum(len(f.get("signals") or []) for r in reviews for f in r["static"]["files"]),
         "requirement_signals": sum(len(r["requirements"]["signals"]) for r in reviews),
         "warnings": len(report.get("warnings", [])),
         "generated_files": len(bundle["files"]),

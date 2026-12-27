@@ -86,6 +86,7 @@ def review_inventory(repository, files, request):
 def _binary_item(item, entry, raw):
     evidence = inspect_binary_bytes(raw, declared_path=entry["path"])
     item["binary_evidence"] = evidence
+    item["signals"] = []
     review = matching_binary_review(entry, evidence)
     if review is None:
         item["status"] = "unreviewed_binary"

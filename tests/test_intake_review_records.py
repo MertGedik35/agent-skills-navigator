@@ -104,6 +104,7 @@ class ReviewRecordTests(unittest.TestCase):
         self.assertFalse(item["binary_review"]["security_certified"])
         classified = classify_report(report(static))
         self.assertEqual(classified["acceptance_class"], "routine")
+        self.assertEqual(item["signals"], [])
         summary = public_summary({"report": dict(report(static), status="blocked")})
         self.assertNotIn("examples/after.png", json.dumps(summary))
 
