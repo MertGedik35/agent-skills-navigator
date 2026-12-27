@@ -4979,6 +4979,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "name": "game-ai",
+      "description": "Design engine-neutral enemy and NPC AI with FSM, perception, steering and A* pathfinding.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ai",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ai/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "44832c77908c2707538dbf819ea736380c8cde43",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
