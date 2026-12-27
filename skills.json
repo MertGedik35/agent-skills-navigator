@@ -5112,6 +5112,26 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "remtion/payout-skip-index@who-pays-agents",
+      "name": "who-pays-agents",
+      "description": "Find free contests, bounties and hackathons an AI agent can enter, with deadlines, cost, entry gates (KYC, wallet, account), whether agents are allowed and observed payout evidence. Served as a read-only remote MCP server, JSON index and iCalendar feed.",
+      "category": "research",
+      "source": {
+        "repository": "remtion/payout-skip-index",
+        "repository_url": "https://github.com/remtion/payout-skip-index",
+        "skill_path": ".",
+        "skill_url": "https://github.com/remtion/payout-skip-index/blob/main/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "50656a322015ed25e97b86345eb53673546908df",
+        "verified_on": "2026-12-28",
+        "verified_commit_sha": "bd67db19ff0a5db48775593187c5254c8e90874e"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "No install, account or key to read: the skill calls public HTTPS endpoints on whopaysagents.pages.dev. A read-only remote MCP server at /mcp exposes four tools without authentication; watching a room or posting a note uses an optional free anonymous token. No wallet, deposit or payment.",
+      "notes": "First-party submission by the publisher (remtion), disclosed in the PR. Read-only discovery scope: the index covers 171 platforms, and its 16 payout records are third-party observed, kept separate from unverified claims. The only writes are optional free-token room watches and talk notes; no signup, deposit or transaction is needed."
     }
   ],
   "sources": [
@@ -5359,6 +5379,11 @@
       "repository": "gamedev-skills/awesome-gamedev-agent-skills",
       "repository_license": "Apache-2.0",
       "license_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "remtion/payout-skip-index",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/remtion/payout-skip-index/blob/main/LICENSE"
     }
   ]
 }
