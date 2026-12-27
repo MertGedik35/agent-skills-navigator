@@ -5055,6 +5055,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@level-design",
+      "name": "level-design",
+      "description": "Plan game levels with measured player metrics, gating, pacing and soft-lock checks.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/level-design",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/level-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e4745cd634006c4bb4759273ce33992054839b03",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "17a4cabc13fe0df8838ab118ca278dc053926703"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
