@@ -2,6 +2,8 @@
 import argparse
 import hashlib
 import json
+import os
+import stat
 from pathlib import Path
 
 MAX_INSPECT_BYTES = 256 * 1024
@@ -181,11 +183,27 @@ def budget_evidence(size, limit):
     }
 
 
+def _incomplete_file_evidence(status, size, limit):
+    if status not in {"size_changed", "truncated_read"}:
+        raise ValueError("Incomplete file evidence requires a fail-closed status")
+    return {
+        "schema_version": "1.0.0",
+        "size": size,
+        "limit": limit,
+        "inspection_status": status,
+        "runtime_verified": False,
+        "publication_authorized": False,
+        "acceptance_effect": "none",
+    }
+
+
 def inspect_binary_bytes(raw, *, declared_path=None):
     """Return public-safe structural evidence for untrusted bytes."""
     if not isinstance(raw, (bytes, bytearray)):
         raise ValueError("Binary inspection requires bytes")
     raw = bytes(raw)
+    if len(raw) > MAX_INSPECT_BYTES:
+        return budget_evidence(len(raw), MAX_INSPECT_BYTES)
     result = {
         "schema_version": "1.0.0",
         "sha256": hashlib.sha256(raw).hexdigest(),
@@ -201,9 +219,6 @@ def inspect_binary_bytes(raw, *, declared_path=None):
         "publication_authorized": False,
         "acceptance_effect": "none",
     }
-    if len(raw) > MAX_INSPECT_BYTES:
-        result["inspection_status"] = "over_budget"
-        return result
     if not raw:
         return result
     detected, parser = detect_type(raw)
@@ -224,14 +239,51 @@ def inspect_binary_bytes(raw, *, declared_path=None):
     return result
 
 
+def _regular_file_size(path):
+    info = Path(path).stat()
+    if not stat.S_ISREG(info.st_mode):
+        raise ValueError("Binary inspection requires a regular file")
+    if type(info.st_size) is not int or info.st_size < 0:
+        raise ValueError("Binary inspection requires a bounded file size")
+    return info.st_size
+
+
+def _read_regular_file(path, max_bytes):
+    with Path(path).open("rb") as handle:
+        before = os.fstat(handle.fileno())
+        if not stat.S_ISREG(before.st_mode):
+            raise ValueError("Binary inspection requires a regular file")
+        raw = handle.read(max_bytes + 1)
+        after = os.fstat(handle.fileno())
+    if not isinstance(raw, (bytes, bytearray)):
+        raise ValueError("Binary inspection requires bytes")
+    return before.st_size, bytes(raw), after.st_size
+
+
+def inspect_binary_file(path, *, declared_path=None, limit=MAX_INSPECT_BYTES):
+    """Inspect a local file without loading unbounded content into memory."""
+    if type(limit) is not int or limit < 0:
+        raise ValueError("Binary inspection requires a bounded size limit")
+    path = Path(path)
+    size = _regular_file_size(path)
+    if size > limit:
+        return budget_evidence(size, limit)
+    opened_size, raw, after_size = _read_regular_file(path, limit)
+    if opened_size != size or after_size != size:
+        return _incomplete_file_evidence("size_changed", size, limit)
+    if len(raw) != size:
+        return _incomplete_file_evidence("truncated_read", size, limit)
+    return inspect_binary_bytes(raw, declared_path=declared_path)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("path", type=Path)
     parser.add_argument("--declared-path")
     args = parser.parse_args()
-    raw = args.path.read_bytes()
-    print(json.dumps(inspect_binary_bytes(raw, declared_path=args.declared_path or args.path.name),
-                     sort_keys=True))
+    evidence = inspect_binary_file(
+        args.path, declared_path=args.declared_path or args.path.name)
+    print(json.dumps(evidence, sort_keys=True))
 
 
 if __name__ == "__main__":

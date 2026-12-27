@@ -10,11 +10,11 @@ Trusted intake currently fails closed when a skill inventory contains a non-UTF-
 - content magic type (`png`, `jpeg`, `gif`, `webp`, `pe`, `elf`, `macho` or `unknown`)
 - optional image header dimensions when a bounded parser succeeds
 - declared filename extension as an untrusted hint, plus whether that hint matches the magic type
-- inspection status: `header_parsed`, `magic_recognized`, `truncated_header`, `unknown_type`, `empty` or `over_budget`
+- inspection status: `header_parsed`, `magic_recognized`, `truncated_header`, `unknown_type`, `empty`, `over_budget`, `size_changed` or `truncated_read`
 
 The inspector never executes the blob, never trusts the file extension as the type, and never treats a recognized image header as a safety certification. `publication_authorized` stays false and `acceptance_effect` stays `none`.
 
-Oversized inventory entries are not fetched. Intake records size and the applicable limit only.
+Oversized inventory entries are not fetched. Intake records size and the applicable limit only. Local file inspection checks size before reading content, never loads unbounded input, and omits SHA-256 when the complete bounded bytes were not read.
 
 ## Current real-world cases
 
@@ -33,4 +33,4 @@ Changing `unreviewed_binary` or `unreviewed_budget` from fail-closed blockers in
 python -m scripts.intake_binary_evidence PATH --declared-path examples/after.png
 ```
 
-The command reads a local file and prints structural evidence. It does not fetch upstream content.
+The command stats a local regular file, returns over-budget evidence without reading oversized content, and prints structural evidence only after a complete bounded read. It does not fetch upstream content.

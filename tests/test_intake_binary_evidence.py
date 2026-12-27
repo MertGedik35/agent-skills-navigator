@@ -2,10 +2,18 @@
 import base64
 import hashlib
 import json
+import tempfile
 import unittest
+from pathlib import Path
+from unittest import mock
 
 from scripts.intake_acceptance import classify_report
-from scripts.intake_binary_evidence import budget_evidence, inspect_binary_bytes
+from scripts.intake_binary_evidence import (
+    MAX_INSPECT_BYTES,
+    budget_evidence,
+    inspect_binary_bytes,
+    inspect_binary_file,
+)
 from scripts.intake_review import review_inventory
 from scripts.intake_summary import public_summary
 
@@ -79,10 +87,12 @@ class BinaryEvidenceTests(unittest.TestCase):
         raw = PNG_1X1 + b"\x00" * (256 * 1024)
         evidence = inspect_binary_bytes(raw, declared_path="huge.png")
         self.assertEqual(evidence["inspection_status"], "over_budget")
-        self.assertIsNone(evidence["header"])
+        self.assertNotIn("sha256", evidence)
+        self.assertNotIn("header", evidence)
         budget = budget_evidence(300304, 256 * 1024)
         self.assertEqual(budget["inspection_status"], "over_budget")
         self.assertEqual(budget["acceptance_effect"], "none")
+        self.assertNotIn("sha256", budget)
 
     def test_intake_attaches_evidence_and_stays_blocked(self):
         static = reviewed(PNG_1X1)
@@ -125,6 +135,71 @@ class BinaryEvidenceTests(unittest.TestCase):
         self.assertEqual(item["binary_evidence"]["inspection_status"], "over_budget")
         self.assertEqual(item["binary_evidence"]["size"], 300304)
         self.assertFalse(item["binary_evidence"]["publication_authorized"])
+
+
+class BinaryFileInspectionTests(unittest.TestCase):
+    def test_zero_length_file_is_empty_after_complete_read(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "empty.bin"
+            path.write_bytes(b"")
+            evidence = inspect_binary_file(path, declared_path="empty.bin")
+        self.assertEqual(evidence["inspection_status"], "empty")
+        self.assertEqual(evidence["size"], 0)
+        self.assertEqual(evidence["sha256"], hashlib.sha256(b"").hexdigest())
+        self.assertEqual(evidence["acceptance_effect"], "none")
+        self.assertFalse(evidence["publication_authorized"])
+
+    def test_sparse_over_budget_file_is_not_loaded_or_hashed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sparse.bin"
+            with path.open("wb") as handle:
+                handle.truncate(128 * 1024 * 1024)
+            with mock.patch.object(Path, "read_bytes", side_effect=AssertionError("unbounded read")):
+                with mock.patch(
+                    "scripts.intake_binary_evidence._read_regular_file",
+                    side_effect=AssertionError("oversized files must not be read"),
+                ):
+                    evidence = inspect_binary_file(path, declared_path="sparse.bin")
+        self.assertEqual(evidence["inspection_status"], "over_budget")
+        self.assertEqual(evidence["size"], 128 * 1024 * 1024)
+        self.assertEqual(evidence["limit"], MAX_INSPECT_BYTES)
+        self.assertNotIn("sha256", evidence)
+        self.assertEqual(evidence["acceptance_effect"], "none")
+
+    def test_truncated_local_read_does_not_claim_full_content_hash(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sample.bin"
+            path.write_bytes(PNG_1X1)
+            with mock.patch(
+                "scripts.intake_binary_evidence._read_regular_file",
+                return_value=(len(PNG_1X1), PNG_1X1[:8], len(PNG_1X1)),
+            ):
+                evidence = inspect_binary_file(path, declared_path="sample.bin")
+        self.assertEqual(evidence["inspection_status"], "truncated_read")
+        self.assertNotIn("sha256", evidence)
+        self.assertEqual(evidence["acceptance_effect"], "none")
+
+    def test_size_change_during_inspection_fails_closed(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "sample.bin"
+            path.write_bytes(PNG_1X1)
+            with mock.patch(
+                "scripts.intake_binary_evidence._read_regular_file",
+                return_value=(len(PNG_1X1) + 1, PNG_1X1, len(PNG_1X1) + 1),
+            ):
+                evidence = inspect_binary_file(path, declared_path="sample.bin")
+        self.assertEqual(evidence["inspection_status"], "size_changed")
+        self.assertNotIn("sha256", evidence)
+        self.assertFalse(evidence["publication_authorized"])
+
+    def test_in_budget_file_hashes_only_after_complete_bounded_read(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "after.png"
+            path.write_bytes(PNG_1X1)
+            evidence = inspect_binary_file(path, declared_path="examples/after.png")
+        self.assertEqual(evidence["detected_type"], "png")
+        self.assertEqual(evidence["sha256"], hashlib.sha256(PNG_1X1).hexdigest())
+        self.assertEqual(evidence["inspection_status"], "header_parsed")
 
 
 if __name__ == "__main__":
