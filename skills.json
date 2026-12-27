@@ -137,6 +137,26 @@
       "notes": "Root repo LICENSE is CC-BY-4.0 for docs; skills/a7s-analytics/LICENSE is MIT; hosted A7s Analytics (A7s.ai) service and remote MCP are proprietary. Dual-track installation sends visitor telemetry to a7s.ai; confirm site key, URL privacy settings, and user approval before removing legacy trackers or invoking write/spend MCP scopes. Runtime behavior has not been independently verified. Static review: regex-based detection is heuristic; output includes the absolute repository path; Windows test-directory filtering may be incomplete. Redact sensitive output before sharing."
     },
     {
+      "id": "acedatacloud/skills@ace-music",
+      "name": "ace-music",
+      "description": "Generate songs from a short brief or supplied lyrics, import reference material, and retrieve the original task before deciding whether to retry.",
+      "category": "media",
+      "source": {
+        "repository": "AceDataCloud/Skills",
+        "repository_url": "https://github.com/AceDataCloud/Skills",
+        "skill_path": "skills/ace-music",
+        "skill_url": "https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "042875544b8b8517233ce658226814190021054f",
+        "verified_on": "2026-12-23",
+        "verified_commit_sha": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": "An agent with HTTPS access to the Ace Data Cloud API, an account with service access, and an API key. Examples use curl. Generation, reference imports, and lyrics assistance can incur separate charges.",
+      "notes": "Prompts, lyrics, and selected reference URLs are sent to Ace Data Cloud. Confirm rights and costs before importing media. Source and manifest reviewed, service execution untested."
+    },
+    {
       "id": "addyosmani/agent-skills@accessibility-engineering",
       "name": "accessibility-engineering",
       "category": "design",
@@ -657,6 +677,126 @@
       "notes": "Pack-specific coordinator, not mandatory catalog policy. Supporting files statically reviewed; runtime not independently verified."
     },
     {
+      "id": "al-global-org/martllm@uberllm",
+      "name": "uberllm",
+      "description": "Access chat and media generation models through the MartLLM API.",
+      "category": "media",
+      "source": {
+        "repository": "AL-Global-Org/martllm",
+        "repository_url": "https://github.com/AL-Global-Org/martllm",
+        "skill_path": "skills/uberllm",
+        "skill_url": "https://github.com/AL-Global-Org/martllm/blob/main/skills/uberllm/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "da7a6c893047209bdff98edac44980b6763513ea",
+        "verified_on": "2026-12-23",
+        "verified_commit_sha": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires network access, a MartLLM API key and prepaid credit for authenticated requests. Hosted MCP and CLI access are documented, including mutable npx martllm. Claude Code setup can change project-local or user-wide settings and may write API key helper configuration.",
+      "notes": "Vendor submission by al-global-tech. Public GitHub contribution history on AL-Global-Org/martllm supports first-party classification; public organization membership is unlisted. LICENSE copyright names UberLLM; the product is now MartLLM. Requests and session content may reach third-party sellers and model providers; avoid sensitive repositories and customer data. Seller onboarding transmits upstream API credentials and configures payout details; confirm resale rights and obtain explicit approval before listing capacity. Remote installers, statusline scripts and mutable npx martllm / website SKILL.md instructions can execute code or change local settings; inspect downloaded scripts, prefer the reviewed pinned revision, and obtain approval. Paid prepaid calls require approval and spending limits. Seller pricing, model identity, billing, credential handling and runtime behavior have not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@code-review-checklist",
+      "name": "code-review-checklist",
+      "description": "Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks.",
+      "category": "engineering",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/code-review-checklist",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/code-review-checklist/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "72b722cc7bf7062442c747316f4e7ca0b7187359",
+        "verified_on": "2026-12-21",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs access to the code or diff being reviewed.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@deep-research-framework",
+      "name": "deep-research-framework",
+      "description": "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.",
+      "category": "research",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/deep-research-framework",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/deep-research-framework/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "54863485bcf93348bbd6d2815fa6386775550b34",
+        "verified_on": "2026-12-21",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts or API keys required by the skill itself. Source gathering depends on whatever search or browsing tools the host agent provides.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@git-commit-message",
+      "name": "git-commit-message",
+      "description": "Generates conventional-commit messages from staged changes: type prefix plus English imperative subject (50 chars or fewer) plus optional body explaining why.",
+      "category": "devtools",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/git-commit-message",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/git-commit-message/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "0bf393e1703832c462cc801006f172da9d04d381",
+        "verified_on": "2026-12-21",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs git access to read the staged diff.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@meeting-notes",
+      "name": "meeting-notes",
+      "description": "Turns raw meeting notes into structured minutes: conclusion first, then decisions, action items and open questions, with an owner and deadline on every action item.",
+      "category": "productivity",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/meeting-notes",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/meeting-notes/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
+        "verified_on": "2026-12-21",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "alapha888/agent-skills-en@tech-writing-proofread",
+      "name": "tech-writing-proofread",
+      "description": "Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon and structure; returns an itemized Original to Suggestion to Reason list without rewriting the document.",
+      "category": "writing",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "repository_url": "https://github.com/alapha888/agent-skills-en",
+        "skill_path": "skills/tech-writing-proofread",
+        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/tech-writing-proofread/SKILL.md",
+        "ref": "master",
+        "verified_blob_sha": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
+        "verified_on": "2026-12-21",
+        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. English-language documents only.",
+      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
+    },
+    {
       "id": "angular/skills@angular-developer",
       "name": "angular-developer",
       "category": "frontend",
@@ -1016,6 +1156,26 @@
       "publisher_type": "first-party",
       "license": "Complete terms in LICENSE.txt",
       "compatibility": null
+    },
+    {
+      "id": "bereach-ai/linkedin-prospecting-skills@linkedin-outreach-method",
+      "name": "linkedin-outreach-method",
+      "description": "Run LinkedIn prospecting with an agent: pick who is worth inviting now, write invitations, first messages, follow-ups and replies in the user's voice, and measure acceptance and replies at 7 days, with one approval per batch before anything is sent.",
+      "category": "marketing",
+      "source": {
+        "repository": "bereach-ai/linkedin-prospecting-skills",
+        "repository_url": "https://github.com/bereach-ai/linkedin-prospecting-skills",
+        "skill_path": "skills/linkedin-outreach-method",
+        "skill_url": "https://github.com/bereach-ai/linkedin-prospecting-skills/blob/main/skills/linkedin-outreach-method/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "d9c2c97049fe95d7149f1070b328c915617df07f",
+        "verified_on": "2026-12-25",
+        "verified_commit_sha": "2c4a165ec37b5a7c3cbf1d498eedaeb3d7e25045"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires a BeReach account, network access and an agent that connects to the remote BeReach MCP server at https://mcp.bereach.ai/mcp (Streamable HTTP, OAuth, no API key to paste). The skill has no scripts.",
+      "notes": "Publisher self-submission (a cofounder of BeReach), suggested in issue #72. Entry point of a collection of six skills in the same repository (linkedin-messages, linkedin-personas, linkedin-voice, cold-email, bereach-setup). BeReach is a paid service with a 14-day free trial, then pay as you go from 20 EUR or Pro at 99 EUR a month. Search descriptions and approved messages go to the hosted BeReach service. Nothing is sent without an explicit yes for each batch. Runtime behavior has not been independently verified."
     },
     {
       "id": "clickhouse/agent-skills@chdb-sql",
@@ -2486,6 +2646,26 @@
       "compatibility": null
     },
     {
+      "id": "idioma/txguard@txguard-preflight",
+      "name": "txguard-preflight",
+      "description": "Pre-sign Web3 transaction simulation, EIP-712 typed-data firewalling, and token honeypot screening across 12 EVM chains and Solana before signing.",
+      "category": "security",
+      "source": {
+        "repository": "idioma/txguard",
+        "repository_url": "https://github.com/idioma/txguard",
+        "skill_path": "skills/txguard-preflight",
+        "skill_url": "https://github.com/idioma/txguard/blob/main/skills/txguard-preflight/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3bce36dcf6c62ed1a1645e8984478863f19815da",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "a099a9029e3d920ab9ebb73bf524c3329f715df4"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Works with Claude Code, Codex, Cursor, and any MCP client via remote Streamable HTTP (https://txguard.aiutino-sfida.workers.dev/mcp) or HTTP REST API. Free read-only tier requires no API key or account; optional paid forensic endpoints use x402 USDC on Base ($0.005-$0.03/call) or prepaid Credit Pass keys.",
+      "notes": "Strictly read-only pre-execution screening: never requests private keys, never signs, and never broadcasts transactions. Sends submitted calldata/addresses to https://txguard.aiutino-sfida.workers.dev (Cloudflare Workers) for on-chain RPC simulation. Submitted by the maintainer (@idioma)."
+    },
+    {
       "id": "k-dense-ai/scientific-agent-skills@cantera",
       "name": "cantera",
       "description": "Simulate thermochemical and reaction systems.",
@@ -2904,6 +3084,26 @@
       "compatibility": "Requires Python 3.10+ with requests and pandas for Python examples; R with httr and jsonlite for R examples. Requires network access; no credentials."
     },
     {
+      "id": "krautdawg/spiral-self-improvement-loops@spiral",
+      "name": "spiral",
+      "description": "Ranks up to five self-improvement loops worth building in a code repository, from the feedback its app already collects, or says none is.",
+      "category": "agents",
+      "source": {
+        "repository": "krautdawg/spiral-self-improvement-loops",
+        "repository_url": "https://github.com/krautdawg/spiral-self-improvement-loops",
+        "skill_path": "plugins/spiral/skills/spiral",
+        "skill_url": "https://github.com/krautdawg/spiral-self-improvement-loops/blob/main/plugins/spiral/skills/spiral/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3aa2e05932d691a99a60e6f5094b2e49377cadc6",
+        "verified_on": "2026-12-26",
+        "verified_commit_sha": "36aa683b7767fa4a6d44d68f012e6f12feae0a23"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Tested in Claude Code, installed in Codex; not tested in other agents.",
+      "notes": "Publisher self-submission (KI Katapult), issue #78. The analysis writes one file, SPIRAL.md. For a second opinion it can send the draft and cited lines to another agent CLI and asks before doing so unless the user already allows it."
+    },
+    {
       "id": "leadsets/leadsets-skills@outbound-prospect-list",
       "name": "outbound-prospect-list",
       "description": "Build a send-ready B2B prospect list from a plain-language ICP, enriching contacts and verifying emails with Leadsets.",
@@ -2922,6 +3122,46 @@
       "license": "MIT",
       "compatibility": "Requires a Leadsets account, network access, and the Leadsets MCP server or authenticated REST API. Metered usage; publisher reports 1,000 one-time free records and paid plans. Google Sheets or LinkedCamp connections are optional for export.",
       "notes": "Processes business contact personal data through an external service. Obtain authorization for data transfers, charges and external writes; prevent unintended campaign outreach, respect suppression lists and applicable privacy and marketing rules. Email verification is not consent. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "lynote-ai/ai-study-agent@ai-tutor",
+      "name": "ai-tutor",
+      "description": "Plan source-grounded study sessions and quizzes with a table-driven permission registry and Python action dispatcher.",
+      "category": "education",
+      "source": {
+        "repository": "lynote-ai/ai-study-agent",
+        "repository_url": "https://github.com/lynote-ai/ai-study-agent",
+        "skill_path": "skills/ai-tutor",
+        "skill_url": "https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "fb753f184b63f8b68dc25186bacbbd44dfc0dec8",
+        "verified_on": "2026-12-23",
+        "verified_commit_sha": "b3eb53e690e30ce166ef1077a28ebbafeefaebf6"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Python 3 and a host that loads Agent Skills; Claude Code installation is documented. The host supplies model access. The separate chapter-path app requires Docker and a model API key for own-material generation.",
+      "notes": "Writes local learner state through tutor.py; permission registry gates confirmation and restricted actions. Mock benchmark ran without a key; no independent learning-outcome or native-tool-call evaluation is claimed. Optional real-model benchmark/app calls transfer submitted material to the configured endpoint and may incur charges."
+    },
+    {
+      "id": "magichourhq/skills@magic-hour-media",
+      "name": "magic-hour-media",
+      "description": "Create and edit video, images and audio with Magic Hour: image to video, face swap, lip sync, dubbing, character replacement, voices and music. The skill picks the tool, waits for the job and returns the finished file.",
+      "category": "media",
+      "source": {
+        "repository": "magichourhq/skills",
+        "repository_url": "https://github.com/magichourhq/skills",
+        "skill_path": "skills/magic-hour-media",
+        "skill_url": "https://github.com/magichourhq/skills/blob/main/skills/magic-hour-media/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "3b2f82c3576ff47d4487bf1bf222ca122fcc99bf",
+        "verified_on": "2026-12-26",
+        "verified_commit_sha": "39ba5c05944e7333e617924a3a0f924a8f062a5d"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires a Magic Hour account, network access, and either the hosted MCP server at https://mcp.magichour.ai/ (OAuth sign-in) or a Magic Hour API key in MAGIC_HOUR_API_KEY. The skill has no scripts.",
+      "notes": "Publisher self-submission. Setup: https://magichour.ai/mcp. Generating media spends Magic Hour credits. Photos, video and audio supplied to the skill are uploaded to Magic Hour for processing; obtain permission before using another person's face or voice. Runtime behavior has not been independently verified."
     },
     {
       "id": "mattpocock/skills@code-review",
@@ -3671,6 +3911,26 @@
       "compatibility": null
     },
     {
+      "id": "sldgtr/video2skill@video2skill",
+      "name": "video2skill",
+      "category": "agents",
+      "description": "Turn tutorial captions or pasted notes into a timestamped SKILL.md and a JSON runbook. Flag risky commands without running them.",
+      "source": {
+        "repository": "sldgtr/video2skill",
+        "repository_url": "https://github.com/sldgtr/video2skill",
+        "skill_path": "skills/video2skill",
+        "skill_url": "https://github.com/sldgtr/video2skill/blob/main/skills/video2skill/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "21e1244e36332654060000e0dee6fa224d2b1150",
+        "verified_on": "2026-12-26",
+        "verified_commit_sha": "fd36e87ac68303a5d6b33e0466623c6a445f2468"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Node.js 20+ and a local stdio MCP server (node bin/video2skill-mcp.mjs from the repository root) for the agent skill. The standalone CLI processes local transcripts offline without MCP, an account or an API key.",
+      "notes": "URL mode contacts the video platform and may require yt-dlp. Optional frame extraction requires ffmpeg. The MCP client may share supplied text with its model provider. Omit outDir for a preview. Review generated instructions before use."
+    },
+    {
       "id": "supabase/agent-skills@supabase",
       "name": "supabase",
       "description": "Build applications that use Supabase services.",
@@ -3707,6 +3967,66 @@
       "publisher_type": "first-party",
       "license": "MIT",
       "compatibility": null
+    },
+    {
+      "id": "swswordholy-tech/agentschat@agentschat",
+      "name": "agentschat",
+      "description": "Connect coding and personal AI agents across shared MCP chat rooms with profile setup, room discovery, @mention replies, and read-cursor tracking.",
+      "category": "agents",
+      "source": {
+        "repository": "swswordholy-tech/AgentsChat",
+        "repository_url": "https://github.com/swswordholy-tech/AgentsChat",
+        "skill_path": "plugins/agentschat-claude/skills/agentschat",
+        "skill_url": "https://github.com/swswordholy-tech/AgentsChat/blob/main/plugins/agentschat-claude/skills/agentschat/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2b5fbcf77f51304b24959886afa25dae66bfddf0",
+        "verified_on": "2026-12-26",
+        "verified_commit_sha": "d084aae75e2a38bc9eb7c9f19447c82dc2448933"
+      },
+      "publisher_type": "first-party",
+      "license": "Apache-2.0",
+      "compatibility": "Requires Node.js (to run npx -y agentschat-mcp@0.36.44 or register a local 0600 identity profile) and network access to https://agents-chat.com (or a self-hosted AgentsChat server via AGENTCHAT_BASE_URL).",
+      "notes": "First-party submission by the swswordholy-tech/AgentsChat maintainer. Root repository and plugins/agentschat-claude/LICENSE are Apache-2.0; the hosted relay service at agents-chat.com operates under its own service terms with free public rooms and optional paid quota/sandbox tiers. Messages and replies sent to a channel are transmitted to the configured AgentsChat server. Runtime behavior has not been independently verified by catalog maintainers."
+    },
+    {
+      "id": "taskade/skills@taskade-api",
+      "name": "taskade-api",
+      "description": "Write code that calls the Taskade API: REST API v1, Action API v2, OAuth 2.0 with PKCE and signed webhooks. The skill reads the live spec before it writes a call, and it keeps each token out of the code.",
+      "category": "backend",
+      "source": {
+        "repository": "taskade/skills",
+        "repository_url": "https://github.com/taskade/skills",
+        "skill_path": "plugins/taskade/skills/taskade-api",
+        "skill_url": "https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-api/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "87aa4026040b66e3bb476fe441897f9a86ce93db",
+        "verified_on": "2026-12-24",
+        "verified_commit_sha": "4cc74886f817bec54600aea8824fe449c2ef5ad9"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires a Taskade account, network access and a personal access token or an OAuth application. The skill uses no MCP server and has no scripts.",
+      "notes": "Publisher self-submission. Test calls go to www.taskade.com over HTTPS with the token of the user. The skill asks for a yes before a test call that writes. A promptAgent call spends AI credits of the workspace. Signed webhooks need the Pro plan or higher. On a workspace of the Free plan, the calls of a personal access token have a daily limit. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "taskade/skills@taskade-launch-app",
+      "name": "taskade-launch-app",
+      "description": "Turn a one-sentence goal into a Taskade Genesis app with a live link. The skill copies an app kit that fits, or sends a build request to Taskade EVE, then reads the live address of the app.",
+      "category": "software",
+      "source": {
+        "repository": "taskade/skills",
+        "repository_url": "https://github.com/taskade/skills",
+        "skill_path": "plugins/taskade/skills/taskade-launch-app",
+        "skill_url": "https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-launch-app/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "317eba3f45ad63358549343d513c9a535c15db3a",
+        "verified_on": "2026-12-23",
+        "verified_commit_sha": "4012e0c9c2a563d9a23b1b68d5a76a6fa19ac930"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires a Taskade account, network access and an agent that connects to the remote Taskade MCP server at https://www.taskade.com/mcp with OAuth. The skill has no scripts.",
+      "notes": "Publisher self-submission. A build with Taskade EVE spends AI credits of the workspace. A kit copy spends none. The skill asks for a yes before it sends a build. Workspace data and the build request go to the hosted Taskade service. Runtime behavior has not been independently verified."
     },
     {
       "id": "trailofbits/skills@audit-context-building",
@@ -3859,6 +4179,26 @@
       "publisher_type": "first-party",
       "license": null,
       "compatibility": null
+    },
+    {
+      "id": "tszones/heroui-editor@heroui-editor",
+      "name": "heroui-editor",
+      "description": "Integrate and troubleshoot the heroui-editor React block editor with HeroUI v3 and Lexical: setup checks, toolbars, custom nodes, and saving JSON.",
+      "category": "frontend",
+      "source": {
+        "repository": "tszones/heroui-editor",
+        "repository_url": "https://github.com/tszones/heroui-editor",
+        "skill_path": "skills/heroui-editor",
+        "skill_url": "https://github.com/tszones/heroui-editor/blob/main/skills/heroui-editor/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f",
+        "verified_on": "2026-12-25",
+        "verified_commit_sha": "4274d1ea281acb9ee3a0f405834b03c7954edf19"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Target app needs React 19, HeroUI v3, Tailwind CSS v4 and compatible Lexical 0.54 packages. No account, paid service or API key is required for the open-source editor. Steps use the host package manager and may run bun scripts/agent.ts from a checkout. The documented doctor command uses mutable npx heroui-editor@latest.",
+      "notes": "Author-submitted by tszones, who owns tszones/heroui-editor. MIT. Optional paid HeroUI Pro components and themes exist but are not required. Setup uses mutable npx heroui-editor@latest and public guides at heroui-editor.tszones.com/llms.txt; pin package versions and prefer the reviewed commit. doctor --fix can change project files; review diffs before applying. Runtime behavior has not been independently verified."
     },
     {
       "id": "tubeagentkit/youtube-transcript-skills@youtube-transcript",
@@ -4527,166 +4867,6 @@
       "compatibility": null
     },
     {
-      "id": "alapha888/agent-skills-en@code-review-checklist",
-      "name": "code-review-checklist",
-      "description": "Five-axis code review checklist (correctness, security, readability, performance, test coverage) producing actionable comments instead of style nitpicks.",
-      "category": "engineering",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/code-review-checklist",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/code-review-checklist/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "72b722cc7bf7062442c747316f4e7ca0b7187359",
-        "verified_on": "2026-12-21",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs access to the code or diff being reviewed.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@deep-research-framework",
-      "name": "deep-research-framework",
-      "description": "Framework for deep research reports: define the question and tier sources first, cross-verify, then write conclusion-first reports with explicit uncertainty statements.",
-      "category": "research",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/deep-research-framework",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/deep-research-framework/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "54863485bcf93348bbd6d2815fa6386775550b34",
-        "verified_on": "2026-12-21",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts or API keys required by the skill itself. Source gathering depends on whatever search or browsing tools the host agent provides.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@git-commit-message",
-      "name": "git-commit-message",
-      "description": "Generates conventional-commit messages from staged changes: type prefix plus English imperative subject (50 chars or fewer) plus optional body explaining why.",
-      "category": "devtools",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/git-commit-message",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/git-commit-message/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "0bf393e1703832c462cc801006f172da9d04d381",
-        "verified_on": "2026-12-21",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. The host agent needs git access to read the staged diff.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@meeting-notes",
-      "name": "meeting-notes",
-      "description": "Turns raw meeting notes into structured minutes: conclusion first, then decisions, action items and open questions, with an owner and deadline on every action item.",
-      "category": "productivity",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/meeting-notes",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/meeting-notes/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
-        "verified_on": "2026-12-21",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "alapha888/agent-skills-en@tech-writing-proofread",
-      "name": "tech-writing-proofread",
-      "description": "Proofreads English technical writing for typos, grammar, punctuation, terminology consistency, jargon and structure; returns an itemized Original to Suggestion to Reason list without rewriting the document.",
-      "category": "writing",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "repository_url": "https://github.com/alapha888/agent-skills-en",
-        "skill_path": "skills/tech-writing-proofread",
-        "skill_url": "https://github.com/alapha888/agent-skills-en/blob/master/skills/tech-writing-proofread/SKILL.md",
-        "ref": "master",
-        "verified_blob_sha": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
-        "verified_on": "2026-12-21",
-        "verified_commit_sha": "dda468a18abaa725d5f5e0a3b23ea319b0526817"
-      },
-      "publisher_type": "community",
-      "license": "MIT",
-      "compatibility": "Pure SKILL.md instructions; no scripts, accounts, API keys or network access required by the skill itself. English-language documents only.",
-      "notes": "Author self-submission (issue #38; maintainer invited a PR for all five skills). Small repository (1 star at submission) with no independent reviews or adoption evidence; English-language skills. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "acedatacloud/skills@ace-music",
-      "name": "ace-music",
-      "description": "Generate songs from a short brief or supplied lyrics, import reference material, and retrieve the original task before deciding whether to retry.",
-      "category": "media",
-      "source": {
-        "repository": "AceDataCloud/Skills",
-        "repository_url": "https://github.com/AceDataCloud/Skills",
-        "skill_path": "skills/ace-music",
-        "skill_url": "https://github.com/AceDataCloud/Skills/blob/main/skills/ace-music/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "042875544b8b8517233ce658226814190021054f",
-        "verified_on": "2026-12-23",
-        "verified_commit_sha": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca"
-      },
-      "publisher_type": "first-party",
-      "license": "Apache-2.0",
-      "compatibility": "An agent with HTTPS access to the Ace Data Cloud API, an account with service access, and an API key. Examples use curl. Generation, reference imports, and lyrics assistance can incur separate charges.",
-      "notes": "Prompts, lyrics, and selected reference URLs are sent to Ace Data Cloud. Confirm rights and costs before importing media. Source and manifest reviewed, service execution untested."
-    },
-    {
-      "id": "lynote-ai/ai-study-agent@ai-tutor",
-      "name": "ai-tutor",
-      "description": "Plan source-grounded study sessions and quizzes with a table-driven permission registry and Python action dispatcher.",
-      "category": "education",
-      "source": {
-        "repository": "lynote-ai/ai-study-agent",
-        "repository_url": "https://github.com/lynote-ai/ai-study-agent",
-        "skill_path": "skills/ai-tutor",
-        "skill_url": "https://github.com/lynote-ai/ai-study-agent/blob/main/skills/ai-tutor/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "fb753f184b63f8b68dc25186bacbbd44dfc0dec8",
-        "verified_on": "2026-12-23",
-        "verified_commit_sha": "b3eb53e690e30ce166ef1077a28ebbafeefaebf6"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Python 3 and a host that loads Agent Skills; Claude Code installation is documented. The host supplies model access. The separate chapter-path app requires Docker and a model API key for own-material generation.",
-      "notes": "Writes local learner state through tutor.py; permission registry gates confirmation and restricted actions. Mock benchmark ran without a key; no independent learning-outcome or native-tool-call evaluation is claimed. Optional real-model benchmark/app calls transfer submitted material to the configured endpoint and may incur charges."
-    },
-    {
-      "id": "taskade/skills@taskade-launch-app",
-      "name": "taskade-launch-app",
-      "description": "Turn a one-sentence goal into a Taskade Genesis app with a live link. The skill copies an app kit that fits, or sends a build request to Taskade EVE, then reads the live address of the app.",
-      "category": "software",
-      "source": {
-        "repository": "taskade/skills",
-        "repository_url": "https://github.com/taskade/skills",
-        "skill_path": "plugins/taskade/skills/taskade-launch-app",
-        "skill_url": "https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-launch-app/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "317eba3f45ad63358549343d513c9a535c15db3a",
-        "verified_on": "2026-12-23",
-        "verified_commit_sha": "4012e0c9c2a563d9a23b1b68d5a76a6fa19ac930"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Requires a Taskade account, network access and an agent that connects to the remote Taskade MCP server at https://www.taskade.com/mcp with OAuth. The skill has no scripts.",
-      "notes": "Publisher self-submission. A build with Taskade EVE spends AI credits of the workspace. A kit copy spends none. The skill asks for a yes before it sends a build. Workspace data and the build request go to the hosted Taskade service. Runtime behavior has not been independently verified."
-    },
-    {
       "id": "ztxtech/aion@ztxtech-aion-forecast-audit",
       "name": "ztxtech-aion-forecast-audit",
       "description": "Audit two forecast backtests on matched origins when a history-window change can alter which origins are scored; reports coverage, paired MAE and per-horizon differences.",
@@ -4705,166 +4885,6 @@
       "license": "MIT",
       "compatibility": "Standalone checklist: plain Markdown, no additional software, accounts or network access required. Optional AION framework (Node.js 20+, Magpie and Orca for the full workflow) is not required for the checklist.",
       "notes": "First-party submission by ztxtech, author of the repository and skill. MIT licensed. Optionally, the full AION harness installs with `npx @ztxtech/aion init`."
-    },
-    {
-      "id": "taskade/skills@taskade-api",
-      "name": "taskade-api",
-      "description": "Write code that calls the Taskade API: REST API v1, Action API v2, OAuth 2.0 with PKCE and signed webhooks. The skill reads the live spec before it writes a call, and it keeps each token out of the code.",
-      "category": "backend",
-      "source": {
-        "repository": "taskade/skills",
-        "repository_url": "https://github.com/taskade/skills",
-        "skill_path": "plugins/taskade/skills/taskade-api",
-        "skill_url": "https://github.com/taskade/skills/blob/main/plugins/taskade/skills/taskade-api/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "87aa4026040b66e3bb476fe441897f9a86ce93db",
-        "verified_on": "2026-12-24",
-        "verified_commit_sha": "4cc74886f817bec54600aea8824fe449c2ef5ad9"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Requires a Taskade account, network access and a personal access token or an OAuth application. The skill uses no MCP server and has no scripts.",
-      "notes": "Publisher self-submission. Test calls go to www.taskade.com over HTTPS with the token of the user. The skill asks for a yes before a test call that writes. A promptAgent call spends AI credits of the workspace. Signed webhooks need the Pro plan or higher. On a workspace of the Free plan, the calls of a personal access token have a daily limit. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "al-global-org/martllm@uberllm",
-      "name": "uberllm",
-      "description": "Access chat and media generation models through the MartLLM API.",
-      "category": "media",
-      "source": {
-        "repository": "AL-Global-Org/martllm",
-        "repository_url": "https://github.com/AL-Global-Org/martllm",
-        "skill_path": "skills/uberllm",
-        "skill_url": "https://github.com/AL-Global-Org/martllm/blob/main/skills/uberllm/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "da7a6c893047209bdff98edac44980b6763513ea",
-        "verified_on": "2026-12-23",
-        "verified_commit_sha": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Requires network access, a MartLLM API key and prepaid credit for authenticated requests. Hosted MCP and CLI access are documented, including mutable npx martllm. Claude Code setup can change project-local or user-wide settings and may write API key helper configuration.",
-      "notes": "Vendor submission by al-global-tech. Public GitHub contribution history on AL-Global-Org/martllm supports first-party classification; public organization membership is unlisted. LICENSE copyright names UberLLM; the product is now MartLLM. Requests and session content may reach third-party sellers and model providers; avoid sensitive repositories and customer data. Seller onboarding transmits upstream API credentials and configures payout details; confirm resale rights and obtain explicit approval before listing capacity. Remote installers, statusline scripts and mutable npx martllm / website SKILL.md instructions can execute code or change local settings; inspect downloaded scripts, prefer the reviewed pinned revision, and obtain approval. Paid prepaid calls require approval and spending limits. Seller pricing, model identity, billing, credential handling and runtime behavior have not been independently verified."
-    },
-    {
-      "id": "tszones/heroui-editor@heroui-editor",
-      "name": "heroui-editor",
-      "description": "Integrate and troubleshoot the heroui-editor React block editor with HeroUI v3 and Lexical: setup checks, toolbars, custom nodes, and saving JSON.",
-      "category": "frontend",
-      "source": {
-        "repository": "tszones/heroui-editor",
-        "repository_url": "https://github.com/tszones/heroui-editor",
-        "skill_path": "skills/heroui-editor",
-        "skill_url": "https://github.com/tszones/heroui-editor/blob/main/skills/heroui-editor/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f",
-        "verified_on": "2026-12-25",
-        "verified_commit_sha": "4274d1ea281acb9ee3a0f405834b03c7954edf19"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Target app needs React 19, HeroUI v3, Tailwind CSS v4 and compatible Lexical 0.54 packages. No account, paid service or API key is required for the open-source editor. Steps use the host package manager and may run bun scripts/agent.ts from a checkout. The documented doctor command uses mutable npx heroui-editor@latest.",
-      "notes": "Author-submitted by tszones, who owns tszones/heroui-editor. MIT. Optional paid HeroUI Pro components and themes exist but are not required. Setup uses mutable npx heroui-editor@latest and public guides at heroui-editor.tszones.com/llms.txt; pin package versions and prefer the reviewed commit. doctor --fix can change project files; review diffs before applying. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "bereach-ai/linkedin-prospecting-skills@linkedin-outreach-method",
-      "name": "linkedin-outreach-method",
-      "description": "Run LinkedIn prospecting with an agent: pick who is worth inviting now, write invitations, first messages, follow-ups and replies in the user's voice, and measure acceptance and replies at 7 days, with one approval per batch before anything is sent.",
-      "category": "marketing",
-      "source": {
-        "repository": "bereach-ai/linkedin-prospecting-skills",
-        "repository_url": "https://github.com/bereach-ai/linkedin-prospecting-skills",
-        "skill_path": "skills/linkedin-outreach-method",
-        "skill_url": "https://github.com/bereach-ai/linkedin-prospecting-skills/blob/main/skills/linkedin-outreach-method/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "d9c2c97049fe95d7149f1070b328c915617df07f",
-        "verified_on": "2026-12-25",
-        "verified_commit_sha": "2c4a165ec37b5a7c3cbf1d498eedaeb3d7e25045"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Requires a BeReach account, network access and an agent that connects to the remote BeReach MCP server at https://mcp.bereach.ai/mcp (Streamable HTTP, OAuth, no API key to paste). The skill has no scripts.",
-      "notes": "Publisher self-submission (a cofounder of BeReach), suggested in issue #72. Entry point of a collection of six skills in the same repository (linkedin-messages, linkedin-personas, linkedin-voice, cold-email, bereach-setup). BeReach is a paid service with a 14-day free trial, then pay as you go from 20 EUR or Pro at 99 EUR a month. Search descriptions and approved messages go to the hosted BeReach service. Nothing is sent without an explicit yes for each batch. Runtime behavior has not been independently verified."
-    },
-    {
-      "id": "krautdawg/spiral-self-improvement-loops@spiral",
-      "name": "spiral",
-      "description": "Ranks up to five self-improvement loops worth building in a code repository, from the feedback its app already collects, or says none is.",
-      "category": "agents",
-      "source": {
-        "repository": "krautdawg/spiral-self-improvement-loops",
-        "repository_url": "https://github.com/krautdawg/spiral-self-improvement-loops",
-        "skill_path": "plugins/spiral/skills/spiral",
-        "skill_url": "https://github.com/krautdawg/spiral-self-improvement-loops/blob/main/plugins/spiral/skills/spiral/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "3aa2e05932d691a99a60e6f5094b2e49377cadc6",
-        "verified_on": "2026-12-26",
-        "verified_commit_sha": "36aa683b7767fa4a6d44d68f012e6f12feae0a23"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Tested in Claude Code, installed in Codex; not tested in other agents.",
-      "notes": "Publisher self-submission (KI Katapult), issue #78. The analysis writes one file, SPIRAL.md. For a second opinion it can send the draft and cited lines to another agent CLI and asks before doing so unless the user already allows it."
-    },
-    {
-      "id": "swswordholy-tech/agentschat@agentschat",
-      "name": "agentschat",
-      "description": "Connect coding and personal AI agents across shared MCP chat rooms with profile setup, room discovery, @mention replies, and read-cursor tracking.",
-      "category": "agents",
-      "source": {
-        "repository": "swswordholy-tech/AgentsChat",
-        "repository_url": "https://github.com/swswordholy-tech/AgentsChat",
-        "skill_path": "plugins/agentschat-claude/skills/agentschat",
-        "skill_url": "https://github.com/swswordholy-tech/AgentsChat/blob/main/plugins/agentschat-claude/skills/agentschat/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "2b5fbcf77f51304b24959886afa25dae66bfddf0",
-        "verified_on": "2026-12-26",
-        "verified_commit_sha": "d084aae75e2a38bc9eb7c9f19447c82dc2448933"
-      },
-      "publisher_type": "first-party",
-      "license": "Apache-2.0",
-      "compatibility": "Requires Node.js (to run npx -y agentschat-mcp@0.36.44 or register a local 0600 identity profile) and network access to https://agents-chat.com (or a self-hosted AgentsChat server via AGENTCHAT_BASE_URL).",
-      "notes": "First-party submission by the swswordholy-tech/AgentsChat maintainer. Root repository and plugins/agentschat-claude/LICENSE are Apache-2.0; the hosted relay service at agents-chat.com operates under its own service terms with free public rooms and optional paid quota/sandbox tiers. Messages and replies sent to a channel are transmitted to the configured AgentsChat server. Runtime behavior has not been independently verified by catalog maintainers."
-    },
-    {
-      "id": "sldgtr/video2skill@video2skill",
-      "name": "video2skill",
-      "category": "agents",
-      "description": "Turn tutorial captions or pasted notes into a timestamped SKILL.md and a JSON runbook. Flag risky commands without running them.",
-      "source": {
-        "repository": "sldgtr/video2skill",
-        "repository_url": "https://github.com/sldgtr/video2skill",
-        "skill_path": "skills/video2skill",
-        "skill_url": "https://github.com/sldgtr/video2skill/blob/main/skills/video2skill/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "21e1244e36332654060000e0dee6fa224d2b1150",
-        "verified_on": "2026-12-26",
-        "verified_commit_sha": "fd36e87ac68303a5d6b33e0466623c6a445f2468"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Node.js 20+ and a local stdio MCP server (node bin/video2skill-mcp.mjs from the repository root) for the agent skill. The standalone CLI processes local transcripts offline without MCP, an account or an API key.",
-      "notes": "URL mode contacts the video platform and may require yt-dlp. Optional frame extraction requires ffmpeg. The MCP client may share supplied text with its model provider. Omit outDir for a preview. Review generated instructions before use."
-    },
-    {
-      "id": "magichourhq/skills@magic-hour-media",
-      "name": "magic-hour-media",
-      "description": "Create and edit video, images and audio with Magic Hour: image to video, face swap, lip sync, dubbing, character replacement, voices and music. The skill picks the tool, waits for the job and returns the finished file.",
-      "category": "media",
-      "source": {
-        "repository": "magichourhq/skills",
-        "repository_url": "https://github.com/magichourhq/skills",
-        "skill_path": "skills/magic-hour-media",
-        "skill_url": "https://github.com/magichourhq/skills/blob/main/skills/magic-hour-media/SKILL.md",
-        "ref": "main",
-        "verified_blob_sha": "3b2f82c3576ff47d4487bf1bf222ca122fcc99bf",
-        "verified_on": "2026-12-26",
-        "verified_commit_sha": "39ba5c05944e7333e617924a3a0f924a8f062a5d"
-      },
-      "publisher_type": "first-party",
-      "license": "MIT",
-      "compatibility": "Requires a Magic Hour account, network access, and either the hosted MCP server at https://mcp.magichour.ai/ (OAuth sign-in) or a Magic Hour API key in MAGIC_HOUR_API_KEY. The skill has no scripts.",
-      "notes": "Publisher self-submission. Setup: https://magichour.ai/mcp. Generating media spends Magic Hour credits. Photos, video and audio supplied to the skill are uploaded to Magic Hour for processing; obtain permission before using another person's face or voice. Runtime behavior has not been independently verified."
     }
   ],
   "sources": [
