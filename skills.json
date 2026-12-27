@@ -5074,6 +5074,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@physics-tuning",
+      "name": "physics-tuning",
+      "description": "Tune game physics with a fixed timestep, CCD, damping, solver settings and collision layers.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/physics-tuning",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/physics-tuning/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "0eae2290cd40bf0d677675ee5ebcf822717fcd99",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "cdfcaa40959dc5d3297a4e9d3871d44e1238139d"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
