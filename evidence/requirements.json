@@ -1165,13 +1165,15 @@
         },
         {
           "capability": "runtime.libreoffice-soffice",
-          "necessity": "required",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated with scripts/recalc.py",
           "source_path": "scripts/recalc.py",
           "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
         },
         {
           "capability": "filesystem.workbook-write",
-          "necessity": "required",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated with scripts/recalc.py",
           "source_path": "scripts/recalc.py",
           "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
         },
