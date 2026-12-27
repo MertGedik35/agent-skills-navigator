@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "policy_id": "routine-acceptance-v1",
+  "policy_id": "routine-acceptance-v2",
   "enabled": true,
   "revoked": false,
   "emergency_disable": false,

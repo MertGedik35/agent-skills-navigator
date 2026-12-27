@@ -101,7 +101,7 @@ class PolicyTests(unittest.TestCase):
     def test_exceptional_elevated_and_blocked_cannot_publish(self):
         exceptional = report(reviews=[review(static={"files": [{
             "path": "SKILL.md", "status": "static_review",
-            "signals": [{"rule": "credential-transfer", "line": 1}]}]})])
+            "signals": [{"rule": "remote-installer", "line": 1}]}]})])
         elevated = report(reviews=[review(static={"files": [{
             "path": "SKILL.md", "status": "static_review",
             "signals": [{"rule": "mutable-instruction-url", "line": 1}]}]})])

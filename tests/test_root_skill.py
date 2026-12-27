@@ -131,7 +131,7 @@ class RootSkillTests(unittest.TestCase):
         self.entries.pop()
         with patch("scripts.intake_pipeline.MAX_INTAKE_ENTRIES", 2):
             self.assertEqual(self.inspect()[0]["status"], "blocked")
-        self.entries.append(dict(path="large.txt", sha="f"*40, size=256*1024+1, type="blob", mode="100644"))
+        self.entries.append(dict(path="large.txt", sha="f"*40, size=640*1024+1, type="blob", mode="100644"))
         report, _, _ = self.inspect()
         self.assertEqual(report["status"], "blocked")
         self.assertIn("unreviewed_budget", {f["status"] for f in report["reviews"][0]["static"]["files"]})

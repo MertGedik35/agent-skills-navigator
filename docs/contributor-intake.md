@@ -24,7 +24,7 @@ Replace the SHA placeholders with verified full Git object IDs. Keep the output 
 
 Inspect immutable source revisions, complete inventory, license candidates, static signals and requirements. A successful scan is not a safety certification, license determination or functional evaluation. Unknown or unsupported inputs require manual review. Never fabricate adoption metrics.
 
-Trusted receipts now include a public-safe `acceptance_class` (`routine`, `elevated`, `exceptional` or `blocked`) and static rule IDs. Classification reduces review sorting only. It does not authorize publication or merge, and it does not replace the exact decision digest. Routine contributions may later pass separate publication and merge gates under the versioned standing policy. Elevated, exceptional and blocked contributions require explicit human review. Maintainers can group receipts with `python -m scripts.intake_review_packet RECEIPT.json ...`. See [Risk-based contributor acceptance](acceptance-policy.md).
+Trusted receipts now include a public-safe `acceptance_class` (`routine`, `elevated`, `exceptional` or `blocked`) and static rule IDs. Classification reduces review sorting only. It does not authorize publication or merge, and it does not replace the exact decision digest. Accurately disclosed paid, authentication, optional-install and local-write attributes can remain `routine` when every mandatory check passes. Elevated, exceptional and blocked contributions require explicit human review. Maintainers can group receipts with `python -m scripts.intake_review_packet RECEIPT.json ...`. See [Risk-based contributor acceptance](acceptance-policy.md).
 
 ## Local preparation and publication
 
@@ -54,7 +54,7 @@ Reconciliation is read-only and checks the deterministic fallback branch. Public
 
 ## Limits and acceptance
 
-Per-run budgets protect the review process, not catalog size: 200 requests, a cooperative 120-second deadline, 256 KiB per reviewed blob, 2 MiB per skill, 16 MiB aggregate inventory and 16,384 aggregate file entries. Individual requests can exceed the cooperative deadline. Unsupported files or exhausted budgets require manual review. Static scanning cannot establish safety or functional compatibility. License candidates require human interpretation.
+Per-run budgets protect the review process, not catalog size: 200 requests, a cooperative 120-second deadline, 640 KiB per reviewed blob, 3 MiB per skill, 16 MiB aggregate inventory and 16,384 aggregate file entries. Individual requests can exceed the cooperative deadline. Unsupported files, unreviewed binaries, unresolved privacy findings or exhausted budgets remain fail-closed. Identity-bound reviews of completely inspected non-executable images or demonstrably synthetic privacy fixtures can complete inspection; reviewed is not certified. Static scanning cannot establish safety or functional compatibility. License candidates require human interpretation.
 
 Synthetic source tests and disposable local Git repositories do not establish live GitHub fork permissions or credentials. Verify both routes, exact candidate CI and attribution before accepting production operation. Never bypass branch protection. Merge remains a separate gate from publication and candidate CI.
 

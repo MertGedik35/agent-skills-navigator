@@ -39,6 +39,14 @@ class DecisionReportTests(unittest.TestCase):
         return sync_report(99,39,BASE,HEAD,CANDIDATE,BRANCH,self.summary,status,run,
                            request=self.api,check=lambda *args: None)
 
+    def test_reviewed_binary_without_signals_still_summarizes(self):
+        inspection, bundle = fixture()
+        inspection["report"]["reviews"][0]["static"]["files"] = [
+            {"status": "reviewed_binary", "path": "examples/after.png"}]
+        bundle["report"] = inspection["report"]
+        summary = summarize(inspection, bundle)
+        self.assertEqual(summary["static_signals"], 0)
+
     def test_allowlisted_counts_not_raw_data(self):
         self.assertEqual(self.summary["static_signals"], 1)
         block = format_report(self.summary, 39, CANDIDATE, "passed", 12)
