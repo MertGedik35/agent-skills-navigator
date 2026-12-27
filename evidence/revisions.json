@@ -4792,6 +4792,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/camera-systems"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5",
+      "directory_tree": "e57157d78021f9e2b5ad6c63871ad13edc978995",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/audio-design"
+      }
     }
   ]
 }
