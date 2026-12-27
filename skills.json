@@ -5093,6 +5093,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@procedural-gen",
+      "name": "procedural-gen",
+      "description": "Generate seeded game maps, dungeons, noise terrain and loot tables with connectivity checks.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/procedural-gen",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/procedural-gen/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "abf5f9b99d70cc69e6a73ba64df78bb99f6f239e",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "fa225efc335f1b5f0cbd1693418417b7594d5f17"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
