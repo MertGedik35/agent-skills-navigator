@@ -108,6 +108,6 @@ class SelectionRequirementsTests(unittest.TestCase):
         self.assertEqual(enriched["warnings"], legacy["warnings"])
         self.assertEqual(enriched["skills"], legacy["skills"])
         self.assertTrue(any("potential installation collision" in w for w in enriched["warnings"]))
-        expected = ["recorded", "unavailable", "recorded", "recorded"]
+        expected = ["recorded", "recorded", "recorded", "recorded"]
         self.assertEqual([enriched["requirements_evidence"][sid]["status"] for sid in ids], expected)
         self.assertTrue(all(r["host_compatibility"]=="unknown" for r in enriched["requirements_evidence"].values()))

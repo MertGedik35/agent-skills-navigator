@@ -4943,9 +4943,180 @@
       "compatibility": null
     },
     {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
+      "name": "audio-design",
+      "description": "Design engine-neutral game audio: bus layout, loudness, ducking, adaptive music and SFX variation.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/audio-design",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/audio-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2c1671f011ae42ed38decae740abfda294e6f5d5",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
+      "name": "ai-behavior-trees-utility-ai",
+      "description": "Build engine-neutral NPC behavior trees and utility AI with blackboard, composites and response-curve scoring.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/ai-behavior-trees-utility-ai/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "name": "game-ai",
+      "description": "Design engine-neutral enemy and NPC AI with FSM, perception, steering and A* pathfinding.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ai",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ai/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "44832c77908c2707538dbf819ea736380c8cde43",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
+      "name": "game-ui-ux",
+      "description": "Design a game HUD and menu flow with scaling, safe areas, controller navigation and event-driven updates.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ui-ux",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ui-ux/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "name": "game-visuals",
+      "description": "Turn everyday look requests into lighting, materials, particles and rendering choices for a target device.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-visuals",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-visuals/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@input-systems",
+      "name": "input-systems",
+      "description": "Design engine-neutral game input with named actions, deadzones, buffered presses and rebinding.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/input-systems",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/input-systems/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2bb8a8a5ae9eff04024ec87f3b4ad5e2e8dbe85a",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "ae0d3d7ac52b431181be364e664db4a9f156f3e1"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@level-design",
+      "name": "level-design",
+      "description": "Plan game levels with measured player metrics, gating, pacing and soft-lock checks.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/level-design",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/level-design/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e4745cd634006c4bb4759273ce33992054839b03",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "17a4cabc13fe0df8838ab118ca278dc053926703"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@physics-tuning",
+      "name": "physics-tuning",
+      "description": "Tune game physics with a fixed timestep, CCD, damping, solver settings and collision layers.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/physics-tuning",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/physics-tuning/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "0eae2290cd40bf0d677675ee5ebcf822717fcd99",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "cdfcaa40959dc5d3297a4e9d3871d44e1238139d"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@procedural-gen",
+      "name": "procedural-gen",
+      "description": "Generate seeded game maps, dungeons, noise terrain and loot tables with connectivity checks.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/procedural-gen",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/procedural-gen/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "abf5f9b99d70cc69e6a73ba64df78bb99f6f239e",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "fa225efc335f1b5f0cbd1693418417b7594d5f17"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
+    },
+    {
       "id": "winzysss/skilldna@skilldna",
       "name": "skilldna",
-      "description": "Turn a correction or a recurring workflow into a project skill draft with a trigger, concrete steps and a one-off exception.",
+      "description": "Turn corrections and recurring workflows into reviewable skills with a trigger, concrete steps and a one-off exception.",
       "category": "agents",
       "source": {
         "repository": "winzysss/skilldna",
@@ -4953,13 +5124,13 @@
         "skill_path": "skills/skilldna",
         "skill_url": "https://github.com/winzysss/skilldna/blob/main/skills/skilldna/SKILL.md",
         "ref": "main",
-        "verified_blob_sha": "ff9f1c28db1da660801f24b0bc090a5c224c96e5",
+        "verified_blob_sha": "835bc3f6db7b982cbbdc3ff8a531219f9fbef39d",
         "verified_on": "2026-12-27",
-        "verified_commit_sha": "3da7538a83227aed0c6705f5c6ade9d4370452d1"
+        "verified_commit_sha": "27b9eeec342bdb77ead1ad88a7ec11da408ceade"
       },
       "publisher_type": "community",
       "license": "MIT",
-      "compatibility": "Standalone instructions for Claude Code and Codex use the host model and its normal account or usage requirements. Optional Node.js 20+ CLI installs project prompt hooks and writes qualifying instructions to local files in plain text. No separate model key or MCP server required."
+      "compatibility": "Standalone instructions for Claude Code and Codex use the host model and its normal account or usage requirements. Optional Node.js 20+ CLI installs project or user prompt hooks and writes qualifying text to local files in plain text. No separate model key or MCP server required."
     }
   ],
   "sources": [

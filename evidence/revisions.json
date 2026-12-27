@@ -4792,6 +4792,114 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/camera-systems"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5",
+      "directory_tree": "e57157d78021f9e2b5ad6c63871ad13edc978995",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/audio-design"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
+      "directory_tree": "025b0d3cefefc9bb3f55324d92a53d45bb9bfd86",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "44832c77908c2707538dbf819ea736380c8cde43",
+      "directory_tree": "8f8e998fbe782e8623e0869f923b3b39fc2c4f10",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ai"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0",
+      "directory_tree": "8818639328814dffef49603843606121a4c22f18",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ui-ux"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
+      "directory_tree": "46730420efa3784d3613fddd89a37222bd42a59b",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-visuals"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@input-systems",
+      "commit": "ae0d3d7ac52b431181be364e664db4a9f156f3e1",
+      "manifest_blob": "2bb8a8a5ae9eff04024ec87f3b4ad5e2e8dbe85a",
+      "directory_tree": "5fad5735127f9f60248a5abf9813c53db265757c",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/input-systems"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@level-design",
+      "commit": "17a4cabc13fe0df8838ab118ca278dc053926703",
+      "manifest_blob": "e4745cd634006c4bb4759273ce33992054839b03",
+      "directory_tree": "17d819e2f43e47fe8aa31abd3bf40d1cc278a8a7",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/level-design"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@physics-tuning",
+      "commit": "cdfcaa40959dc5d3297a4e9d3871d44e1238139d",
+      "manifest_blob": "0eae2290cd40bf0d677675ee5ebcf822717fcd99",
+      "directory_tree": "366102ccd9809260ce5f563ecdc18d1a365cac25",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/physics-tuning"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@procedural-gen",
+      "commit": "fa225efc335f1b5f0cbd1693418417b7594d5f17",
+      "manifest_blob": "abf5f9b99d70cc69e6a73ba64df78bb99f6f239e",
+      "directory_tree": "899ad70d52a9cb4a158eaec5e7c9de23366f3fe4",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/procedural-gen"
+      }
     }
   ]
 }
