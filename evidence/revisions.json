@@ -4864,6 +4864,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/input-systems"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@level-design",
+      "commit": "17a4cabc13fe0df8838ab118ca278dc053926703",
+      "manifest_blob": "e4745cd634006c4bb4759273ce33992054839b03",
+      "directory_tree": "17d819e2f43e47fe8aa31abd3bf40d1cc278a8a7",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/level-design"
+      }
     }
   ]
 }
