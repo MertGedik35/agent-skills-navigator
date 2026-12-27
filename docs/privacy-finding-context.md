@@ -8,11 +8,14 @@ Recognized privacy signals in skill inventory or catalog metadata remain fail-cl
 
 - `finding-retained`
 - `userinfo-present`
-- `loopback-host`
+- `loopback-host` for validated IPv4 or IPv6 loopback literals
+- `localhost-host` for the DNS name `localhost`
 - `reserved-documentation-host`
 - `non-reserved-host`
-- `userinfo-loopback-literal`
+- `userinfo-loopback-literal` or `userinfo-localhost-literal`
 - `unparsed-credential-url` or `unparsed-host`
+
+Host classification uses validated IP parsing. DNS names that merely contain a loopback-looking prefix, such as `127.0.0.1.attacker.com`, are not treated as IP literals.
 
 The report never includes the matched URL, userinfo, password or file path. A `*.test.mjs` or `tests/` path is not treated as trusted. The same credential-shaped URL remains a privacy finding in a skill manifest and in a test fixture.
 

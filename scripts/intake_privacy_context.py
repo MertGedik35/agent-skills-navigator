@@ -1,5 +1,6 @@
 """Public-safe privacy finding context. Never suppresses findings or authorizes acceptance."""
 import argparse
+import ipaddress
 import json
 import re
 from pathlib import Path
@@ -15,20 +16,62 @@ RESERVED_SUFFIXES = (".invalid", ".example", ".test", ".localhost")
 RESERVED_HOSTS = {
     "example.com", "example.net", "example.org", "localhost",
 }
-LOOPBACK_HOSTS = {"127.0.0.1", "::1", "localhost"}
+
+
+def _normalized_host(host):
+    if not isinstance(host, str) or not host:
+        return ""
+    return host.strip().strip("[]").lower()
+
+
+def _parsed_ip(host):
+    hostname = _normalized_host(host)
+    if not hostname:
+        return None
+    try:
+        return ipaddress.ip_address(hostname)
+    except ValueError:
+        return None
+
+
+def _is_loopback_ip(host):
+    parsed = _parsed_ip(host)
+    if parsed is None:
+        return False
+    if parsed.is_loopback:
+        return True
+    mapped = getattr(parsed, "ipv4_mapped", None)
+    return bool(mapped is not None and mapped.is_loopback)
+
+
+def _is_localhost_name(host):
+    return _normalized_host(host) == "localhost"
 
 
 def _host_labels(host):
     labels = []
-    if not host:
+    hostname = _normalized_host(host)
+    if not hostname:
         return ["unparsed-host"]
-    hostname = host.strip("[]").lower()
-    if hostname in LOOPBACK_HOSTS or hostname.startswith("127."):
+    if _is_loopback_ip(hostname):
         labels.append("loopback-host")
+    elif _is_localhost_name(hostname):
+        labels.append("localhost-host")
     if hostname in RESERVED_HOSTS or hostname.endswith(RESERVED_SUFFIXES):
         labels.append("reserved-documentation-host")
-    if "loopback-host" not in labels and "reserved-documentation-host" not in labels:
+    if ("loopback-host" not in labels and "localhost-host" not in labels
+            and "reserved-documentation-host" not in labels):
         labels.append("non-reserved-host")
+    return labels
+
+
+def _userinfo_labels(parsed):
+    labels = []
+    candidates = [parsed.username, parsed.password]
+    if any(_is_loopback_ip(value) for value in candidates if value):
+        labels.append("userinfo-loopback-literal")
+    if any(_is_localhost_name(value) for value in candidates if value):
+        labels.append("userinfo-localhost-literal")
     return labels
 
 
@@ -48,16 +91,9 @@ def credential_url_context(line):
             labels.add("unparsed-host")
             continue
         labels.update(_host_labels(parsed.hostname or ""))
-        userinfo = ""
-        if parsed.username:
-            userinfo += parsed.username
-        if parsed.password:
-            userinfo += ":" + parsed.password
-        if userinfo or "@" in raw:
+        if parsed.username or parsed.password or "@" in raw:
             labels.add("userinfo-present")
-        lowered = userinfo.lower()
-        if "127." in lowered or "localhost" in lowered or "[::1]" in lowered:
-            labels.add("userinfo-loopback-literal")
+        labels.update(_userinfo_labels(parsed))
     return sorted(labels)
 
 

@@ -19,6 +19,11 @@ QUOTED_TRICK = (
 )
 REALISH = "Use https://alice:s3cret-value@payments.internal.example.net/v1\n"
 SKILL_LEAK = "Connect with https://user:fixture@127.0.0.1/report\n"
+PREFIX_DNS = "Use https://user:fixture@127.0.0.1.attacker.com/report\n"
+IPV6_LOOPBACK = "Use https://user:fixture@[::1]/report\n"
+LOCALHOST = "Use https://user:fixture@localhost/report\n"
+MALFORMED = "Use https://user:fixture@\n"
+MAPPED_LOOPBACK = "Use https://user:fixture@[::ffff:127.0.0.1]/report\n"
 
 
 def reviewed(raw, path="scripts/check.test.mjs"):
@@ -96,6 +101,61 @@ class PrivacyContextTests(unittest.TestCase):
         static = reviewed(b"Use local text only.\n", path="SKILL.md")
         self.assertEqual(static["files"][0]["status"], "static_review")
         self.assertNotIn("privacy_context", static["files"][0])
+
+    def test_loopback_looking_dns_name_is_not_an_ip_literal(self):
+        self.assertEqual(review_text(PREFIX_DNS)[0]["rule"], "credential-url")
+        context = privacy_finding_context(PREFIX_DNS)
+        labels = context["findings"][0]["context_labels"]
+        self.assertIn("finding-retained", labels)
+        self.assertIn("non-reserved-host", labels)
+        self.assertNotIn("loopback-host", labels)
+        self.assertNotIn("localhost-host", labels)
+        dumped = json.dumps(context)
+        self.assertNotIn("fixture", dumped)
+        self.assertNotIn("attacker.com", dumped)
+
+    def test_ipv6_loopback_literal_is_classified_as_loopback(self):
+        context = privacy_finding_context(IPV6_LOOPBACK)
+        labels = context["findings"][0]["context_labels"]
+        self.assertIn("finding-retained", labels)
+        self.assertIn("loopback-host", labels)
+        self.assertNotIn("localhost-host", labels)
+        self.assertNotIn("fixture", json.dumps(context))
+
+    def test_localhost_is_labeled_separately_from_ip_loopback(self):
+        context = privacy_finding_context(LOCALHOST)
+        labels = context["findings"][0]["context_labels"]
+        self.assertIn("finding-retained", labels)
+        self.assertIn("localhost-host", labels)
+        self.assertIn("reserved-documentation-host", labels)
+        self.assertNotIn("loopback-host", labels)
+        self.assertNotIn("fixture", json.dumps(context))
+
+    def test_mapped_ipv4_loopback_literal_is_loopback(self):
+        context = privacy_finding_context(MAPPED_LOOPBACK)
+        labels = context["findings"][0]["context_labels"]
+        self.assertIn("loopback-host", labels)
+        self.assertNotIn("fixture", json.dumps(context))
+
+    def test_malformed_credential_url_keeps_finding_without_exposing_values(self):
+        self.assertEqual(review_text(MALFORMED)[0]["rule"], "credential-url")
+        context = privacy_finding_context(MALFORMED)
+        labels = context["findings"][0]["context_labels"]
+        self.assertIn("finding-retained", labels)
+        self.assertIn("unparsed-credential-url", labels)
+        self.assertEqual(context["acceptance_effect"], "none")
+        dumped = json.dumps(context)
+        self.assertNotIn("fixture", dumped)
+        self.assertNotIn("user:fixture", dumped)
+
+    def test_quoted_delimiter_and_prefix_dns_remain_privacy_blocked(self):
+        quoted = reviewed(QUOTED_TRICK.encode())
+        prefix = reviewed(PREFIX_DNS.encode(), path="SKILL.md")
+        self.assertEqual(quoted["files"][0]["status"], "privacy_review_required")
+        self.assertEqual(prefix["files"][0]["status"], "privacy_review_required")
+        labels = prefix["files"][0]["privacy_context"]["findings"][0]["context_labels"]
+        self.assertIn("non-reserved-host", labels)
+        self.assertNotIn("loopback-host", labels)
 
 
 if __name__ == "__main__":
