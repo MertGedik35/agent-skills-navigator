@@ -6,7 +6,7 @@ import os
 import stat
 from pathlib import Path
 
-MAX_INSPECT_BYTES = 256 * 1024
+from .intake_budgets import MAX_INSPECT_BYTES
 MAX_JPEG_MARKERS = 64
 MAX_WEBP_CHUNKS = 32
 PNG_SIG = b"\x89PNG\r\n\x1a\n"

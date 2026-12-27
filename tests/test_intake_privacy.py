@@ -117,9 +117,11 @@ class IntakePrivacyTests(unittest.TestCase):
                 self.assertNotIn("privileged-shell",
                                  {item["rule"] for item in operational_signals(text)})
 
-    def test_executable_bit_is_exceptional_even_for_benign_text(self):
-        self.assertEqual(classify_report(report(reviewed(b"local text", True)))["acceptance_class"],
-                         "exceptional")
+    def test_executable_bit_remains_visible_without_automatic_exclusion(self):
+        classified = classify_report(report(reviewed(b"local text", True)))
+        self.assertEqual(classified["acceptance_class"], "routine")
+        self.assertIn("executable-file", classified["signal_rules"])
+        self.assertFalse(classified["publication_authorized"])
         self.assertEqual(classify_report(report(reviewed(b"local text")))["acceptance_class"],
                          "routine")
 

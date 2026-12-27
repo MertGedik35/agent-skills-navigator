@@ -3,12 +3,17 @@ import base64
 import hashlib
 from .revision_source import checked_sha, source_location
 from .review_public_evidence import review_text
-from .intake_static_signals import operational_signals, inspection_disclaimer
+from .intake_static_signals import (
+    descriptive_mentions, operational_signals, inspection_disclaimer)
 from .intake_binary_evidence import budget_evidence, inspect_binary_bytes
 from .intake_privacy_context import privacy_finding_context
+from .intake_budgets import MAX_BLOB_BYTES, MAX_TOTAL_BYTES
+from .intake_review_records import (
+    matching_binary_review, matching_privacy_review,
+    public_binary_review, public_privacy_review)
 
-MAX_BLOB_BYTES = 256 * 1024
-MAX_TOTAL_BYTES = 2 * 1024 * 1024
+# Re-export the bounded limits used by existing callers and tests.
+__all__ = ["MAX_BLOB_BYTES", "MAX_TOTAL_BYTES", "verified_blob", "review_inventory"]
 
 
 def verified_blob(repository, sha, request, *, limit=MAX_BLOB_BYTES):
@@ -47,25 +52,43 @@ def review_inventory(repository, files, request):
             try:
                 decoded = raw.decode("utf-8")
             except UnicodeDecodeError:
-                item["status"] = "unreviewed_binary"
-                item["binary_evidence"] = inspect_binary_bytes(
-                    raw, declared_path=entry["path"])
+                _binary_item(item, entry, raw)
             else:
                 if "\x00" in decoded:
-                    item["status"] = "unreviewed_binary"
-                    item["binary_evidence"] = inspect_binary_bytes(
-                        raw, declared_path=entry["path"])
+                    _binary_item(item, entry, raw)
                 else:
                     privacy = review_text(decoded)
-                    item["status"] = "privacy_review_required" if privacy else "static_review"
-                    item["signals"] = privacy + operational_signals(decoded)
+                    item["signals"] = (privacy + operational_signals(decoded, path=entry["path"])
+                                       + descriptive_mentions(decoded))
                     if privacy:
                         item["privacy_context"] = privacy_finding_context(decoded)
+                        review = matching_privacy_review(
+                            entry, raw, privacy, item["privacy_context"])
+                        if review is None:
+                            item["status"] = "privacy_review_required"
+                        else:
+                            item["status"] = "privacy_reviewed"
+                            item["privacy_review"] = public_privacy_review(review)
+                    else:
+                        item["status"] = "static_review"
                     if entry.get("executable_bit") is True:
                         item["signals"].append({"rule": "executable-file",
                                                 "channel": "operational",
-                                                "line": None, "pointer": None})
+                                                "line": None, "pointer": None,
+                                                "context": ["finding-retained",
+                                                            "operational-requirement"]})
         results.append(item)
     result = inspection_disclaimer()
     result.update(files=results, bytes_reviewed=MAX_TOTAL_BYTES - remaining)
     return result
+
+
+def _binary_item(item, entry, raw):
+    evidence = inspect_binary_bytes(raw, declared_path=entry["path"])
+    item["binary_evidence"] = evidence
+    review = matching_binary_review(entry, evidence)
+    if review is None:
+        item["status"] = "unreviewed_binary"
+        return
+    item["status"] = "reviewed_binary"
+    item["binary_review"] = public_binary_review(review)

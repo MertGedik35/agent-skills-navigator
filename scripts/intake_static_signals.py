@@ -49,7 +49,7 @@ RULES = {
         r"\bapiKeyHelper\b",
     ),
     "paid-operation": (
-        r"\b(?:prepaid|billing|billed|credits?|pricing|paid|max_cost|insufficient_credits)\b",
+        r"\b(?:prepaid|billing|billed|credits?|paid|max_cost|insufficient_credits)\b",
         r"\bno free tier\b",
         r"\$[0-9]",
     ),
@@ -68,9 +68,50 @@ RULES = {
 }
 PATTERNS = {name: tuple(re.compile(pattern, re.I) for pattern in patterns)
             for name, patterns in RULES.items()}
+OPTIONAL_LANGUAGE = re.compile(r"\boptional(?:ly)?\b", re.I)
+API_MENTION = re.compile(r"\b(?:api|endpoint|http client)\b", re.I)
+PRICING_MENTION = re.compile(r"\b(?:pricing|free tier|price list)\b", re.I)
 
 
-def operational_signals(text):
+def operational_context(rule, line, path=None):
+    """Label descriptive vs operational context without dropping the finding."""
+    labels = ["finding-retained"]
+    if rule == "paid-operation":
+        labels.append("operational-requirement")
+    elif rule == "credential-transfer":
+        labels.append("operational-requirement")
+    elif rule in {"external-side-effect", "persistent-configuration"}:
+        labels.append("optional-operation" if OPTIONAL_LANGUAGE.search(line)
+                      else "operational-requirement")
+    else:
+        labels.append("operational-requirement")
+    if isinstance(path, str) and path.replace("\\", "/").rsplit("/", 1)[-1] == "SKILL.md":
+        labels.append("standalone-manifest")
+    elif path:
+        labels.append("supporting-file")
+    return labels
+
+
+def descriptive_mentions(text):
+    """Record pricing or API mentions that do not by themselves establish operations."""
+    if not isinstance(text, str):
+        raise ValueError("Inspection text required")
+    findings = []
+    for number, line in enumerate(text.splitlines(), 1):
+        if PRICING_MENTION.search(line) and not any(
+                pattern.search(line) for pattern in PATTERNS["paid-operation"]):
+            findings.append({"rule": "pricing-mention", "channel": "descriptive",
+                             "line": number, "pointer": None,
+                             "context": ["finding-retained", "descriptive-mention"]})
+        if API_MENTION.search(line) and not any(
+                pattern.search(line) for pattern in PATTERNS["credential-transfer"]):
+            findings.append({"rule": "api-mention", "channel": "descriptive",
+                             "line": number, "pointer": None,
+                             "context": ["finding-retained", "descriptive-mention"]})
+    return findings
+
+
+def operational_signals(text, *, path=None):
     """Return redacted rule locations from untrusted text."""
     if not isinstance(text, str):
         raise ValueError("Inspection text required")
@@ -83,7 +124,8 @@ def operational_signals(text):
                 if key not in seen:
                     seen.add(key)
                     findings.append({"rule": rule, "channel": "operational",
-                                     "line": number, "pointer": None})
+                                     "line": number, "pointer": None,
+                                     "context": operational_context(rule, line, path)})
     findings.sort(key=lambda item: (item["line"], item["rule"]))
     return findings
 

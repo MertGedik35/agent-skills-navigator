@@ -20,6 +20,7 @@ from .intake_license import license_candidates
 from .intake_pipeline import MAX_INTAKE_ENTRIES, MAX_INTAKE_REVIEW_BYTES
 from .intake_requirements import requirement_signals
 from .intake_privacy import require_skill_metadata
+from .intake_complete import file_review_complete
 from .intake_review import review_inventory, verified_blob
 from .revision_source import checked_sha, source_location, manifest_path
 
@@ -309,7 +310,7 @@ def require_reviews(reviews, skill_ids):
         raise ValueError("Revision inspection required")
     if any(not isinstance(item, dict) or not REVIEW_KEYS <= item.keys() for item in reviews):
         raise ValueError("Incomplete revision inspection")
-    if any(f.get("status") != "static_review"
+    if any(not file_review_complete(f)
            for item in reviews for f in item["static"]["files"]):
         raise ValueError("Revision inspection is incomplete")
     return reviews
@@ -422,7 +423,7 @@ def inspect_revised_skills(catalog, skill_ids, revision_records, request):
             raw.decode("utf-8"), source_path=manifest_path(source["skill_path"]),
             source_blob=manifest["blob"])
         if licenses.get("status") == "license_unknown" or any(
-                item["status"] != "static_review" for item in static["files"]):
+                not file_review_complete(item) for item in static["files"]):
             raise ValueError("Revision inspection is incomplete")
         reviews.append({"skill_id": skill_id, "inventory": files, "static": static,
                         "licenses": licenses, "requirements": requirements})

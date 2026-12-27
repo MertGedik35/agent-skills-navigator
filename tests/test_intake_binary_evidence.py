@@ -14,6 +14,7 @@ from scripts.intake_binary_evidence import (
     inspect_binary_bytes,
     inspect_binary_file,
 )
+from scripts.intake_budgets import MAX_BLOB_BYTES
 from scripts.intake_review import review_inventory
 from scripts.intake_summary import public_summary
 
@@ -84,12 +85,12 @@ class BinaryEvidenceTests(unittest.TestCase):
         self.assertFalse(evidence["publication_authorized"])
 
     def test_over_budget_bytes_are_not_parsed(self):
-        raw = PNG_1X1 + b"\x00" * (256 * 1024)
+        raw = PNG_1X1 + b"\x00" * MAX_INSPECT_BYTES
         evidence = inspect_binary_bytes(raw, declared_path="huge.png")
         self.assertEqual(evidence["inspection_status"], "over_budget")
         self.assertNotIn("sha256", evidence)
         self.assertNotIn("header", evidence)
-        budget = budget_evidence(300304, 256 * 1024)
+        budget = budget_evidence(MAX_BLOB_BYTES + 1, MAX_BLOB_BYTES)
         self.assertEqual(budget["inspection_status"], "over_budget")
         self.assertEqual(budget["acceptance_effect"], "none")
         self.assertNotIn("sha256", budget)
@@ -128,12 +129,12 @@ class BinaryEvidenceTests(unittest.TestCase):
         def request(_path):
             raise AssertionError("oversized blobs must not be fetched")
         static = review_inventory("example/sample", [{
-            "path": "examples/before.png", "blob": "a" * 40, "size": 300304,
+            "path": "examples/before.png", "blob": "a" * 40, "size": MAX_BLOB_BYTES + 1,
         }], request)
         item = static["files"][0]
         self.assertEqual(item["status"], "unreviewed_budget")
         self.assertEqual(item["binary_evidence"]["inspection_status"], "over_budget")
-        self.assertEqual(item["binary_evidence"]["size"], 300304)
+        self.assertEqual(item["binary_evidence"]["size"], MAX_BLOB_BYTES + 1)
         self.assertFalse(item["binary_evidence"]["publication_authorized"])
 
 

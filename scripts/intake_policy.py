@@ -17,7 +17,7 @@ from .revision_source import checked_sha
 REPO = "mertgedik35/awesome-agent-skills"
 POLICY_PATH = Path("governance/acceptance-policy.json")
 SCHEMA_VERSION = "1.0.0"
-POLICY_ID = "routine-acceptance-v1"
+POLICY_ID = "routine-acceptance-v2"
 GATES = ("publication", "merge")
 REQUIRED_JOBS = ("validate (3.10)", "validate (3.12)", "validate-windows")
 OWNER_EVENTS = ("workflow_dispatch",)

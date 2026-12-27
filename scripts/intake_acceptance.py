@@ -4,18 +4,23 @@ import json
 from pathlib import Path
 
 from .intake_static_signals import RULES
+from .intake_complete import file_review_complete
 from .review_public_evidence import PATTERNS as PRIVACY_RULES
 
 EXCEPTIONAL_RULES = frozenset({
-    "remote-installer", "credential-transfer", "paid-operation",
-    "persistent-configuration", "third-party-processing",
-    "authority-override", "privileged-shell", "mutable-dependency", "unapproved-transmission",
-    "executable-file",
+    "remote-installer", "authority-override", "privileged-shell",
+    "mutable-dependency", "unapproved-transmission",
+})
+DISCLOSED_OPERATIONAL_RULES = frozenset({
+    "credential-transfer", "paid-operation", "persistent-configuration",
+    "third-party-processing", "executable-file", "external-side-effect",
 })
 ELEVATED_RULES = frozenset({
-    "mutable-instruction-url", "external-side-effect",
+    "mutable-instruction-url",
 })
-KNOWN_RULES = frozenset(RULES) | frozenset(PRIVACY_RULES) | {"executable-file"}
+KNOWN_RULES = frozenset(RULES) | frozenset(PRIVACY_RULES) | {
+    "executable-file", "pricing-mention", "api-mention",
+}
 
 
 def _reviews(report):
@@ -47,10 +52,20 @@ def privacy_blocked(report):
     for review in _reviews(report):
         static = review.get("static") if isinstance(review, dict) else None
         files = static.get("files") if isinstance(static, dict) else None
-        if isinstance(files, list) and any(
-                isinstance(item, dict) and item.get("status") == "privacy_review_required"
-                for item in files):
-            return True
+        if not isinstance(files, list):
+            continue
+        for item in files:
+            if not isinstance(item, dict):
+                continue
+            if item.get("status") == "privacy_review_required":
+                return True
+            rules = {
+                signal.get("rule")
+                for signal in item.get("signals") or []
+                if isinstance(signal, dict)
+            }
+            if rules & PRIVACY_RULES.keys() and item.get("status") != "privacy_reviewed":
+                return True
     return False
 
 
@@ -69,7 +84,7 @@ def classify_report(report):
         return result
     status = report.get("status")
     reviews = _reviews(report)
-    if set(result["signal_rules"]) & PRIVACY_RULES.keys() or privacy_blocked(report):
+    if privacy_blocked(report):
         result["acceptance_reasons"] = ["privacy_review_required"]
         return result
     if status == "blocked" or any(
@@ -97,9 +112,7 @@ def classify_report(report):
         if licenses.get("status") == "license_unknown" or not licenses.get("candidates"):
             unknown_license = True
         files = static.get("files")
-        if not isinstance(files, list) or any(
-                not isinstance(item, dict) or item.get("status") != "static_review"
-                for item in files):
+        if not isinstance(files, list) or any(not file_review_complete(item) for item in files):
             incomplete = True
     if incomplete:
         reasons.append("incomplete_review")
@@ -108,6 +121,7 @@ def classify_report(report):
     rules = set(result["signal_rules"])
     exceptional = sorted(rules & EXCEPTIONAL_RULES)
     elevated = sorted(rules & ELEVATED_RULES)
+    disclosed = sorted(rules & DISCLOSED_OPERATIONAL_RULES)
     reasons.extend(exceptional)
     if incomplete or unknown_license or exceptional:
         result["acceptance_class"] = "exceptional"
@@ -116,11 +130,14 @@ def classify_report(report):
         return result
     if elevated:
         result["acceptance_class"] = "elevated"
-        result["acceptance_reasons"] = elevated
+        result["acceptance_reasons"] = elevated + disclosed
         result["next_action"] = "owner_review"
         return result
     result["acceptance_class"] = "routine"
-    result["acceptance_reasons"] = ["catalog_addition_ready_for_owner_digest"]
+    result["acceptance_reasons"] = (
+        ["catalog_addition_ready_for_owner_digest"] + disclosed
+        if disclosed else ["catalog_addition_ready_for_owner_digest"]
+    )
     result["next_action"] = "owner_review"
     return result
 

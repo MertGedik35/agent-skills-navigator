@@ -5,11 +5,9 @@ from .intake_inventory import inventory
 from .intake_review import review_inventory, verified_blob
 from .intake_license import license_candidates
 from .intake_requirements import requirement_signals
+from .intake_complete import file_review_complete
+from .intake_budgets import MAX_INTAKE_ENTRIES, MAX_INTAKE_REVIEW_BYTES
 from .revision_source import manifest_path
-
-
-MAX_INTAKE_REVIEW_BYTES = 16 * 1024 * 1024
-MAX_INTAKE_ENTRIES = 16384
 
 
 def pause_accounting(transport):
@@ -60,7 +58,7 @@ def inspect_contribution(base, proposed, *, base_sha, head_sha, observed_on,
                                       "static": static, "licenses": licenses,
                                       "requirements": requirements})
             if licenses["status"] == "license_unknown" or any(
-                    f["status"] != "static_review" for f in static["files"]):
+                    not file_review_complete(f) for f in static["files"]):
                 report["status"] = "blocked"
         except Exception as exc:
             # Never include untrusted exception text or silently accept a partial scan.

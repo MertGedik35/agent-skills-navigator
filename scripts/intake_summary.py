@@ -3,6 +3,7 @@ import json
 import sys
 from pathlib import Path
 from .intake_acceptance import classify_report
+from .intake_complete import file_review_complete
 from .revision_source import checked_sha
 
 SAFE_FILE_BLOCKS = {
@@ -39,7 +40,7 @@ def block_reasons(report, reviews):
             continue
         for item in files:
             status = item.get("status") if isinstance(item, dict) else None
-            if status != "static_review":
+            if not file_review_complete(item):
                 found.add(SAFE_FILE_BLOCKS.get(status, "incomplete_static_review"))
     if not found:
         found.add("inspection_blocked")
