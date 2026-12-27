@@ -926,6 +926,264 @@
           "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
         }
       ]
+    },
+    {
+      "skill_id": "anthropics/skills@pdf",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "ff7f37394819e5fa311324f953e3c0053a12309d",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pypdf",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pdfplumber",
+          "necessity": "conditional",
+          "condition": "When extracting text with layout or tables",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pandas",
+          "necessity": "conditional",
+          "condition": "When combining extracted tables into a spreadsheet",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.reportlab",
+          "necessity": "conditional",
+          "condition": "When creating a new PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "filesystem.pdf-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.poppler-pdftotext",
+          "necessity": "conditional",
+          "condition": "When using the documented pdftotext command-line path",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.poppler-pdfimages",
+          "necessity": "conditional",
+          "condition": "When extracting embedded images with pdfimages",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.qpdf",
+          "necessity": "conditional",
+          "condition": "When using the documented qpdf command-line path",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.pdftk",
+          "necessity": "conditional",
+          "condition": "When pdftk is available and selected for merge, split or rotate",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pytesseract",
+          "necessity": "conditional",
+          "condition": "When OCR is required for a scanned PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pdf2image",
+          "necessity": "conditional",
+          "condition": "When OCR is required for a scanned PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "reference.forms.md",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "reference.reference.md",
+          "necessity": "conditional",
+          "condition": "When advanced libraries, JavaScript tooling or troubleshooting guidance is needed",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "tool.bundled-pdf-form-scripts",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "runtime.python",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form with the bundled scripts",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "runtime.imagemagick",
+          "necessity": "conditional",
+          "condition": "When non-fillable form fields require visual coordinate refinement",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "library.pypdfium2",
+          "necessity": "conditional",
+          "condition": "When using the advanced rendering or text-extraction path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pillow",
+          "necessity": "conditional",
+          "condition": "When rendering PDF pages to images with pypdfium2",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "conditional",
+          "condition": "When using the documented pdf-lib JavaScript path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pdf-lib",
+          "necessity": "conditional",
+          "condition": "When using the documented pdf-lib JavaScript path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pdfjs-dist",
+          "necessity": "conditional",
+          "condition": "When rendering or extracting PDF content in a browser with PDF.js",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "runtime.poppler-pdftoppm",
+          "necessity": "conditional",
+          "condition": "When converting PDF pages to images with pdftoppm",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "aad9fca510bd437479fdd5f55cbd70247f7b5780",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "library.openpyxl",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "library.pandas",
+          "necessity": "conditional",
+          "condition": "When bulk spreadsheet data is read or written",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.markitdown",
+          "necessity": "conditional",
+          "condition": "When taking a quick look at sheet contents",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.pip",
+          "necessity": "conditional",
+          "condition": "When a required import fails or the markitdown command is missing",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "filesystem.workbook-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.recalc.py",
+          "necessity": "conditional",
+          "condition": "When the workbook contains formulas",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.scripts-office-soffice",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated in the documented sandboxed helper path",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "required",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        },
+        {
+          "capability": "filesystem.workbook-write",
+          "necessity": "required",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        },
+        {
+          "capability": "library.openpyxl",
+          "necessity": "conditional",
+          "condition": "When XML formula scanning fails and recalc.py falls back to openpyxl",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        }
+      ]
     }
+
   ]
 }
