@@ -4816,6 +4816,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "44832c77908c2707538dbf819ea736380c8cde43",
+      "directory_tree": "8f8e998fbe782e8623e0869f923b3b39fc2c4f10",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ai"
+      }
     }
   ]
 }
