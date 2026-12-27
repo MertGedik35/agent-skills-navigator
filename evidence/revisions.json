@@ -4804,6 +4804,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/audio-design"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
+      "directory_tree": "025b0d3cefefc9bb3f55324d92a53d45bb9bfd86",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai"
+      }
     }
   ]
 }
