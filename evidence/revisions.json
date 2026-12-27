@@ -4888,6 +4888,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/physics-tuning"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@procedural-gen",
+      "commit": "fa225efc335f1b5f0cbd1693418417b7594d5f17",
+      "manifest_blob": "abf5f9b99d70cc69e6a73ba64df78bb99f6f239e",
+      "directory_tree": "899ad70d52a9cb4a158eaec5e7c9de23366f3fe4",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/procedural-gen"
+      }
     }
   ]
 }
