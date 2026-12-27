@@ -4744,6 +4744,18 @@
         "repository": "magichourhq/skills",
         "skill_path": "skills/magic-hour-media"
       }
+    },
+    {
+      "skill_id": "emilkowalski/skills@animation-vocabulary",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "manifest_blob": "eddec930b534c830fca17f0c3c30e22206d83f34",
+      "directory_tree": "1b823c74ed5948137caa1c0677be40788fbb3de8",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "skill_path": "skills/animation-vocabulary"
+      }
     }
   ]
 }
