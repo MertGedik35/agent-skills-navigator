@@ -326,17 +326,6 @@
       "stars_change": 1,
       "change_since": "2026-12-18"
     },
-    "emilkowalski/skills": {
-      "stars": 68576,
-      "forks": 4192,
-      "stars_display": "68,576",
-      "forks_display": "4,192",
-      "precision": "exact",
-      "source": "https://api.github.com/repos/emilkowalski/skills",
-      "observed_on": "2026-12-27",
-      "pushed_at": "2026-12-26T23:32:31Z",
-      "archived": false
-    },
     "openai/skills": {
       "stars": 30792,
       "forks": 2216,

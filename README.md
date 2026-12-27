@@ -106,7 +106,6 @@ These are observations, not editorial quality scores. Install figures come from 
 | [anthropics/skills](https://github.com/anthropics/skills) | [212,216](https://api.github.com/repos/anthropics/skills) | [24,743](https://api.github.com/repos/anthropics/skills) | 17 | 2026-12-25 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | [126,750](https://api.github.com/repos/addyosmani/agent-skills) | [13,182](https://api.github.com/repos/addyosmani/agent-skills) | 26 | 2026-12-25 |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | [113,808](https://api.github.com/repos/heygen-com/hyperframes) | [10,777](https://api.github.com/repos/heygen-com/hyperframes) | 4 | 2026-12-25 |
-| [emilkowalski/skills](https://github.com/emilkowalski/skills) | [68,576](https://api.github.com/repos/emilkowalski/skills) | [4,192](https://api.github.com/repos/emilkowalski/skills) | 1 | 2026-12-27 |
 | [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | [68,452](https://api.github.com/repos/coreyhaines31/marketingskills) | [10,259](https://api.github.com/repos/coreyhaines31/marketingskills) | 15 | 2026-12-25 |
 | [K-Dense-AI/scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | [61,724](https://api.github.com/repos/K-Dense-AI/scientific-agent-skills) | [5,375](https://api.github.com/repos/K-Dense-AI/scientific-agent-skills) | 22 | 2026-12-25 |
 | [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) | [56,833](https://api.github.com/repos/vercel-labs/agent-browser) | [3,921](https://api.github.com/repos/vercel-labs/agent-browser) | 1 | 2026-12-25 |
@@ -121,6 +120,7 @@ These are observations, not editorial quality scores. Install figures come from 
 | [remotion-dev/skills](https://github.com/remotion-dev/skills) | [10,244](https://api.github.com/repos/remotion-dev/skills) | [1,173](https://api.github.com/repos/remotion-dev/skills) | 1 | 2026-12-25 |
 | [trailofbits/skills](https://github.com/trailofbits/skills) | [9,156](https://api.github.com/repos/trailofbits/skills) | [813](https://api.github.com/repos/trailofbits/skills) | 8 | 2026-12-25 |
 | [expo/skills](https://github.com/expo/skills) | [4,462](https://api.github.com/repos/expo/skills) | [305](https://api.github.com/repos/expo/skills) | 4 | 2026-12-25 |
+| [cloudflare/skills](https://github.com/cloudflare/skills) | [3,784](https://api.github.com/repos/cloudflare/skills) | [402](https://api.github.com/repos/cloudflare/skills) | 2 | 2026-12-25 |
 
 </details>
 
