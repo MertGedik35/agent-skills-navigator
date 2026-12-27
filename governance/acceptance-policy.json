@@ -16,6 +16,6 @@
     "validate (3.12)",
     "validate-windows"
   ],
-  "revoked_prs": [],
+  "revoked_prs": [137],
   "revoked_digests": []
 }

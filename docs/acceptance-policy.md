@@ -13,7 +13,7 @@ Emergency disable:
 - set `enabled` to `false`, `revoked` to `true`, or `emergency_disable` to `true` in the policy record on `main`
 - or set the repository variable `ACCEPTANCE_AUTOMATION` to `disabled`
 
-Revoke a contribution or digest by adding it to `revoked_prs` or `revoked_digests`. A later source-head change, reviewed-content change, report change, candidate-file change or applicable policy change invalidates outstanding digests. A `main` advance still requires a fresh catalog candidate because generated files bind current `main`. Unchanged upstream blob identities and matching identity-bound review records do not require repeating binary or privacy human review. Fresh routine decisions may be authorized by this standing policy after reinspection. Stale digests are never reused.
+Revoke a contribution or digest by adding it to `revoked_prs` or `revoked_digests`. Pull request 137 remains revoked while the submitted pin is missing an imported module and the license attribution is unresolved. A later source-head change, reviewed-content change, report change, candidate-file change or applicable policy change invalidates outstanding digests. A `main` advance still requires a fresh catalog candidate because generated files bind current `main`. Unchanged upstream blob identities and matching identity-bound review records do not require repeating binary or privacy human review. Fresh routine decisions may be authorized by this standing policy after reinspection. Stale digests are never reused.
 
 ## Classes
 
@@ -46,7 +46,8 @@ Owner `workflow_dispatch` publication remains available for elevated and excepti
 
 - Inspect, regenerate, classify, refresh after base drift, retry provider pauses, and verify exact candidate CI
 - Open read-only intake automatically for eligible non-draft contributor pull requests targeting `main`
-- Prepare and publish routine candidates in a bounded batch against one `main` SHA
+- Prepare and publish routine candidates in a bounded batch against one `main` SHA, oldest waiting fork first
+- Honor owner dispatch of the standing-policy workflow as the publication gate, not as the separate digest-approval publication path
 - Merge one routine candidate only after the separate merge gate succeeds
 - Keep original contributor pull requests, attribution and evidence history
 - Emit machine-readable authorization receipts and audit artifacts
