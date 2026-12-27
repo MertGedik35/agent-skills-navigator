@@ -4852,6 +4852,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/game-visuals"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@input-systems",
+      "commit": "ae0d3d7ac52b431181be364e664db4a9f156f3e1",
+      "manifest_blob": "2bb8a8a5ae9eff04024ec87f3b4ad5e2e8dbe85a",
+      "directory_tree": "5fad5735127f9f60248a5abf9813c53db265757c",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/input-systems"
+      }
     }
   ]
 }
