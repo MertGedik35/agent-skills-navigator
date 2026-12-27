@@ -4876,6 +4876,18 @@
         "repository": "gamedev-skills/awesome-gamedev-agent-skills",
         "skill_path": "skills/disciplines/level-design"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@physics-tuning",
+      "commit": "cdfcaa40959dc5d3297a4e9d3871d44e1238139d",
+      "manifest_blob": "0eae2290cd40bf0d677675ee5ebcf822717fcd99",
+      "directory_tree": "366102ccd9809260ce5f563ecdc18d1a365cac25",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/physics-tuning"
+      }
     }
   ]
 }
