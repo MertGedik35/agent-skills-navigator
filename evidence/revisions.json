@@ -2,6 +2,486 @@
   "schema_version": "1.0.0",
   "records": [
     {
+      "skill_id": "a7s-ai/a7s@a7s-analytics",
+      "commit": "2ebe5f17458cd4c5c026d88a8c0442d3f89e6ce7",
+      "manifest_blob": "adac6187cf0c0573671bd2191c0610ce727aa66a",
+      "directory_tree": "29f230f7ad879429db9d30bdb196b0e311196b0c",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "A7s-AI/a7s",
+        "skill_path": "skills/a7s-analytics"
+      }
+    },
+    {
+      "skill_id": "acedatacloud/skills@ace-music",
+      "commit": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca",
+      "manifest_blob": "042875544b8b8517233ce658226814190021054f",
+      "directory_tree": "59ebd359e3ebceb4e585fec74121e3cd5488635b",
+      "declared_version": null,
+      "observed_on": "2026-12-23",
+      "source": {
+        "repository": "AceDataCloud/Skills",
+        "skill_path": "skills/ace-music"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@accessibility-engineering",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "6ac467875c614a3354a4df1afa432ab02d4bc705",
+      "directory_tree": "6f11b889e66d5d7a680bf4d832990a57c1b2b200",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/accessibility-engineering"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@api-and-interface-design",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "ce58d72ed0ee6568400f36564c94becfaeede717",
+      "directory_tree": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/api-and-interface-design"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@api-and-interface-design",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "570ab9b81946b77ec6946d0793cf79174a93fd1f",
+      "directory_tree": "b41ea7cda97cfc5bb61ef427291749d6eb5600e3",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/api-and-interface-design"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@browser-testing-with-devtools",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "2603f1b55e40d007fdd5cd4be2c1356497abda65",
+      "directory_tree": "591b5fcb5be0acb27b8cbc4ce23b57fce761c8c6",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/browser-testing-with-devtools"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@ci-cd-and-automation",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "4518d187e608e30df5c3d891bce34063c0296cd4",
+      "directory_tree": "d9ba57c38715e4bd42de76f7031dd4a2bfc262b0",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/ci-cd-and-automation"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@code-review-and-quality",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "24607e441094e345150cdf714bc86c11f928d987",
+      "directory_tree": "0019a7c5b6809318468f78caf8625b8b36115517",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/code-review-and-quality"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@code-simplification",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
+      "directory_tree": "957272f55c03d2aacd8292ee6ee8e74ea33692bb",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/code-simplification"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@constraint-driven-development",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "843ed4533ca6a2a45538df7ca5130660aa98e4cb",
+      "directory_tree": "18513a0554b053f24227808e8541bfda5c658060",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/constraint-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@context-engineering",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "7c8084e595107679326e5beed531f2cd3a1a8b84",
+      "directory_tree": "832e0da13e4f6e786eb245966441905438c38a43",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/context-engineering"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@debugging-and-error-recovery",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "cd94378e451f46a1a51469c82047b8e72d232247",
+      "directory_tree": "2b3752dc81eaffb557c53d8c28894a2171b5f9bb",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/debugging-and-error-recovery"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@deprecation-and-migration",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "217ce3ea83dc3e97eb4eab392e35fad6f80135eb",
+      "directory_tree": "d52c3a37384cda95c5a5b2741b6c38ee36b66321",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/deprecation-and-migration"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@deprecation-and-migration",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "ac1e80383829f741b2f50b1f643ef799a5cb98f2",
+      "directory_tree": "b19e108d0ba512dbcaa83b32c5249560e3e55a9a",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/deprecation-and-migration"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@documentation-and-adrs",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
+      "directory_tree": "8802548e2186b1c32f371d858221b48ba4a0aa48",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/documentation-and-adrs"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@doubt-driven-development",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "482bb4253ad86e1abdc2a55ee759b7139aaf35da",
+      "directory_tree": "1355f19cedf0f7b5ff8c49555f66c8263a297484",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/doubt-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@frontend-ui-engineering",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "c5ec02757954ef063fbe312a6dfd4f983f80e1f5",
+      "directory_tree": "303ae787dcc902cafcefd724780be18b9c9ff9f3",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/frontend-ui-engineering"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@git-workflow-and-versioning",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514",
+      "directory_tree": "04ffa0aec0cc270cf41fe837640f576ab85d8a44",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/git-workflow-and-versioning"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@idea-refine",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "e2a2be0bead74b2916979bfddde38eff24a67ba6",
+      "directory_tree": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/idea-refine"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@incremental-implementation",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "141010b667e6771779c1cc50a1b7d3b39ad300a3",
+      "directory_tree": "14b65b99ad49530423806aaef3a18d0497a7bf5b",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/incremental-implementation"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@interview-me",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "200f9186ffa234708aa5deec1946c6dfcb7a7335",
+      "directory_tree": "2a391376521dee060881b7edc676e58a564616f2",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/interview-me"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@observability-and-instrumentation",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "7cfd593d226bf66bdd557a2f248e6f95780d618e",
+      "directory_tree": "4bc76abba5f1da6938e3c9026dbd27dc33db053f",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/observability-and-instrumentation"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@performance-optimization",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
+      "directory_tree": "c831870d50f898dceef150129045387faf2f4cbc",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/performance-optimization"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@performance-optimization",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
+      "directory_tree": "55c34ac83fbc856356106a639495c408cfba2da2",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/performance-optimization"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@planning-and-task-breakdown",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "a30ecd63ffb7009dc9b4187918fc8838c5697354",
+      "directory_tree": "78a685ef05e26464f612b8b08415878cd086cf58",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/planning-and-task-breakdown"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@security-and-hardening",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
+      "directory_tree": "54f8c9d0a8ddf101c6f60f7b9491f5f178fcd4c4",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/security-and-hardening"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@security-and-hardening",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
+      "directory_tree": "a15aacb706c53726989d400277d6d68e803fa980",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/security-and-hardening"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@shipping-and-launch",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
+      "directory_tree": "7621d8e8ab98df92413d4fd0076d0d7a42a7187d",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/shipping-and-launch"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@source-driven-development",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a",
+      "directory_tree": "6dc5f4dc875a4fcd7829fd4eb4c75c43a729bfe0",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/source-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@spec-driven-development",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "b96b9f757adcff8c71ab9da3bce638791763a8fa",
+      "directory_tree": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/spec-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@spec-driven-development",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "f2388adb6343a5fce6d634510b4d7d1190f6ac8c",
+      "directory_tree": "04dedb0f128b2839f0224a784769f9804de406dd",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/spec-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@test-driven-development",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "aa28050a4533a06fdd02e50102649705878e0b24",
+      "directory_tree": "bcd143425480f3ee2740e4fbdf3bb6d5d29c915d",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/test-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@test-driven-development",
+      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "manifest_blob": "1c0ff2efc21f4a9bd91c17ae45ee669787235826",
+      "directory_tree": "889bcaa2792aef816671ea4e52bc313a8542c0c4",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/test-driven-development"
+      }
+    },
+    {
+      "skill_id": "addyosmani/agent-skills@using-agent-skills",
+      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "manifest_blob": "30e644445003bb0a73cd38965ca8f11166333734",
+      "directory_tree": "e85d7eed879eba506ce48b8c014b903b2359a686",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "addyosmani/agent-skills",
+        "skill_path": "skills/using-agent-skills"
+      }
+    },
+    {
+      "skill_id": "al-global-org/martllm@uberllm",
+      "commit": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c",
+      "manifest_blob": "da7a6c893047209bdff98edac44980b6763513ea",
+      "directory_tree": "26d1b3631555b0c2841dc98fd72a5e98be99cde2",
+      "declared_version": null,
+      "observed_on": "2026-12-23",
+      "source": {
+        "repository": "AL-Global-Org/martllm",
+        "skill_path": "skills/uberllm"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@code-review-checklist",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "72b722cc7bf7062442c747316f4e7ca0b7187359",
+      "directory_tree": "0b61721ffbfe8e42a17ab6621dd6bd5dba6b49d7",
+      "declared_version": null,
+      "observed_on": "2026-12-21",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/code-review-checklist"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@deep-research-framework",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "54863485bcf93348bbd6d2815fa6386775550b34",
+      "directory_tree": "f75eed6d5b601e4204646532935b07c546d8d9bc",
+      "declared_version": null,
+      "observed_on": "2026-12-21",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/deep-research-framework"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@git-commit-message",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "0bf393e1703832c462cc801006f172da9d04d381",
+      "directory_tree": "d8c12aba66309d4fd3ceef55e865cad7975d7c1c",
+      "declared_version": null,
+      "observed_on": "2026-12-21",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/git-commit-message"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@meeting-notes",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
+      "directory_tree": "d09090ba5a4a46dcdc7e610d76c9d8f4e79b6abc",
+      "declared_version": null,
+      "observed_on": "2026-12-21",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/meeting-notes"
+      }
+    },
+    {
+      "skill_id": "alapha888/agent-skills-en@tech-writing-proofread",
+      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
+      "manifest_blob": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
+      "directory_tree": "9316f9aabe15758eb9724ef828f72fdb5cd37eee",
+      "declared_version": null,
+      "observed_on": "2026-12-21",
+      "source": {
+        "repository": "alapha888/agent-skills-en",
+        "skill_path": "skills/tech-writing-proofread"
+      }
+    },
+    {
       "skill_id": "angular/skills@angular-developer",
       "commit": "34c46bc347b714bf6872d932c90fcda00a7b77c1",
       "manifest_blob": "2f19bafa4d6183acc7c5f1fd1af04cefb49e6771",
@@ -380,6 +860,18 @@
       "directory_tree": "aad9fca510bd437479fdd5f55cbd70247f7b5780",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "bereach-ai/linkedin-prospecting-skills@linkedin-outreach-method",
+      "commit": "2c4a165ec37b5a7c3cbf1d498eedaeb3d7e25045",
+      "manifest_blob": "d9c2c97049fe95d7149f1070b328c915617df07f",
+      "directory_tree": "11547c6369bb05d8fc8558cf0a09efb0770e7967",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "bereach-ai/linkedin-prospecting-skills",
+        "skill_path": "skills/linkedin-outreach-method"
+      }
     },
     {
       "skill_id": "clickhouse/agent-skills@chdb-sql",
@@ -862,6 +1354,42 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "emilkowalski/skills@animation-vocabulary",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "manifest_blob": "eddec930b534c830fca17f0c3c30e22206d83f34",
+      "directory_tree": "1b823c74ed5948137caa1c0677be40788fbb3de8",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "skill_path": "skills/animation-vocabulary"
+      }
+    },
+    {
+      "skill_id": "emilkowalski/skills@apple-design",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "manifest_blob": "3dac1617246b19928a029be06c31c1a727aac8a9",
+      "directory_tree": "1827ebcbc388c42c40c532af39907bf4cfa70b34",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "skill_path": "skills/apple-design"
+      }
+    },
+    {
+      "skill_id": "emilkowalski/skills@ask-emil",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "manifest_blob": "90224b42369e330a1f912254830199ee68b28e5e",
+      "directory_tree": "1603733c55d403fd22e7a4b59100da6ed85ce182",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "skill_path": "skills/ask-emil"
+      }
+    },
+    {
       "skill_id": "expo/skills@expo-data-fetching",
       "commit": "759923e0f388dbdab41d014a47fbf87a74bf6621",
       "manifest_blob": "19c214e95dd7e061f39d0ee38970e683d5e2a967",
@@ -940,6 +1468,90 @@
       "directory_tree": "0be6f573c056a54d1e1d2c3827531cfd54a5791c",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
+      "directory_tree": "025b0d3cefefc9bb3f55324d92a53d45bb9bfd86",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5",
+      "directory_tree": "e57157d78021f9e2b5ad6c63871ad13edc978995",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/audio-design"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@camera-systems",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea",
+      "directory_tree": "b2e002e3b1e15b07151e121b1bfddefa56bccb22",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/camera-systems"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "44832c77908c2707538dbf819ea736380c8cde43",
+      "directory_tree": "8f8e998fbe782e8623e0869f923b3b39fc2c4f10",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ai"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0",
+      "directory_tree": "8818639328814dffef49603843606121a4c22f18",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ui-ux"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
+      "directory_tree": "46730420efa3784d3613fddd89a37222bd42a59b",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-visuals"
+      }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@input-systems",
+      "commit": "ae0d3d7ac52b431181be364e664db4a9f156f3e1",
+      "manifest_blob": "2bb8a8a5ae9eff04024ec87f3b4ad5e2e8dbe85a",
+      "directory_tree": "5fad5735127f9f60248a5abf9813c53db265757c",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/input-systems"
+      }
     },
     {
       "skill_id": "getsentry/skills@agents-md",
@@ -1362,6 +1974,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "googlechrome/modern-web-guidance@modern-web-guidance",
+      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
+      "manifest_blob": "17be89da28ec66494b5b1653ef9cd2b0b7d661f5",
+      "directory_tree": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "GoogleChrome/modern-web-guidance",
+        "skill_path": "skills/modern-web-guidance"
+      }
+    },
+    {
       "skill_id": "googleworkspace/cli@gws-calendar",
       "commit": "a03c82b813732736e64d62910fd98f48b01a40c7",
       "manifest_blob": "08e134ce7c2167ec0284f6f09bca5ee8d66eb7bd",
@@ -1662,6 +2286,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "heygen-com/hyperframes@figma",
+      "commit": "8639216b151c2ccf8a173b0a13d7c1a5e4d3034c",
+      "manifest_blob": "e08a45ce67d1ae99ffbed32987a7b504d9aca226",
+      "directory_tree": "a3fc04ca5681a0e1d9eb80ce4f99851ff64b550f",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "skill_path": "skills/figma"
+      }
+    },
+    {
       "skill_id": "heygen-com/hyperframes@hyperframes",
       "commit": "c2c28794160d0334d085ead940a123a3c7a7db35",
       "manifest_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202",
@@ -1720,6 +2356,18 @@
       "directory_tree": "113f8ad097bded6442e40e471ea90d40c122f348",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "heygen-com/hyperframes@slideshow",
+      "commit": "8639216b151c2ccf8a173b0a13d7c1a5e4d3034c",
+      "manifest_blob": "b14607e1ecd0d63e9067a44a790b0faf76bdd3aa",
+      "directory_tree": "b6eff9a7e087a4b6e259cdeebe204dbd6ba2d8fd",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "heygen-com/hyperframes",
+        "skill_path": "skills/slideshow"
+      }
     },
     {
       "skill_id": "huggingface/skills@hf-cli",
@@ -2342,6 +2990,54 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "krautdawg/spiral-self-improvement-loops@spiral",
+      "commit": "36aa683b7767fa4a6d44d68f012e6f12feae0a23",
+      "manifest_blob": "3aa2e05932d691a99a60e6f5094b2e49377cadc6",
+      "directory_tree": "735eade1c4bd658e2a6686035d60cbe223f942e5",
+      "declared_version": null,
+      "observed_on": "2026-12-26",
+      "source": {
+        "repository": "krautdawg/spiral-self-improvement-loops",
+        "skill_path": "plugins/spiral/skills/spiral"
+      }
+    },
+    {
+      "skill_id": "leadsets/leadsets-skills@outbound-prospect-list",
+      "commit": "cc01ac40ba69ec0b19852bf938195ab4c41200ed",
+      "manifest_blob": "bff4cc79384cec9bc9de1716a4e47d0ae4ce216d",
+      "directory_tree": "17cf6d93dcc5879655a4526795a3134f286217bf",
+      "declared_version": "1.0",
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "leadsets/leadsets-skills",
+        "skill_path": "skills/outbound-prospect-list"
+      }
+    },
+    {
+      "skill_id": "lynote-ai/ai-study-agent@ai-tutor",
+      "commit": "b3eb53e690e30ce166ef1077a28ebbafeefaebf6",
+      "manifest_blob": "fb753f184b63f8b68dc25186bacbbd44dfc0dec8",
+      "directory_tree": "87f3994d09832a96c85296f6e9a08b0f3eb73475",
+      "declared_version": null,
+      "observed_on": "2026-12-23",
+      "source": {
+        "repository": "lynote-ai/ai-study-agent",
+        "skill_path": "skills/ai-tutor"
+      }
+    },
+    {
+      "skill_id": "magichourhq/skills@magic-hour-media",
+      "commit": "39ba5c05944e7333e617924a3a0f924a8f062a5d",
+      "manifest_blob": "3b2f82c3576ff47d4487bf1bf222ca122fcc99bf",
+      "directory_tree": "923e3bb1e724d795e3f27877339d0d13fbb6f2dd",
+      "declared_version": null,
+      "observed_on": "2026-12-26",
+      "source": {
+        "repository": "magichourhq/skills",
+        "skill_path": "skills/magic-hour-media"
+      }
+    },
+    {
       "skill_id": "mattpocock/skills@code-review",
       "commit": "61703f8f71d668e40369940cc95e0d758d02e67b",
       "manifest_blob": "fff8fcd6ef95b61c3d7deaa2b6d65b5be1a71ef5",
@@ -2420,6 +3116,18 @@
       "directory_tree": "6e2e1a485c9806f700102f7da1a5b0fa8a851dda",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "mattpocock/skills@domain-modeling",
+      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "manifest_blob": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
+      "directory_tree": "90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "mattpocock/skills",
+        "skill_path": "skills/engineering/domain-modeling"
+      }
     },
     {
       "skill_id": "mattpocock/skills@grill-me",
@@ -3122,6 +3830,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "sldgtr/video2skill@video2skill",
+      "commit": "fd36e87ac68303a5d6b33e0466623c6a445f2468",
+      "manifest_blob": "21e1244e36332654060000e0dee6fa224d2b1150",
+      "directory_tree": "e5910be3762e21223d176d76eac67c9abc40a7f3",
+      "declared_version": null,
+      "observed_on": "2026-12-26",
+      "source": {
+        "repository": "sldgtr/video2skill",
+        "skill_path": "skills/video2skill"
+      }
+    },
+    {
       "skill_id": "supabase/agent-skills@supabase",
       "commit": "c9be0e931b7930f7d02126d04774d904c381e7d7",
       "manifest_blob": "66093e0a0f8d9268094c1a4b38c04419b787ca89",
@@ -3160,6 +3880,42 @@
       "directory_tree": "27bde25111c4cd5e6f803fc9db5fbffe27bb26cf",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "swswordholy-tech/agentschat@agentschat",
+      "commit": "d084aae75e2a38bc9eb7c9f19447c82dc2448933",
+      "manifest_blob": "2b5fbcf77f51304b24959886afa25dae66bfddf0",
+      "directory_tree": "448177c6759339e319344fe238929d4765f76e6d",
+      "declared_version": null,
+      "observed_on": "2026-12-26",
+      "source": {
+        "repository": "swswordholy-tech/AgentsChat",
+        "skill_path": "plugins/agentschat-claude/skills/agentschat"
+      }
+    },
+    {
+      "skill_id": "taskade/skills@taskade-api",
+      "commit": "4cc74886f817bec54600aea8824fe449c2ef5ad9",
+      "manifest_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db",
+      "directory_tree": "abd52ed64a7d72a98dfec4322df2aebf28682bae",
+      "declared_version": null,
+      "observed_on": "2026-12-24",
+      "source": {
+        "repository": "taskade/skills",
+        "skill_path": "plugins/taskade/skills/taskade-api"
+      }
+    },
+    {
+      "skill_id": "taskade/skills@taskade-launch-app",
+      "commit": "4012e0c9c2a563d9a23b1b68d5a76a6fa19ac930",
+      "manifest_blob": "317eba3f45ad63358549343d513c9a535c15db3a",
+      "directory_tree": "a2ec1b6c7eb10e5ae685f427b793d4fa12af14ff",
+      "declared_version": null,
+      "observed_on": "2026-12-23",
+      "source": {
+        "repository": "taskade/skills",
+        "skill_path": "plugins/taskade/skills/taskade-launch-app"
+      }
     },
     {
       "skill_id": "trailofbits/skills@audit-context-building",
@@ -3320,6 +4076,30 @@
       "directory_tree": "8e366e9ce6ca575b0b803db28472efcf6507b335",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "tszones/heroui-editor@heroui-editor",
+      "commit": "4274d1ea281acb9ee3a0f405834b03c7954edf19",
+      "manifest_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f",
+      "directory_tree": "c5a2660e36e8bc050c49017367d005f3e29db52d",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "tszones/heroui-editor",
+        "skill_path": "skills/heroui-editor"
+      }
+    },
+    {
+      "skill_id": "tubeagentkit/youtube-transcript-skills@youtube-transcript",
+      "commit": "d08a9c2301a869bd58fa03a11f6391e41cd860b6",
+      "manifest_blob": "971ef18794c99c5a296843543f417f1f004c34b9",
+      "directory_tree": "66cd0b4b9db6ceee11a6e415b215421de0d536a9",
+      "declared_version": null,
+      "observed_on": "2026-12-20",
+      "source": {
+        "repository": "tubeagentkit/youtube-transcript-skills",
+        "skill_path": "skills/youtube-transcript"
+      }
     },
     {
       "skill_id": "vercel-labs/agent-browser@agent-browser",
@@ -3562,6 +4342,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "wshobson/agents@airflow-dag-patterns",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "46f7e4a1fff908832df88ffd6ba95fcd6ba63b8b",
+      "directory_tree": "bde8a3a6cdae1c4f294608e2f8a8b019e13eb127",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/airflow-dag-patterns"
+      }
+    },
+    {
       "skill_id": "wshobson/agents@api-design-principles",
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "manifest_blob": "e914fb423af914a6213a72ea537df179a7768233",
@@ -3660,6 +4452,18 @@
       "directory_tree": "e149c70ad429c530988f8379233f83cdcaa637f3",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "wshobson/agents@dbt-transformation-patterns",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "9ee6a96b947cb260a14ad51ae85fec4da13073f0",
+      "directory_tree": "f4b8e9d138422f1839af689e3d4f1744f5db1184",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/dbt-transformation-patterns"
+      }
     },
     {
       "skill_id": "wshobson/agents@distributed-tracing",
@@ -3822,6 +4626,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "wshobson/agents@nodejs-backend-patterns",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "516bae620afc0afa257fed08e3def7549e6a33fb",
+      "directory_tree": "866412c7f65d88809db07ca4470c30cc287745ad",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/javascript-typescript/skills/nodejs-backend-patterns"
+      }
+    },
+    {
       "skill_id": "wshobson/agents@python-packaging",
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "manifest_blob": "c594b06b0dad18178133aab80fdc18f0bc719a31",
@@ -3902,6 +4718,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "wshobson/agents@rust-async-patterns",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "2f054a194946a99542efd937a2eaa3ec55b27ff7",
+      "directory_tree": "13ae57c1969eff1d923c9808e1223b88e0cdd8e4",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/systems-programming/skills/rust-async-patterns"
+      }
+    },
+    {
       "skill_id": "wshobson/agents@screen-reader-testing",
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "manifest_blob": "8d6c003befb793a0fc298fd96e42cc60f175b7e8",
@@ -3920,6 +4748,18 @@
       "directory_tree": "b1975b8e66ff0fe2a979e941d69359150ed124fe",
       "declared_version": null,
       "observed_on": "2026-12-19"
+    },
+    {
+      "skill_id": "wshobson/agents@screen-reader-testing",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "40995c35fad5fe30d6c118bae06d41c66344ef00",
+      "directory_tree": "4072fa9b2d5ba98b6387976ce7ed8e5d2339bae8",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/accessibility-compliance/skills/screen-reader-testing"
+      }
     },
     {
       "skill_id": "wshobson/agents@slo-implementation",
@@ -3962,6 +4802,18 @@
       "observed_on": "2026-12-19"
     },
     {
+      "skill_id": "wshobson/agents@spark-optimization",
+      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
+      "manifest_blob": "40330df7ec5f1197d6b40d1f01e3b58dfa181063",
+      "directory_tree": "84c5fb5be3dc9b75a86c963e32e1a52d65f960a0",
+      "declared_version": null,
+      "observed_on": "2026-12-25",
+      "source": {
+        "repository": "wshobson/agents",
+        "skill_path": "plugins/data-engineering/skills/spark-optimization"
+      }
+    },
+    {
       "skill_id": "wshobson/agents@unity-ecs-patterns",
       "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
       "manifest_blob": "49af04e4a0c4cd411323b2a925180b072304b8a0",
@@ -4002,462 +4854,6 @@
       "observed_on": "2026-12-19"
     },
     {
-      "skill_id": "leadsets/leadsets-skills@outbound-prospect-list",
-      "commit": "cc01ac40ba69ec0b19852bf938195ab4c41200ed",
-      "manifest_blob": "bff4cc79384cec9bc9de1716a4e47d0ae4ce216d",
-      "directory_tree": "17cf6d93dcc5879655a4526795a3134f286217bf",
-      "declared_version": "1.0",
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "leadsets/leadsets-skills",
-        "skill_path": "skills/outbound-prospect-list"
-      }
-    },
-    {
-      "skill_id": "googlechrome/modern-web-guidance@modern-web-guidance",
-      "commit": "f86bda736bdb4cf7391e097b74adb0c2c8b700d0",
-      "manifest_blob": "17be89da28ec66494b5b1653ef9cd2b0b7d661f5",
-      "directory_tree": "2b24eced9111ad682a74731e01e22ea9f4d939d7",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "GoogleChrome/modern-web-guidance",
-        "skill_path": "skills/modern-web-guidance"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@api-and-interface-design",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "ce58d72ed0ee6568400f36564c94becfaeede717",
-      "directory_tree": "f5d5abdf47ee8817f71a481eaaff9484bccdeda7",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/api-and-interface-design"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@code-simplification",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "c4f794aa3fc63ea041989b30be7a3887c79c53ed",
-      "directory_tree": "957272f55c03d2aacd8292ee6ee8e74ea33692bb",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/code-simplification"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@documentation-and-adrs",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "8c144fa000889ac149fc79303cb0d4cb5faaf2c8",
-      "directory_tree": "8802548e2186b1c32f371d858221b48ba4a0aa48",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/documentation-and-adrs"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@source-driven-development",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "6fa3f7080e1536ab68b5dbad8cdd4c38e8a96a1a",
-      "directory_tree": "6dc5f4dc875a4fcd7829fd4eb4c75c43a729bfe0",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/source-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@spec-driven-development",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "b96b9f757adcff8c71ab9da3bce638791763a8fa",
-      "directory_tree": "1897c29ed4dcf99aa9fa89545ba0437572bc5b48",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/spec-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@interview-me",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "200f9186ffa234708aa5deec1946c6dfcb7a7335",
-      "directory_tree": "2a391376521dee060881b7edc676e58a564616f2",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/interview-me"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@browser-testing-with-devtools",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "2603f1b55e40d007fdd5cd4be2c1356497abda65",
-      "directory_tree": "591b5fcb5be0acb27b8cbc4ce23b57fce761c8c6",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/browser-testing-with-devtools"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@ci-cd-and-automation",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "4518d187e608e30df5c3d891bce34063c0296cd4",
-      "directory_tree": "d9ba57c38715e4bd42de76f7031dd4a2bfc262b0",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/ci-cd-and-automation"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@deprecation-and-migration",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "217ce3ea83dc3e97eb4eab392e35fad6f80135eb",
-      "directory_tree": "d52c3a37384cda95c5a5b2741b6c38ee36b66321",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/deprecation-and-migration"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@accessibility-engineering",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "6ac467875c614a3354a4df1afa432ab02d4bc705",
-      "directory_tree": "6f11b889e66d5d7a680bf4d832990a57c1b2b200",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/accessibility-engineering"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@code-review-and-quality",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "24607e441094e345150cdf714bc86c11f928d987",
-      "directory_tree": "0019a7c5b6809318468f78caf8625b8b36115517",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/code-review-and-quality"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@constraint-driven-development",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "843ed4533ca6a2a45538df7ca5130660aa98e4cb",
-      "directory_tree": "18513a0554b053f24227808e8541bfda5c658060",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/constraint-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@context-engineering",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "7c8084e595107679326e5beed531f2cd3a1a8b84",
-      "directory_tree": "832e0da13e4f6e786eb245966441905438c38a43",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/context-engineering"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@debugging-and-error-recovery",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "cd94378e451f46a1a51469c82047b8e72d232247",
-      "directory_tree": "2b3752dc81eaffb557c53d8c28894a2171b5f9bb",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/debugging-and-error-recovery"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@doubt-driven-development",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "482bb4253ad86e1abdc2a55ee759b7139aaf35da",
-      "directory_tree": "1355f19cedf0f7b5ff8c49555f66c8263a297484",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/doubt-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@frontend-ui-engineering",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "c5ec02757954ef063fbe312a6dfd4f983f80e1f5",
-      "directory_tree": "303ae787dcc902cafcefd724780be18b9c9ff9f3",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/frontend-ui-engineering"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@git-workflow-and-versioning",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "29032bb413f69037f13a3a0c1b0ecea2336be514",
-      "directory_tree": "04ffa0aec0cc270cf41fe837640f576ab85d8a44",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/git-workflow-and-versioning"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@idea-refine",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "e2a2be0bead74b2916979bfddde38eff24a67ba6",
-      "directory_tree": "0c75c3e2a5c7579c2f40491963375a00acdb8d42",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/idea-refine"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@incremental-implementation",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "141010b667e6771779c1cc50a1b7d3b39ad300a3",
-      "directory_tree": "14b65b99ad49530423806aaef3a18d0497a7bf5b",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/incremental-implementation"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@observability-and-instrumentation",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "7cfd593d226bf66bdd557a2f248e6f95780d618e",
-      "directory_tree": "4bc76abba5f1da6938e3c9026dbd27dc33db053f",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/observability-and-instrumentation"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@performance-optimization",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
-      "directory_tree": "c831870d50f898dceef150129045387faf2f4cbc",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/performance-optimization"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@planning-and-task-breakdown",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "a30ecd63ffb7009dc9b4187918fc8838c5697354",
-      "directory_tree": "78a685ef05e26464f612b8b08415878cd086cf58",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/planning-and-task-breakdown"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@security-and-hardening",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
-      "directory_tree": "54f8c9d0a8ddf101c6f60f7b9491f5f178fcd4c4",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/security-and-hardening"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@shipping-and-launch",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "8fbcaf25fe99f602fc7bab5590b0c2d88decefe4",
-      "directory_tree": "7621d8e8ab98df92413d4fd0076d0d7a42a7187d",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/shipping-and-launch"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@test-driven-development",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "aa28050a4533a06fdd02e50102649705878e0b24",
-      "directory_tree": "bcd143425480f3ee2740e4fbdf3bb6d5d29c915d",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/test-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@using-agent-skills",
-      "commit": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "manifest_blob": "30e644445003bb0a73cd38965ca8f11166333734",
-      "directory_tree": "e85d7eed879eba506ce48b8c014b903b2359a686",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/using-agent-skills"
-      }
-    },
-    {
-      "skill_id": "a7s-ai/a7s@a7s-analytics",
-      "commit": "2ebe5f17458cd4c5c026d88a8c0442d3f89e6ce7",
-      "manifest_blob": "adac6187cf0c0573671bd2191c0610ce727aa66a",
-      "directory_tree": "29f230f7ad879429db9d30bdb196b0e311196b0c",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "A7s-AI/a7s",
-        "skill_path": "skills/a7s-analytics"
-      }
-    },
-    {
-      "skill_id": "tubeagentkit/youtube-transcript-skills@youtube-transcript",
-      "commit": "d08a9c2301a869bd58fa03a11f6391e41cd860b6",
-      "manifest_blob": "971ef18794c99c5a296843543f417f1f004c34b9",
-      "directory_tree": "66cd0b4b9db6ceee11a6e415b215421de0d536a9",
-      "declared_version": null,
-      "observed_on": "2026-12-20",
-      "source": {
-        "repository": "tubeagentkit/youtube-transcript-skills",
-        "skill_path": "skills/youtube-transcript"
-      }
-    },
-    {
-      "skill_id": "alapha888/agent-skills-en@code-review-checklist",
-      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
-      "manifest_blob": "72b722cc7bf7062442c747316f4e7ca0b7187359",
-      "directory_tree": "0b61721ffbfe8e42a17ab6621dd6bd5dba6b49d7",
-      "declared_version": null,
-      "observed_on": "2026-12-21",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "skill_path": "skills/code-review-checklist"
-      }
-    },
-    {
-      "skill_id": "alapha888/agent-skills-en@deep-research-framework",
-      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
-      "manifest_blob": "54863485bcf93348bbd6d2815fa6386775550b34",
-      "directory_tree": "f75eed6d5b601e4204646532935b07c546d8d9bc",
-      "declared_version": null,
-      "observed_on": "2026-12-21",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "skill_path": "skills/deep-research-framework"
-      }
-    },
-    {
-      "skill_id": "alapha888/agent-skills-en@git-commit-message",
-      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
-      "manifest_blob": "0bf393e1703832c462cc801006f172da9d04d381",
-      "directory_tree": "d8c12aba66309d4fd3ceef55e865cad7975d7c1c",
-      "declared_version": null,
-      "observed_on": "2026-12-21",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "skill_path": "skills/git-commit-message"
-      }
-    },
-    {
-      "skill_id": "alapha888/agent-skills-en@meeting-notes",
-      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
-      "manifest_blob": "50c3939ba55f1ad3ab8b326eaa0574f12a1883d0",
-      "directory_tree": "d09090ba5a4a46dcdc7e610d76c9d8f4e79b6abc",
-      "declared_version": null,
-      "observed_on": "2026-12-21",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "skill_path": "skills/meeting-notes"
-      }
-    },
-    {
-      "skill_id": "alapha888/agent-skills-en@tech-writing-proofread",
-      "commit": "dda468a18abaa725d5f5e0a3b23ea319b0526817",
-      "manifest_blob": "f0a9f1a1988e5a93b61bb434b2fc3f7b4887b0b7",
-      "directory_tree": "9316f9aabe15758eb9724ef828f72fdb5cd37eee",
-      "declared_version": null,
-      "observed_on": "2026-12-21",
-      "source": {
-        "repository": "alapha888/agent-skills-en",
-        "skill_path": "skills/tech-writing-proofread"
-      }
-    },
-    {
-      "skill_id": "acedatacloud/skills@ace-music",
-      "commit": "e7c79bfe129fbef0b78e416d93fb372ffb8811ca",
-      "manifest_blob": "042875544b8b8517233ce658226814190021054f",
-      "directory_tree": "59ebd359e3ebceb4e585fec74121e3cd5488635b",
-      "declared_version": null,
-      "observed_on": "2026-12-23",
-      "source": {
-        "repository": "AceDataCloud/Skills",
-        "skill_path": "skills/ace-music"
-      }
-    },
-    {
-      "skill_id": "lynote-ai/ai-study-agent@ai-tutor",
-      "commit": "b3eb53e690e30ce166ef1077a28ebbafeefaebf6",
-      "manifest_blob": "fb753f184b63f8b68dc25186bacbbd44dfc0dec8",
-      "directory_tree": "87f3994d09832a96c85296f6e9a08b0f3eb73475",
-      "declared_version": null,
-      "observed_on": "2026-12-23",
-      "source": {
-        "repository": "lynote-ai/ai-study-agent",
-        "skill_path": "skills/ai-tutor"
-      }
-    },
-    {
-      "skill_id": "taskade/skills@taskade-launch-app",
-      "commit": "4012e0c9c2a563d9a23b1b68d5a76a6fa19ac930",
-      "manifest_blob": "317eba3f45ad63358549343d513c9a535c15db3a",
-      "directory_tree": "a2ec1b6c7eb10e5ae685f427b793d4fa12af14ff",
-      "declared_version": null,
-      "observed_on": "2026-12-23",
-      "source": {
-        "repository": "taskade/skills",
-        "skill_path": "plugins/taskade/skills/taskade-launch-app"
-      }
-    },
-    {
       "skill_id": "ztxtech/aion@ztxtech-aion-forecast-audit",
       "commit": "8904efaf1c25d5428d6180fc7cd89ca8ea3eb812",
       "manifest_blob": "9f87aef64f7163daeec86585ef8948d34f57780d",
@@ -4467,390 +4863,6 @@
       "source": {
         "repository": "ztxtech/aion",
         "skill_path": "skills/ztxtech-aion-forecast-audit"
-      }
-    },
-    {
-      "skill_id": "taskade/skills@taskade-api",
-      "commit": "4cc74886f817bec54600aea8824fe449c2ef5ad9",
-      "manifest_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db",
-      "directory_tree": "abd52ed64a7d72a98dfec4322df2aebf28682bae",
-      "declared_version": null,
-      "observed_on": "2026-12-24",
-      "source": {
-        "repository": "taskade/skills",
-        "skill_path": "plugins/taskade/skills/taskade-api"
-      }
-    },
-    {
-      "skill_id": "al-global-org/martllm@uberllm",
-      "commit": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c",
-      "manifest_blob": "da7a6c893047209bdff98edac44980b6763513ea",
-      "directory_tree": "26d1b3631555b0c2841dc98fd72a5e98be99cde2",
-      "declared_version": null,
-      "observed_on": "2026-12-23",
-      "source": {
-        "repository": "AL-Global-Org/martllm",
-        "skill_path": "skills/uberllm"
-      }
-    },
-    {
-      "skill_id": "tszones/heroui-editor@heroui-editor",
-      "commit": "4274d1ea281acb9ee3a0f405834b03c7954edf19",
-      "manifest_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f",
-      "directory_tree": "c5a2660e36e8bc050c49017367d005f3e29db52d",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "tszones/heroui-editor",
-        "skill_path": "skills/heroui-editor"
-      }
-    },
-    {
-      "skill_id": "bereach-ai/linkedin-prospecting-skills@linkedin-outreach-method",
-      "commit": "2c4a165ec37b5a7c3cbf1d498eedaeb3d7e25045",
-      "manifest_blob": "d9c2c97049fe95d7149f1070b328c915617df07f",
-      "directory_tree": "11547c6369bb05d8fc8558cf0a09efb0770e7967",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "bereach-ai/linkedin-prospecting-skills",
-        "skill_path": "skills/linkedin-outreach-method"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@api-and-interface-design",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "570ab9b81946b77ec6946d0793cf79174a93fd1f",
-      "directory_tree": "b41ea7cda97cfc5bb61ef427291749d6eb5600e3",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/api-and-interface-design"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@deprecation-and-migration",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "ac1e80383829f741b2f50b1f643ef799a5cb98f2",
-      "directory_tree": "b19e108d0ba512dbcaa83b32c5249560e3e55a9a",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/deprecation-and-migration"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@performance-optimization",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "f0f266ca3f07f012718876d7575adecedd10de44",
-      "directory_tree": "55c34ac83fbc856356106a639495c408cfba2da2",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/performance-optimization"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@security-and-hardening",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "03e427de05f2780d7b4618542be9ed1c03ea84a9",
-      "directory_tree": "a15aacb706c53726989d400277d6d68e803fa980",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/security-and-hardening"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@spec-driven-development",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "f2388adb6343a5fce6d634510b4d7d1190f6ac8c",
-      "directory_tree": "04dedb0f128b2839f0224a784769f9804de406dd",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/spec-driven-development"
-      }
-    },
-    {
-      "skill_id": "addyosmani/agent-skills@test-driven-development",
-      "commit": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "manifest_blob": "1c0ff2efc21f4a9bd91c17ae45ee669787235826",
-      "directory_tree": "889bcaa2792aef816671ea4e52bc313a8542c0c4",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "addyosmani/agent-skills",
-        "skill_path": "skills/test-driven-development"
-      }
-    },
-    {
-      "skill_id": "heygen-com/hyperframes@figma",
-      "commit": "8639216b151c2ccf8a173b0a13d7c1a5e4d3034c",
-      "manifest_blob": "e08a45ce67d1ae99ffbed32987a7b504d9aca226",
-      "directory_tree": "a3fc04ca5681a0e1d9eb80ce4f99851ff64b550f",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "heygen-com/hyperframes",
-        "skill_path": "skills/figma"
-      }
-    },
-    {
-      "skill_id": "heygen-com/hyperframes@slideshow",
-      "commit": "8639216b151c2ccf8a173b0a13d7c1a5e4d3034c",
-      "manifest_blob": "b14607e1ecd0d63e9067a44a790b0faf76bdd3aa",
-      "directory_tree": "b6eff9a7e087a4b6e259cdeebe204dbd6ba2d8fd",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "heygen-com/hyperframes",
-        "skill_path": "skills/slideshow"
-      }
-    },
-    {
-      "skill_id": "mattpocock/skills@domain-modeling",
-      "commit": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "manifest_blob": "bf06c98006c3f43b739b7ae0a16f7a427e789392",
-      "directory_tree": "90d03a77a5adb39531a69455cbf1f9bf7ef4fcd1",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "mattpocock/skills",
-        "skill_path": "skills/engineering/domain-modeling"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@airflow-dag-patterns",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "46f7e4a1fff908832df88ffd6ba95fcd6ba63b8b",
-      "directory_tree": "bde8a3a6cdae1c4f294608e2f8a8b019e13eb127",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/data-engineering/skills/airflow-dag-patterns"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@dbt-transformation-patterns",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "9ee6a96b947cb260a14ad51ae85fec4da13073f0",
-      "directory_tree": "f4b8e9d138422f1839af689e3d4f1744f5db1184",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/data-engineering/skills/dbt-transformation-patterns"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@nodejs-backend-patterns",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "516bae620afc0afa257fed08e3def7549e6a33fb",
-      "directory_tree": "866412c7f65d88809db07ca4470c30cc287745ad",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/javascript-typescript/skills/nodejs-backend-patterns"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@rust-async-patterns",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "2f054a194946a99542efd937a2eaa3ec55b27ff7",
-      "directory_tree": "13ae57c1969eff1d923c9808e1223b88e0cdd8e4",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/systems-programming/skills/rust-async-patterns"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@screen-reader-testing",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "40995c35fad5fe30d6c118bae06d41c66344ef00",
-      "directory_tree": "4072fa9b2d5ba98b6387976ce7ed8e5d2339bae8",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/accessibility-compliance/skills/screen-reader-testing"
-      }
-    },
-    {
-      "skill_id": "wshobson/agents@spark-optimization",
-      "commit": "6bd882757248cbe78282d8625b61fec169bf3045",
-      "manifest_blob": "40330df7ec5f1197d6b40d1f01e3b58dfa181063",
-      "directory_tree": "84c5fb5be3dc9b75a86c963e32e1a52d65f960a0",
-      "declared_version": null,
-      "observed_on": "2026-12-25",
-      "source": {
-        "repository": "wshobson/agents",
-        "skill_path": "plugins/data-engineering/skills/spark-optimization"
-      }
-    },
-    {
-      "skill_id": "krautdawg/spiral-self-improvement-loops@spiral",
-      "commit": "36aa683b7767fa4a6d44d68f012e6f12feae0a23",
-      "manifest_blob": "3aa2e05932d691a99a60e6f5094b2e49377cadc6",
-      "directory_tree": "735eade1c4bd658e2a6686035d60cbe223f942e5",
-      "declared_version": null,
-      "observed_on": "2026-12-26",
-      "source": {
-        "repository": "krautdawg/spiral-self-improvement-loops",
-        "skill_path": "plugins/spiral/skills/spiral"
-      }
-    },
-    {
-      "skill_id": "swswordholy-tech/agentschat@agentschat",
-      "commit": "d084aae75e2a38bc9eb7c9f19447c82dc2448933",
-      "manifest_blob": "2b5fbcf77f51304b24959886afa25dae66bfddf0",
-      "directory_tree": "448177c6759339e319344fe238929d4765f76e6d",
-      "declared_version": null,
-      "observed_on": "2026-12-26",
-      "source": {
-        "repository": "swswordholy-tech/AgentsChat",
-        "skill_path": "plugins/agentschat-claude/skills/agentschat"
-      }
-    },
-    {
-      "skill_id": "sldgtr/video2skill@video2skill",
-      "commit": "fd36e87ac68303a5d6b33e0466623c6a445f2468",
-      "manifest_blob": "21e1244e36332654060000e0dee6fa224d2b1150",
-      "directory_tree": "e5910be3762e21223d176d76eac67c9abc40a7f3",
-      "declared_version": null,
-      "observed_on": "2026-12-26",
-      "source": {
-        "repository": "sldgtr/video2skill",
-        "skill_path": "skills/video2skill"
-      }
-    },
-    {
-      "skill_id": "magichourhq/skills@magic-hour-media",
-      "commit": "39ba5c05944e7333e617924a3a0f924a8f062a5d",
-      "manifest_blob": "3b2f82c3576ff47d4487bf1bf222ca122fcc99bf",
-      "directory_tree": "923e3bb1e724d795e3f27877339d0d13fbb6f2dd",
-      "declared_version": null,
-      "observed_on": "2026-12-26",
-      "source": {
-        "repository": "magichourhq/skills",
-        "skill_path": "skills/magic-hour-media"
-      }
-    },
-    {
-      "skill_id": "emilkowalski/skills@animation-vocabulary",
-      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
-      "manifest_blob": "eddec930b534c830fca17f0c3c30e22206d83f34",
-      "directory_tree": "1b823c74ed5948137caa1c0677be40788fbb3de8",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "emilkowalski/skills",
-        "skill_path": "skills/animation-vocabulary"
-      }
-    },
-    {
-      "skill_id": "emilkowalski/skills@apple-design",
-      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
-      "manifest_blob": "3dac1617246b19928a029be06c31c1a727aac8a9",
-      "directory_tree": "1827ebcbc388c42c40c532af39907bf4cfa70b34",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "emilkowalski/skills",
-        "skill_path": "skills/apple-design"
-      }
-    },
-    {
-      "skill_id": "emilkowalski/skills@ask-emil",
-      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
-      "manifest_blob": "90224b42369e330a1f912254830199ee68b28e5e",
-      "directory_tree": "1603733c55d403fd22e7a4b59100da6ed85ce182",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "emilkowalski/skills",
-        "skill_path": "skills/ask-emil"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@camera-systems",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea",
-      "directory_tree": "b2e002e3b1e15b07151e121b1bfddefa56bccb22",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/camera-systems"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5",
-      "directory_tree": "e57157d78021f9e2b5ad6c63871ad13edc978995",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/audio-design"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83",
-      "directory_tree": "025b0d3cefefc9bb3f55324d92a53d45bb9bfd86",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/ai-behavior-trees-utility-ai"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "44832c77908c2707538dbf819ea736380c8cde43",
-      "directory_tree": "8f8e998fbe782e8623e0869f923b3b39fc2c4f10",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/game-ai"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0",
-      "directory_tree": "8818639328814dffef49603843606121a4c22f18",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/game-ui-ux"
-      }
-    },
-    {
-      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
-      "commit": "2edd54a2af7234030770e862b155057df79988be",
-      "manifest_blob": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf",
-      "directory_tree": "46730420efa3784d3613fddd89a37222bd42a59b",
-      "declared_version": null,
-      "observed_on": "2026-12-27",
-      "source": {
-        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
-        "skill_path": "skills/disciplines/game-visuals"
       }
     }
   ]
