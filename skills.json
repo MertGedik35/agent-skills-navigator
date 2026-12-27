@@ -4998,6 +4998,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
+      "name": "game-ui-ux",
+      "description": "Design a game HUD and menu flow with scaling, safe areas, controller navigation and event-driven updates.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/game-ui-ux",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/game-ui-ux/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
