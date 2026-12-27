@@ -5125,8 +5125,8 @@
     },
     {
       "repository": "idioma/txguard",
-      "repository_license": "CC-BY-4.0",
-      "license_url": "https://github.com/A7s-AI/a7s/blob/main/LICENSE"
+      "repository_license": "MIT",
+      "license_url": "https://github.com/idioma/txguard/blob/main/LICENSE"
     }
   ]
 }
