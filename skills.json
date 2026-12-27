@@ -4903,6 +4903,25 @@
       "publisher_type": "community",
       "license": "MIT",
       "compatibility": null
+    },
+    {
+      "id": "emilkowalski/skills@ask-emil",
+      "name": "ask-emil",
+      "description": "Ask which skill or flow fits a UI or animation situation.",
+      "category": "design",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "repository_url": "https://github.com/emilkowalski/skills",
+        "skill_path": "skills/ask-emil",
+        "skill_url": "https://github.com/emilkowalski/skills/blob/main/skills/ask-emil/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "90224b42369e330a1f912254830199ee68b28e5e",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "3ee2f065beba5b627beba0217d79d17b9c2a8423"
+      },
+      "publisher_type": "community",
+      "license": "MIT",
+      "compatibility": null
     }
   ],
   "sources": [

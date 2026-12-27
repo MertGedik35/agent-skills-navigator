@@ -4768,6 +4768,18 @@
         "repository": "emilkowalski/skills",
         "skill_path": "skills/apple-design"
       }
+    },
+    {
+      "skill_id": "emilkowalski/skills@ask-emil",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "manifest_blob": "90224b42369e330a1f912254830199ee68b28e5e",
+      "directory_tree": "1603733c55d403fd22e7a4b59100da6ed85ce182",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "emilkowalski/skills",
+        "skill_path": "skills/ask-emil"
+      }
     }
   ]
 }
