@@ -4922,6 +4922,25 @@
       "publisher_type": "community",
       "license": "MIT",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@camera-systems",
+      "name": "camera-systems",
+      "description": "Build game camera rigs with engine-neutral follow, deadzone, look-ahead, orbit and collision handling.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/camera-systems",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/camera-systems/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "2edd54a2af7234030770e862b155057df79988be"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
@@ -5164,6 +5183,11 @@
       "repository": "emilkowalski/skills",
       "repository_license": "MIT",
       "license_url": "https://github.com/emilkowalski/skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+      "repository_license": "Apache-2.0",
+      "license_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/LICENSE"
     }
   ]
 }

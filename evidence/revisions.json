@@ -4780,6 +4780,18 @@
         "repository": "emilkowalski/skills",
         "skill_path": "skills/ask-emil"
       }
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@camera-systems",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "manifest_blob": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea",
+      "directory_tree": "b2e002e3b1e15b07151e121b1bfddefa56bccb22",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/camera-systems"
+      }
     }
   ]
 }
