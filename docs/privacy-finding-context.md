@@ -25,6 +25,8 @@ Loopback or reserved documentation hosts can indicate a synthetic negative test.
 
 Contribution `#113` remains a draft. Pin `3d859ac421ee480e67b221dde5582ca0cf659fba` and later source `00dfa4a57529c31b68f4822221813be49f9d9927` still contain `scripts/check.test.mjs` blob `1d416e7dc0c53e86db140897cb542f256f82affc`. Line 13 matches `credential-url`. The fixture uses a quoted URL trick: userinfo contains a loopback literal and the parsed host is the reserved documentation name `example.invalid`. Line 17 is an operational `unapproved-transmission` signal, not a privacy-rule ID. Intake remains blocked by `privacy_review_required`.
 
+Contribution `#174` pin `bd67db19ff0a5db48775593187c5254c8e90874e` is a separate root-manifest inventory. Independent scanning found one `credential-url` match in a test fixture. Context labels include `reserved-documentation-host` and `userinfo-present`. The matched value is not published. A reserved documentation host is investigation context, not clearance. The same pin also fails `unreviewed_budget`. Privacy blocks remain ineligible for owner digest exception.
+
 ## Policy boundary
 
 Automatically clearing privacy findings, exempting test paths, or allowing an owner digest to override a privacy block would weaken the current fail-closed rule in `docs/acceptance-policy.md` and `docs/supply-chain-threat-model.md`. Any such change requires explicit owner approval, threat-model revision, regression tests and a migration plan. Until then, context evidence must not publish or merge `#113`.

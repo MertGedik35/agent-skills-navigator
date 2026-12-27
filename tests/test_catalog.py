@@ -27,6 +27,20 @@ class CatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Duplicate skill"):
             catalog.validate(data, self.metrics)
 
+    def test_future_utc_verification_date_is_rejected(self):
+        data = copy.deepcopy(self.data)
+        tomorrow = (catalog.dt.datetime.now(catalog.dt.timezone.utc).date()
+                    + catalog.dt.timedelta(days=1)).isoformat()
+        data["skills"][0]["source"]["verified_on"] = tomorrow
+        with self.assertRaisesRegex(ValueError, "Invalid UTC verification date"):
+            catalog.validate(data, self.metrics)
+
+    def test_today_utc_verification_date_is_accepted(self):
+        data = copy.deepcopy(self.data)
+        today = catalog.dt.datetime.now(catalog.dt.timezone.utc).date().isoformat()
+        data["skills"][0]["source"]["verified_on"] = today
+        self.assertGreater(catalog.validate(data, self.metrics), 0)
+
     def test_unknown_category_is_rejected(self):
         data = copy.deepcopy(self.data)
         data["skills"][0]["category"] = "not-real"

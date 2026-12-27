@@ -174,7 +174,8 @@ def validate(catalog, metrics):
         check(blob not in blobs, f"Duplicate manifest content: {identity}")
         blobs.add(blob)
         check(SHA.fullmatch(src["verified_commit_sha"]) is not None, f"Invalid verified commit: {identity}")
-        check(SHA.fullmatch(src["verified_blob_sha"]) is not None and valid_date(src["verified_on"]), f"Invalid verification evidence: {identity}")
+        check(SHA.fullmatch(src["verified_blob_sha"]) is not None, f"Invalid verification evidence: {identity}")
+        check(valid_date(src["verified_on"]), f"Invalid UTC verification date: {identity}")
         check("license" in s and (s["license"] is None or isinstance(s["license"], str)), f"Invalid license: {identity}")
         check("compatibility" in s and (s["compatibility"] is None or isinstance(s["compatibility"], str)), f"Invalid compatibility: {identity}")
     source_repos = [r["repository"] for r in catalog["sources"]]
