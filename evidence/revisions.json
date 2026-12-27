@@ -4912,6 +4912,18 @@
         "repository": "tehygh-hue/anti-slop-agent-skills",
         "skill_path": "skills/free/show-hn-draft"
       }
+    },
+    {
+      "skill_id": "winzysss/skilldna@skilldna",
+      "commit": "27b9eeec342bdb77ead1ad88a7ec11da408ceade",
+      "manifest_blob": "835bc3f6db7b982cbbdc3ff8a531219f9fbef39d",
+      "directory_tree": "1a8a07879a10f8b134349903b61cdf0cad37f081",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "winzysss/skilldna",
+        "skill_path": "skills/skilldna"
+      }
     }
   ]
 }
