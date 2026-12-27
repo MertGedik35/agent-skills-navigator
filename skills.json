@@ -5036,6 +5036,25 @@
       "publisher_type": "community",
       "license": "Apache-2.0",
       "compatibility": null
+    },
+    {
+      "id": "gamedev-skills/awesome-gamedev-agent-skills@input-systems",
+      "name": "input-systems",
+      "description": "Design engine-neutral game input with named actions, deadzones, buffered presses and rebinding.",
+      "category": "games",
+      "source": {
+        "repository": "gamedev-skills/awesome-gamedev-agent-skills",
+        "repository_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills",
+        "skill_path": "skills/disciplines/input-systems",
+        "skill_url": "https://github.com/gamedev-skills/awesome-gamedev-agent-skills/blob/main/skills/disciplines/input-systems/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "2bb8a8a5ae9eff04024ec87f3b4ad5e2e8dbe85a",
+        "verified_on": "2026-12-27",
+        "verified_commit_sha": "ae0d3d7ac52b431181be364e664db4a9f156f3e1"
+      },
+      "publisher_type": "community",
+      "license": "Apache-2.0",
+      "compatibility": null
     }
   ],
   "sources": [
