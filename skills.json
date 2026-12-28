@@ -5152,6 +5152,26 @@
       "license": "MIT",
       "compatibility": "Requires network access and an agent that connects to the remote Viewlify MCP server at https://viewlify.app/api/mcp (Streamable HTTP, read only). Without a key, three public tools answer with a 5-result preview. An API key (Authorization: Bearer header, created in viewlify.app Settings > API & MCP, free plan included) is optional and unlocks full search. The skill has no scripts.",
       "notes": "Publisher self-submission (the founder of Viewlify), suggested in issue #73. Entry point of a collection of three skills in the same repository (tiktok-video-ideas, tiktok-trend-watch), also packaged as a Claude Code plugin. Hosted API and MCP use is paid after 1 USD of free credit per account. Official Viewlify pages currently list 0.02 USD per video returned and a 0.20 USD minimum. The pinned README still states 0.005 USD per call, while the pinned SKILL.md matches the official per-video price. Live subscription plan prices are inconsistent across the public pricing page, so this catalog record does not state a fixed plan price. An optional API key unlocks full search; search terms (niche, keyword, hashtag or creator) go to the hosted Viewlify service; returned data is public TikTok data. Viewlify is not affiliated with TikTok. Runtime behavior has not been independently verified. Catalog inclusion is not installation authorization or a security certification."
+    },
+    {
+      "id": "tehygh-hue/anti-slop-agent-skills@saas-landing-anti-slop",
+      "name": "saas-landing-anti-slop",
+      "category": "design",
+      "description": "Rewrites or builds SaaS landing pages and hero sections without AI filler: removes buzzword headlines, gradient heroes and fabricated social proof, replacing them with one concrete promise, verifiable proof and restrained editorial design.",
+      "source": {
+        "repository": "tehygh-hue/anti-slop-agent-skills",
+        "repository_url": "https://github.com/tehygh-hue/anti-slop-agent-skills",
+        "skill_path": "skills/free/saas-landing-anti-slop",
+        "skill_url": "https://github.com/tehygh-hue/anti-slop-agent-skills/blob/main/skills/free/saas-landing-anti-slop/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "874412eb3bf5f3b2aa2a51033dca06e83e6f2f25",
+        "verified_on": "2026-12-28",
+        "verified_commit_sha": "1fcaf35c5401d758d25f25d970d9588fcc489ee6"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "No external services or credentials; edits HTML, JSX or copy in the user's project.",
+      "notes": "Author submission. Static source review only; runtime behavior not independently verified."
     }
   ],
   "sources": [
