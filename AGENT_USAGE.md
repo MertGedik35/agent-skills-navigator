@@ -8,8 +8,8 @@ Give your agent the repository URL and ask it to inspect the project and identif
 
 Machine-readable entry points for the default branch (examples only). If the user supplies a branch, tag or commit URL, resolve that reference and read all catalog and evidence files at that same immutable commit instead of following the default-branch examples:
 
-- https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/main/skills.json
-- https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/main/metrics.json
+- https://raw.githubusercontent.com/MertGedik35/agent-skills-navigator/main/skills.json
+- https://raw.githubusercontent.com/MertGedik35/agent-skills-navigator/main/metrics.json
 
 The manifest has a stable qualified ID, a category and an upstream directory. A repository can contain many unrelated skills; do not install the entire collection just because one skill is relevant.
 

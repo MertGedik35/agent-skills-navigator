@@ -4,7 +4,7 @@ Everyone is welcome. You do not need to write code, install tools, buy a subscri
 
 ## Choose the easiest way to contribute
 
-- **Suggest a skill:** open an [issue](https://github.com/MertGedik35/awesome-agent-skills/issues/new) with its original public skill URL and a sentence about what it does. That is enough to start.
+- **Suggest a skill:** open an [issue](https://github.com/MertGedik35/agent-skills-navigator/issues/new) with its original public skill URL and a sentence about what it does. That is enough to start.
 - **Submit a PR:** add an entry to `skills.json` using `catalog.schema.json`. Provide the original source, practical description, category, known license and known requirements. Ask for help with any missing technical fields.
 - **Optional evidence:** contribute adoption observations, pinned directory revisions, compatibility observations or reproducible evaluations if you have them. These are welcome, not prerequisites for suggesting a skill.
 

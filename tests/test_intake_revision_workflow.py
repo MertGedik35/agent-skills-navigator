@@ -1,9 +1,11 @@
+import re
 import unittest
 from pathlib import Path
 
+from scripts import catalog, intake_policy, intake_reconcile_cli, intake_retry_queue
 from scripts.intake_publication import revision_branch
 from scripts.intake_revision_workflow import load_request
-from scripts.intake_workflow_publish import owner_context
+from scripts.intake_workflow_publish import REPO, owner_context
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -14,14 +16,32 @@ class RevisionWorkflowTests(unittest.TestCase):
         self.assertTrue(owner_context({
             "GITHUB_EVENT_NAME": "workflow_dispatch",
             "GITHUB_REF": "refs/heads/main",
-            "GITHUB_REPOSITORY": "MertGedik35/awesome-agent-skills",
+            "GITHUB_REPOSITORY": "MertGedik35/agent-skills-navigator",
             "GITHUB_ACTOR": "MertGedik35",
             "GITHUB_TRIGGERING_ACTOR": "MertGedik35"}))
         self.assertFalse(owner_context({
             "GITHUB_EVENT_NAME": "workflow_dispatch",
             "GITHUB_REF": "refs/heads/main",
-            "GITHUB_REPOSITORY": "MertGedik35/awesome-agent-skills",
+            "GITHUB_REPOSITORY": "MertGedik35/agent-skills-navigator",
             "GITHUB_ACTOR": "other",
+            "GITHUB_TRIGGERING_ACTOR": "MertGedik35"}))
+
+    def test_repository_identity_is_consistent(self):
+        for module in (catalog, intake_policy, intake_reconcile_cli, intake_retry_queue):
+            self.assertEqual(module.REPO.casefold(), REPO)
+        publish_cli = (ROOT / "scripts/intake_publish_cli.py").read_text(encoding="utf-8")
+        self.assertIn('"' + REPO + '"', publish_cli)
+        workflows = sorted((ROOT / ".github/workflows").glob("contributor-*.yml"))
+        self.assertTrue(workflows)
+        for workflow in workflows:
+            gates = re.findall(r"github\.repository == '([^']+)'", workflow.read_text(encoding="utf-8"))
+            self.assertTrue(gates, workflow.name)
+            self.assertEqual({gate.casefold() for gate in gates}, {REPO}, workflow.name)
+        self.assertFalse(owner_context({
+            "GITHUB_EVENT_NAME": "workflow_dispatch",
+            "GITHUB_REF": "refs/heads/main",
+            "GITHUB_REPOSITORY": "MertGedik35/awesome-agent-skills",
+            "GITHUB_ACTOR": "MertGedik35",
             "GITHUB_TRIGGERING_ACTOR": "MertGedik35"}))
 
     def test_revision_branch_and_request_limits(self):
@@ -44,7 +64,7 @@ class RevisionWorkflowTests(unittest.TestCase):
         self.assertGreaterEqual(text.count("GITHUB_TOKEN: ${{ github.token }}"), 2)
         self.assertIn("Never merge", (ROOT / "scripts/intake_revision_review.py").read_text(encoding="utf-8"))
         request = load_request(
-            '{"schema_version":"1.0.0","repository":"MertGedik35/awesome-agent-skills",'
+            '{"schema_version":"1.0.0","repository":"MertGedik35/agent-skills-navigator",'
             '"original_pr":59,"contributor":"octocat","original_head_sha":"' + ("a" * 40) +
             '","base_sha":"' + ("b" * 40) + '","candidate_sha":"' + ("c" * 40) +
             '","observed_on":"2026-12-25","patch":{"schema_version":"1.0.0",'

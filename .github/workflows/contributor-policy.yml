@@ -16,7 +16,7 @@ concurrency:
 jobs:
   plan:
     if: >-
-      github.repository == 'MertGedik35/awesome-agent-skills'
+      github.repository == 'MertGedik35/agent-skills-navigator'
       && github.ref == 'refs/heads/main'
       && vars.ACCEPTANCE_AUTOMATION != 'disabled'
       && (

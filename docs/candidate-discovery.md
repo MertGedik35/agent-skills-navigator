@@ -1,6 +1,6 @@
 # Read-only candidate discovery
 
-Related to #23. Optional maintainer tooling; it does not replace URL-only catalog discovery or contributor intake. No account, API key, installer or paid service is required for end users.
+Related to #23. As of 2026-12-28, autonomous catalog discovery and maintainer-driven catalog expansion are discontinued as ongoing objectives. This tooling is preserved only for explicitly owner-authorized use. Optional maintainer tooling; it does not replace URL-only catalog discovery or contributor intake. No account, API key, installer or paid service is required for end users.
 
 ## Authorized sources and scope
 

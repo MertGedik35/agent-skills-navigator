@@ -12,7 +12,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   plan:
-    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35'))
+    if: github.repository == 'MertGedik35/agent-skills-navigator' && github.ref == 'refs/heads/main' && (github.event_name == 'schedule' || (github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35'))
     runs-on: ubuntu-latest
     timeout-minutes: 5
     outputs:

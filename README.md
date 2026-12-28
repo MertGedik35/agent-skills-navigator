@@ -1,8 +1,8 @@
 # Awesome Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
-[![Catalog checks](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml)
+[![Catalog checks](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills)](https://github.com/MertGedik35/awesome-agent-skills/stargazers)
+[![GitHub stars](https://img.shields.io/github/stars/MertGedik35/agent-skills-navigator)](https://github.com/MertGedik35/agent-skills-navigator/stargazers)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 **The open discovery index for Agent Skills.**
@@ -21,7 +21,7 @@ An independent, human- and agent-readable catalog for the open [Agent Skills sta
 
 ```text
 Before beginning implementation, inspect my project and identify the capabilities actually required.
-Use https://github.com/MertGedik35/awesome-agent-skills to find relevant Agent Skills.
+Use https://github.com/MertGedik35/agent-skills-navigator to find relevant Agent Skills.
 Compare the original sources, compatibility and dated adoption data. Distinguish
 repository stars from skill-level installs. Inspect the exact upstream skill and
 supporting scripts, then install only approved skills into this project's supported
