@@ -31,7 +31,7 @@ python -m pip install -r requirements-dev.txt
 python scripts/validate_evidence.py --revisions revisions.json --evaluations evaluations.json
 ```
 
-Open an issue or comment on #14 with the two JSON documents and supporting evidence. Do not replace the catalog or publish fabricated observations. Maintainers will review provenance, scope and reproducibility separately from schema validation. Passing the validator does not establish that a claim is true. Failed and inconclusive observations are welcome.
+Open a new issue using the [Skill evaluation evidence template](https://github.com/MertGedik35/agent-skills-navigator/issues/new/choose) with the two JSON documents and supporting evidence. Do not replace the catalog or publish fabricated observations. Maintainers will review provenance, scope and reproducibility separately from schema validation. Passing the validator does not establish that a claim is true. Failed and inconclusive observations are welcome.
 
 Reviewed records live in `evidence/revisions.json` and `evidence/evaluations.json`. Maintainers append accepted observations through reviewed pull requests; do not overwrite historical records. The initial registry contains revision observations, not functional results. Automatic external execution and regression certification are not provided.
 
