@@ -17,15 +17,29 @@ on:
       retry_attempt:
         required: true
         type: number
+  pull_request_target:
+    types: [opened, synchronize, reopened, ready_for_review]
+    branches: [main]
 concurrency:
   group: contributor-intake-${{ github.event.pull_request.number || inputs.pr_number || github.run_id }}
-  cancel-in-progress: ${{ !inputs.expected_head }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request_target' || !inputs.expected_head }}
 permissions:
   contents: read
   pull-requests: read
 jobs:
   inspect-delta:
-    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main'
+    if: >-
+      github.repository == 'MertGedik35/awesome-agent-skills'
+      && github.ref == 'refs/heads/main'
+      && (
+        github.event_name != 'pull_request_target'
+        || (
+          github.event.pull_request.draft == false
+          && github.event.pull_request.base.ref == 'main'
+          && github.event.pull_request.base.repo.full_name == github.repository
+          && !startsWith(github.event.pull_request.head.ref, 'maintainer/')
+        )
+      )
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -48,7 +62,7 @@ jobs:
           printf 'name=%s\n' "$name" >> "$GITHUB_OUTPUT"
       - name: Save durable claim
         if: steps.claim.outputs.name != ''
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ${{ steps.claim.outputs.name }}
           path: ${{ runner.temp }}/intake-claim/claim.json
@@ -57,6 +71,7 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
           # Use trusted main workflow code even for PRs opened before intake was introduced.
+          # Never check out the contributor head; pull_request_target GITHUB_SHA is main.
           ref: ${{ github.sha }}
           persist-credentials: false
           fetch-depth: 0
@@ -86,7 +101,7 @@ jobs:
         run: python -m scripts.intake_retry_queue record
       - name: Save durable queue outcome
         if: ${{ !cancelled() && steps.receipt.outputs.name != '' }}
-        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: ${{ steps.receipt.outputs.name }}
           path: ${{ runner.temp }}/intake-queue-record.json

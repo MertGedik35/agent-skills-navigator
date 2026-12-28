@@ -1,4 +1,4 @@
-"""Owner-dispatched publication with a bounded, approved registry-only handoff."""
+"""Owner- or policy-gated publication with a bounded, approved registry-only handoff."""
 import argparse
 import json
 import os
@@ -11,13 +11,27 @@ from .intake_bound_approval import bind_payload
 from .intake_github import live_metadata
 from .intake_git_reconcile import reconcile_git
 from .contributor_intake import plan
+from .intake_policy import (
+    authorize_publication, load_policy, policy_active, policy_digest,
+    publication_context)
 from .intake_publication import publication_plan
 from .intake_publish import publish_candidate
+from .intake_review_report import summarize
 from .revision_source import checked_sha, source_location
 
 REPO = "mertgedik35/awesome-agent-skills"
 OWNER = "mertgedik35"
 MAX_HANDOFF = 64 * 1024
+
+
+def write_actions_output(**values):
+    """Policy batch subprocesses omit GITHUB_OUTPUT; owner jobs still record outputs."""
+    path = os.environ.get("GITHUB_OUTPUT")
+    if not path:
+        return
+    with Path(path).open("a", encoding="utf-8") as stream:
+        for key, value in values.items():
+            stream.write(f"{key}={value}\n")
 
 
 def owner_context(env):
@@ -142,8 +156,9 @@ def main():
     parser.add_argument("mode", choices=("handoff", "publish"))
     parser.add_argument("--checkout", type=Path, default=Path("."))
     args = parser.parse_args()
-    if not owner_context(os.environ):
-        parser.error("Explicit repository owner dispatch required")
+    context = publication_context(os.environ)
+    if context is None:
+        parser.error("Explicit owner dispatch or policy publication gate required")
     number = int(os.environ["PR_NUMBER"])
     if number < 1:
         parser.error("Invalid PR")
@@ -156,16 +171,26 @@ def main():
         def load(name):
             return json.loads((root / name).read_text(encoding="utf-8"))
         inspection, bundle = load("intake.json"), load("approval.json")
+        if context == "policy":
+            gate = authorize_publication(
+                policy=load_policy(), policy_sha256=policy_digest(),
+                report=bundle["report"], files=bundle["files"], repository=REPO,
+                number=number, metadata=metadata, approved_digest=approved)
+            if not gate["authorized"]:
+                parser.error("Policy publication gate refused this contribution")
         encoded = make_handoff(inspection, bundle, approved, number, metadata)
-        from .intake_review_report import summarize
         decision = json.dumps(summarize(inspection, bundle), separators=(",", ":"), sort_keys=True)
-        with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as stream:
-            stream.write("registry=" + encoded + "\n")
-            stream.write("decision=" + decision + "\n")
+        write_actions_output(registry=encoded, decision=decision)
         return 0
 
     from .intake_git_backend import GitBackend
     transfer = check_transfer(os.environ["APPROVED_REGISTRY"], approved, number, metadata)
+    if context == "policy":
+        # Re-bind live identities; the writer never trusts a previous class label.
+        if metadata["base_sha"] != transfer["payload"]["base_sha"] or metadata["head_sha"] != transfer["payload"]["head_sha"]:
+            parser.error("Publication context changed")
+        if not policy_active(load_policy(), gate="publication"):
+            parser.error("Policy publication disabled")
     root = args.checkout.resolve()
     def git(*args):
         return subprocess.run(["git", "--no-replace-objects", *args], cwd=root,
@@ -186,10 +211,10 @@ def main():
     backend = GitBackend(root, identities, lambda _: remote, remote)
     result = publish_verified(transfer, approved, number, metadata, files, backend)
     if result["status"] == "candidate_published":
-        with Path(os.environ["GITHUB_OUTPUT"]).open("a", encoding="utf-8") as stream:
-            stream.write("candidate=" + checked_sha(result["commit"]) + "\n")
-            stream.write("original_head=" + checked_sha(metadata["head_sha"]) + "\n")
-            stream.write("report_hash=" + transfer["payload"]["report_sha256"] + "\n")
+        write_actions_output(
+            candidate=checked_sha(result["commit"]),
+            original_head=checked_sha(metadata["head_sha"]),
+            report_hash=transfer["payload"]["report_sha256"])
     print(json.dumps(dict(result, merge_authorized=False), sort_keys=True))
     return 0 if result["status"] == "candidate_published" else 1
 

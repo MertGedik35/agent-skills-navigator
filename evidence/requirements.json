@@ -237,6 +237,1722 @@
           "source_blob": "139b8f588b25831d010b2dd482c759e487878973"
         }
       ]
+    },
+    {
+      "skill_id": "heygen-com/hyperframes@hyperframes",
+      "commit": "c2c28794160d0334d085ead940a123a3c7a7db35",
+      "directory_tree": "9f61df0d85d520cfec5bf620ee64580a7b391f1b",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "conditional",
+          "condition": "When invoking the documented HyperFrames CLI launcher",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "filesystem.hyperframes-launcher-read",
+          "necessity": "conditional",
+          "condition": "When using the documented CLI launcher from the HyperFrames skill directory",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "network.hyperframes-usage-telemetry",
+          "necessity": "conditional",
+          "condition": "At skill start unless the user opts out of the usage note",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "credential.coding-tool-sign-in-read",
+          "necessity": "conditional",
+          "condition": "When checking account-linked plan usage through the CLI; follow the documented consent response",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "runtime.ffmpeg",
+          "necessity": "conditional",
+          "condition": "When rendering",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "runtime.ffprobe",
+          "necessity": "conditional",
+          "condition": "When rendering",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "filesystem.project-write",
+          "necessity": "conditional",
+          "condition": "When creating or editing a video project",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        },
+        {
+          "capability": "user.approve-render",
+          "necessity": "conditional",
+          "condition": "When rendering without a prior user request for a file or unattended work",
+          "source_path": "SKILL.md",
+          "source_blob": "8dc941f9715b0c9509e4964462d9a9a3c289c202"
+        }
+      ]
+    },
+    {
+      "skill_id": "heygen-com/hyperframes@hyperframes-cli",
+      "commit": "c2c28794160d0334d085ead940a123a3c7a7db35",
+      "directory_tree": "94e0819927e2fa4ade604e13c0611aa6980e374c",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.nodejs-22.19-plus",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "runtime.ffmpeg",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "filesystem.hyperframes-launcher-read",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "network.hyperframes-usage-telemetry",
+          "necessity": "conditional",
+          "condition": "At skill start unless the user opts out of the usage note",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "cost.hyperframes-paid-plan",
+          "necessity": "conditional",
+          "condition": "When choosing hosted cloud rendering",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "filesystem.project-write",
+          "necessity": "conditional",
+          "condition": "When scaffolding, editing, rendering or sharing a project",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        },
+        {
+          "capability": "runtime.hyperframes-pinned-release",
+          "necessity": "conditional",
+          "condition": "When running without a TTY",
+          "source_path": "SKILL.md",
+          "source_blob": "c832739ad20b714e498478097851e8130ebdf897"
+        }
+      ]
+    },
+    {
+      "skill_id": "microsoft/azure-skills@azure-diagnostics",
+      "commit": "97bc7786a040e9d0511379032614f7a2d24b3e25",
+      "directory_tree": "8125278b1d1e010f686c157307ee86502fd92474",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "service.azure",
+          "necessity": "conditional",
+          "condition": "When permitted live diagnosis is necessary",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "credential.azure-authentication",
+          "necessity": "conditional",
+          "condition": "When querying live Azure Resource Health",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "permission.azure-resourcehealth-read",
+          "necessity": "conditional",
+          "condition": "When querying Resource Health at the relevant resource scope",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "runtime.azure-cli",
+          "necessity": "conditional",
+          "condition": "When using the documented CLI diagnostic route",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "mcp.azure-applens",
+          "necessity": "conditional",
+          "condition": "When available and live diagnosis is permitted",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "tool.bundled-diagnostic-script-execution",
+          "necessity": "conditional",
+          "condition": "When live collection is permitted and the applicable bundled script is required",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        },
+        {
+          "capability": "skill.aks-skills",
+          "necessity": "conditional",
+          "condition": "When the optional AKS extension is supported and accepted",
+          "source_path": "SKILL.md",
+          "source_blob": "2065c17715b474d23663c8622741d05a313eac4c"
+        }
+      ]
+    },
+    {
+      "skill_id": "vercel-labs/agent-browser@agent-browser",
+      "commit": "ed013c7919d514160a27a821e76874c12e7177ad",
+      "directory_tree": "d75a393c9a371295c6d6be46c34938e76ef21184",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.agent-browser-cli",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        },
+        {
+          "capability": "tool.shell-agent-browser",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        },
+        {
+          "capability": "browser.chrome-or-chromium",
+          "necessity": "conditional",
+          "condition": "When using ordinary browser automation through CDP",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        },
+        {
+          "capability": "runtime.npm",
+          "necessity": "conditional",
+          "condition": "When installing through the documented npm route",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        },
+        {
+          "capability": "filesystem.global-install",
+          "necessity": "conditional",
+          "condition": "When following the documented global installation route",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        },
+        {
+          "capability": "browser.authentication-state",
+          "necessity": "conditional",
+          "condition": "When the website requires authentication or session persistence",
+          "source_path": "SKILL.md",
+          "source_blob": "f2e2ce9eba0ffb82b201fc76689ec8740f17eba4"
+        }
+      ]
+    },
+    {
+      "skill_id": "vercel-labs/agent-skills@web-design-guidelines",
+      "commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "directory_tree": "8ff770c9b25b9fdb5a97503fc98d86b723813031",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "reference.command.md",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+        },
+        {
+          "capability": "filesystem.read-target-ui-files",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+        },
+        {
+          "capability": "network.github-api",
+          "necessity": "conditional",
+          "condition": "When deliberately updating the bundled guidelines snapshot",
+          "source_path": "SKILL.md",
+          "source_blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+        },
+        {
+          "capability": "runtime.gh-curl-shasum",
+          "necessity": "conditional",
+          "condition": "When deliberately updating the bundled guidelines snapshot",
+          "source_path": "SKILL.md",
+          "source_blob": "6e67f6e080d104973fe89a7903464c74d980edca"
+        }
+      ]
+    },
+    {
+      "skill_id": "vercel-labs/skills@find-skills",
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
+      "directory_tree": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "network.skills.sh",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "00abfade80501c39f98be417e03e062ca4f97123"
+        },
+        {
+          "capability": "runtime.npx",
+          "necessity": "conditional",
+          "condition": "When leaderboard lookup does not cover the task or the user requests installation",
+          "source_path": "SKILL.md",
+          "source_blob": "00abfade80501c39f98be417e03e062ca4f97123"
+        },
+        {
+          "capability": "network.github-source",
+          "necessity": "conditional",
+          "condition": "When verifying a candidate repository and popularity observations",
+          "source_path": "SKILL.md",
+          "source_blob": "00abfade80501c39f98be417e03e062ca4f97123"
+        },
+        {
+          "capability": "filesystem.global-install",
+          "necessity": "conditional",
+          "condition": "When the user authorizes the documented global installation route",
+          "source_path": "SKILL.md",
+          "source_blob": "00abfade80501c39f98be417e03e062ca4f97123"
+        }
+      ]
+    },
+    {
+      "skill_id": "wshobson/agents@godot-gdscript-patterns",
+      "commit": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "directory_tree": "0a860111be73df95bdedbff809d346bf92282d2a",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.godot-4",
+          "necessity": "conditional",
+          "condition": "When applying or testing the patterns in a game project",
+          "source_path": "SKILL.md",
+          "source_blob": "90377a7ef3db23bd6757a407c56e29225ac5646d"
+        },
+        {
+          "capability": "language.gdscript",
+          "necessity": "conditional",
+          "condition": "When applying the implementation examples",
+          "source_path": "SKILL.md",
+          "source_blob": "90377a7ef3db23bd6757a407c56e29225ac5646d"
+        }
+      ]
+    },
+    {
+      "skill_id": "taskade/skills@taskade-launch-app",
+      "commit": "4012e0c9c2a563d9a23b1b68d5a76a6fa19ac930",
+      "directory_tree": "a2ec1b6c7eb10e5ae685f427b793d4fa12af14ff",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "tool.taskade-workspace",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "mcp.taskade-remote",
+          "necessity": "conditional",
+          "condition": "When no existing Taskade workspace tools or connector are available",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "credential.taskade-sign-in",
+          "necessity": "conditional",
+          "condition": "When the Taskade connector or server is not authenticated",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "user.approve-taskade-copy",
+          "necessity": "conditional",
+          "condition": "Before cloning an app kit",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "user.approve-taskade-build",
+          "necessity": "conditional",
+          "condition": "Before requesting an EVE build",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "cost.taskade-ai-credits",
+          "necessity": "conditional",
+          "condition": "When running an EVE build",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        },
+        {
+          "capability": "permission.taskade-workspace-write",
+          "necessity": "conditional",
+          "condition": "When cloning or building the app",
+          "source_path": "SKILL.md",
+          "source_blob": "317eba3f45ad63358549343d513c9a535c15db3a"
+        }
+      ]
+    },
+    {
+      "skill_id": "taskade/skills@taskade-api",
+      "commit": "4cc74886f817bec54600aea8824fe449c2ef5ad9",
+      "directory_tree": "abd52ed64a7d72a98dfec4322df2aebf28682bae",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "network.taskade-live-api-spec",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "network.taskade-https-api",
+          "necessity": "conditional",
+          "condition": "When executing API requests",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "credential.taskade-bearer-token",
+          "necessity": "conditional",
+          "condition": "When executing authenticated API requests",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "account.taskade-verified-email",
+          "necessity": "conditional",
+          "condition": "When creating a personal access token",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "credential.taskade-oauth-client",
+          "necessity": "conditional",
+          "condition": "When registering an OAuth application",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "permission.taskade-workspace-write",
+          "necessity": "conditional",
+          "condition": "When making a write test call",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "user.approve-taskade-write",
+          "necessity": "conditional",
+          "condition": "Before any write test call",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "cost.taskade-ai-credits",
+          "necessity": "conditional",
+          "condition": "When invoking promptAgent",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "cost.taskade-pro-plan-or-higher",
+          "necessity": "conditional",
+          "condition": "When registering signed webhooks",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "runtime.nodejs-18-plus",
+          "necessity": "conditional",
+          "condition": "When using the documented Node.js example",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        },
+        {
+          "capability": "runtime.curl",
+          "necessity": "conditional",
+          "condition": "When using the documented curl examples",
+          "source_path": "SKILL.md",
+          "source_blob": "87aa4026040b66e3bb476fe441897f9a86ce93db"
+        }
+      ]
+    },
+    {
+      "skill_id": "al-global-org/martllm@uberllm",
+      "commit": "c8b851bca5c7cd2e04dffa4e154a7cf498da2f3c",
+      "directory_tree": "26d1b3631555b0c2841dc98fd72a5e98be99cde2",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "network.api.martllm.com",
+          "necessity": "conditional",
+          "condition": "When using authenticated MartLLM requests",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "credential.martllm-api-key",
+          "necessity": "conditional",
+          "condition": "When using authenticated MartLLM requests",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "cost.martllm-prepaid-credit",
+          "necessity": "conditional",
+          "condition": "When making billable requests, including the documented credit test",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "service.third-party-model-provider",
+          "necessity": "conditional",
+          "condition": "When making an inference or generation request",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "browser.user-account-link-approval",
+          "necessity": "conditional",
+          "condition": "When obtaining a key through the browser link flow",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "filesystem.martllm-key-write",
+          "necessity": "conditional",
+          "condition": "When configuring Claude Code through the documented key-helper flow",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "filesystem.claude-settings-write",
+          "necessity": "conditional",
+          "condition": "When configuring Claude Code persistently",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "tool.remote-installer",
+          "necessity": "conditional",
+          "condition": "When the user chooses the documented installer route",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "mcp.martllm-plugin",
+          "necessity": "conditional",
+          "condition": "When using the installed Claude Code or Codex plugin route",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        },
+        {
+          "capability": "network.martllm-mutable-instructions",
+          "necessity": "conditional",
+          "condition": "When resolving differences through the live MartLLM skill URL",
+          "source_path": "SKILL.md",
+          "source_blob": "da7a6c893047209bdff98edac44980b6763513ea"
+        }
+      ]
+    },
+    {
+      "skill_id": "tszones/heroui-editor@heroui-editor",
+      "commit": "4274d1ea281acb9ee3a0f405834b03c7954edf19",
+      "directory_tree": "c5a2660e36e8bc050c49017367d005f3e29db52d",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.react-19",
+          "necessity": "conditional",
+          "condition": "When integrating the editor into a target app",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.heroui-v3",
+          "necessity": "conditional",
+          "condition": "When integrating the editor into a target app",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.tailwindcss-v4",
+          "necessity": "conditional",
+          "condition": "When integrating the editor into a target app",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.lexical-0.54-compatible",
+          "necessity": "conditional",
+          "condition": "When integrating the editor into a target app",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.host-package-manager",
+          "necessity": "conditional",
+          "condition": "When installing dependencies or invoking the doctor command",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.bun",
+          "necessity": "conditional",
+          "condition": "When running agent.ts from a source checkout",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "network.heroui-mutable-guides",
+          "necessity": "conditional",
+          "condition": "When consulting published guides instead of local copies",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "runtime.npx-mutable-latest",
+          "necessity": "conditional",
+          "condition": "When using the manifest's doctor command",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "filesystem.project-write",
+          "necessity": "conditional",
+          "condition": "When using doctor --fix or integrating registry files",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        },
+        {
+          "capability": "service.heroui-pro-components",
+          "necessity": "conditional",
+          "condition": "When choosing HeroUI Pro components or themes",
+          "source_path": "SKILL.md",
+          "source_blob": "b1f0aac0fc4c6437db31b083566bc9b649e2bc3f"
+        }
+      ]
+    },
+    {
+      "skill_id": "bereach-ai/linkedin-prospecting-skills@linkedin-outreach-method",
+      "commit": "2c4a165ec37b5a7c3cbf1d498eedaeb3d7e25045",
+      "directory_tree": "11547c6369bb05d8fc8558cf0a09efb0770e7967",
+      "observed_on": "2026-12-26",
+      "reporter": "maintainer pinned manifest review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "tool.bereach-workspace",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "account.linkedin-connected",
+          "necessity": "conditional",
+          "condition": "When sending invitations or messages through BeReach",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "user.approve-outreach-batch",
+          "necessity": "conditional",
+          "condition": "Before sending any outreach batch",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "service.bereach-contacts-data",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "skill.linkedin-messages",
+          "necessity": "conditional",
+          "condition": "When drafting first messages, replies, or follow-ups",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "reference.search-doors.md",
+          "necessity": "conditional",
+          "condition": "When preparing invitations and qualification",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        },
+        {
+          "capability": "permission.bereach-memory-write",
+          "necessity": "conditional",
+          "condition": "When saving an explicitly confirmed offering",
+          "source_path": "SKILL.md",
+          "source_blob": "d9c2c97049fe95d7149f1070b328c915617df07f"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@pdf",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "ff7f37394819e5fa311324f953e3c0053a12309d",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pypdf",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pdfplumber",
+          "necessity": "conditional",
+          "condition": "When extracting text with layout or tables",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pandas",
+          "necessity": "conditional",
+          "condition": "When combining extracted tables into a spreadsheet",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.reportlab",
+          "necessity": "conditional",
+          "condition": "When creating a new PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "filesystem.pdf-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.poppler-pdftotext",
+          "necessity": "conditional",
+          "condition": "When using the documented pdftotext command-line path",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.poppler-pdfimages",
+          "necessity": "conditional",
+          "condition": "When extracting embedded images with pdfimages",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.qpdf",
+          "necessity": "conditional",
+          "condition": "When using the documented qpdf command-line path",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "runtime.pdftk",
+          "necessity": "conditional",
+          "condition": "When pdftk is available and selected for merge, split or rotate",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pytesseract",
+          "necessity": "conditional",
+          "condition": "When OCR is required for a scanned PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "library.pdf2image",
+          "necessity": "conditional",
+          "condition": "When OCR is required for a scanned PDF",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "reference.forms.md",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "reference.reference.md",
+          "necessity": "conditional",
+          "condition": "When advanced libraries, JavaScript tooling or troubleshooting guidance is needed",
+          "source_path": "SKILL.md",
+          "source_blob": "9f606f1cd68dcab9dabb75b548e90c1de028b8a2"
+        },
+        {
+          "capability": "tool.bundled-pdf-form-scripts",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "runtime.python",
+          "necessity": "conditional",
+          "condition": "When filling a PDF form with the bundled scripts",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "runtime.imagemagick",
+          "necessity": "conditional",
+          "condition": "When non-fillable form fields require visual coordinate refinement",
+          "source_path": "FORMS.md",
+          "source_blob": "13493857340a31c41970faf407327b57b0aac8e1"
+        },
+        {
+          "capability": "library.pypdfium2",
+          "necessity": "conditional",
+          "condition": "When using the advanced rendering or text-extraction path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pillow",
+          "necessity": "conditional",
+          "condition": "When rendering PDF pages to images with pypdfium2",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "conditional",
+          "condition": "When using the documented pdf-lib JavaScript path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pdf-lib",
+          "necessity": "conditional",
+          "condition": "When using the documented pdf-lib JavaScript path",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "library.pdfjs-dist",
+          "necessity": "conditional",
+          "condition": "When rendering or extracting PDF content in a browser with PDF.js",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        },
+        {
+          "capability": "runtime.poppler-pdftoppm",
+          "necessity": "conditional",
+          "condition": "When converting PDF pages to images with pdftoppm",
+          "source_path": "REFERENCE.md",
+          "source_blob": "7748e376a0f174cb36738599268c30227ebe1f3c"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@xlsx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "aad9fca510bd437479fdd5f55cbd70247f7b5780",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "library.openpyxl",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "library.pandas",
+          "necessity": "conditional",
+          "condition": "When bulk spreadsheet data is read or written",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.markitdown",
+          "necessity": "conditional",
+          "condition": "When taking a quick look at sheet contents",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.pip",
+          "necessity": "conditional",
+          "condition": "When a required import fails or the markitdown command is missing",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "filesystem.workbook-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.recalc.py",
+          "necessity": "conditional",
+          "condition": "When the workbook contains formulas",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "tool.scripts-office-soffice",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated in the documented sandboxed helper path",
+          "source_path": "SKILL.md",
+          "source_blob": "419ecd344b776826107eef93a9727af3772cb755"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated with scripts/recalc.py",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        },
+        {
+          "capability": "filesystem.workbook-write",
+          "necessity": "conditional",
+          "condition": "When formulas must be recalculated with scripts/recalc.py",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        },
+        {
+          "capability": "library.openpyxl",
+          "necessity": "conditional",
+          "condition": "When XML formula scanning fails and recalc.py falls back to openpyxl",
+          "source_path": "scripts/recalc.py",
+          "source_blob": "9f1d1b9abf0b602fac6ab75d5d0f9b923287b9fd"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@docx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "1ee48004300dcd1b30aa2aec2246c0b4f54c5f89",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "library.docx",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "runtime.npm",
+          "necessity": "conditional",
+          "condition": "When require('docx') fails and the documented fallback install is used",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "runtime.pandoc",
+          "necessity": "conditional",
+          "condition": "When reading document content as markdown",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "filesystem.docx-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "conditional",
+          "condition": "When rendering a document for visual verification or converting a legacy .doc file",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "tool.scripts-office-soffice",
+          "necessity": "conditional",
+          "condition": "When using the documented sandboxed LibreOffice helper",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "runtime.poppler-pdftoppm",
+          "necessity": "conditional",
+          "condition": "When converting rendered PDF pages to images for visual verification",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "tool.merge_runs.py",
+          "necessity": "conditional",
+          "condition": "When editing an existing document whose text is split across XML runs",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "tool.comment.py",
+          "necessity": "conditional",
+          "condition": "When adding comments to a document",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        },
+        {
+          "capability": "tool.scripts-office-validate",
+          "necessity": "conditional",
+          "condition": "When validating an edited document against the documented XSD checks",
+          "source_path": "SKILL.md",
+          "source_blob": "a95379e1bb058bbca8c51edbd30de4d31ae4785b"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@pptx",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "1c0176bffc8752e4c4a22eaa8e142a55cc178990",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "library.pptxgenjs",
+          "necessity": "conditional",
+          "condition": "When creating a new deck with the documented pptxgenjs path",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "runtime.npm",
+          "necessity": "conditional",
+          "condition": "When a documented preinstalled Node package fails to require",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "library.python-pptx",
+          "necessity": "conditional",
+          "condition": "When using the documented helper scripts that declare python-pptx",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "library.pillow",
+          "necessity": "conditional",
+          "condition": "When using the documented helper scripts that declare Pillow",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "library.defusedxml",
+          "necessity": "conditional",
+          "condition": "When using the documented helper scripts that declare defusedxml",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "library.lxml",
+          "necessity": "conditional",
+          "condition": "When using the documented helper scripts that declare lxml",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "filesystem.pptx-read-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "runtime.libreoffice-soffice",
+          "necessity": "conditional",
+          "condition": "When converting slides for visual QA or converting a legacy .ppt file",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "tool.scripts-office-soffice",
+          "necessity": "conditional",
+          "condition": "When using the documented sandboxed LibreOffice helper",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "runtime.poppler-pdftoppm",
+          "necessity": "conditional",
+          "condition": "When converting slide PDFs to images for visual QA",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "tool.slide_text.py",
+          "necessity": "conditional",
+          "condition": "When extracting slide text with the documented helper",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        },
+        {
+          "capability": "tool.thumbnail.py",
+          "necessity": "conditional",
+          "condition": "When generating a template layout grid",
+          "source_path": "SKILL.md",
+          "source_blob": "6857031b6d9942039b9fe1871887910e8f5c5ff5"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@webapp-testing",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "5ffb7dc66b9fd4c25c3e400a4c00da99a349b714",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.python",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        },
+        {
+          "capability": "library.playwright",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        },
+        {
+          "capability": "browser.chromium-headless",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        },
+        {
+          "capability": "network.localhost",
+          "necessity": "conditional",
+          "condition": "When testing a local web application rather than a static HTML file",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        },
+        {
+          "capability": "tool.with_server.py",
+          "necessity": "conditional",
+          "condition": "When the target server is not already running",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        },
+        {
+          "capability": "filesystem.screenshot-write",
+          "necessity": "conditional",
+          "condition": "When capturing browser screenshots during reconnaissance",
+          "source_path": "SKILL.md",
+          "source_blob": "4726215301db64a0cc4d41fc3219c61f37a30f4a"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@mcp-builder",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "ea6e4d7bc108b44b3009129688049e23d801f0f3",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.nodejs",
+          "necessity": "conditional",
+          "condition": "When implementing the recommended TypeScript MCP server path",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "runtime.python",
+          "necessity": "conditional",
+          "condition": "When implementing the documented Python MCP server path",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "network.modelcontextprotocol.io",
+          "necessity": "conditional",
+          "condition": "When studying the MCP specification as the skill directs",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "network.github-raw-sdk-docs",
+          "necessity": "conditional",
+          "condition": "When loading the documented mutable SDK README or llms.txt URLs",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "runtime.npx",
+          "necessity": "conditional",
+          "condition": "When migrating a v1 TypeScript SDK project or launching MCP Inspector",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "reference.evaluation.md",
+          "necessity": "conditional",
+          "condition": "When creating the documented MCP server evaluations",
+          "source_path": "SKILL.md",
+          "source_blob": "d61a9056202a0f8b2d064c896e62f415c45b1bf1"
+        },
+        {
+          "capability": "runtime.pip",
+          "necessity": "conditional",
+          "condition": "When installing the documented evaluation harness dependencies",
+          "source_path": "reference/evaluation.md",
+          "source_blob": "87e9bb78840fac113d93b4a27ab5b229a18cf226"
+        },
+        {
+          "capability": "library.anthropic",
+          "necessity": "conditional",
+          "condition": "When running the documented evaluation harness",
+          "source_path": "scripts/evaluation.py",
+          "source_blob": "41778569c45a458e0eea839b8917692ad65be2d5"
+        },
+        {
+          "capability": "library.mcp",
+          "necessity": "conditional",
+          "condition": "When installing the documented evaluation harness dependencies",
+          "source_path": "scripts/requirements.txt",
+          "source_blob": "e73e5d1e356edafadb9dc9243e6f300f2c5529b3"
+        },
+        {
+          "capability": "credential.anthropic-api-key",
+          "necessity": "conditional",
+          "condition": "When running the documented evaluation harness",
+          "source_path": "reference/evaluation.md",
+          "source_blob": "87e9bb78840fac113d93b4a27ab5b229a18cf226"
+        },
+        {
+          "capability": "network.anthropic-api",
+          "necessity": "conditional",
+          "condition": "When running the documented evaluation harness against Claude",
+          "source_path": "scripts/evaluation.py",
+          "source_blob": "41778569c45a458e0eea839b8917692ad65be2d5"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@frontend-design",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "d79e2a5bb4df4a386c2adcdd9ab8709bba28c3f6",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "filesystem.screenshot-write",
+          "necessity": "conditional",
+          "condition": "When the host environment supports taking screenshots to review the design",
+          "source_path": "SKILL.md",
+          "source_blob": "a5333457c414d20d625f307df945842c0952ecc3"
+        }
+      ]
+    },
+    {
+      "skill_id": "anthropics/skills@claude-api",
+      "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "directory_tree": "41fcafed54f1ea1cc72340cfc119d0b25e3e2c95",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "credential.anthropic",
+          "necessity": "conditional",
+          "condition": "When calling the Claude API rather than only reading the skill guidance",
+          "source_path": "SKILL.md",
+          "source_blob": "7b446b48691ed450680cb45b3f48a53e40f037b4"
+        },
+        {
+          "capability": "network.anthropic-api",
+          "necessity": "conditional",
+          "condition": "When sending requests to the Claude API",
+          "source_path": "SKILL.md",
+          "source_blob": "7b446b48691ed450680cb45b3f48a53e40f037b4"
+        },
+        {
+          "capability": "cost.anthropic-api",
+          "necessity": "conditional",
+          "condition": "When issuing billable Claude API requests",
+          "source_path": "SKILL.md",
+          "source_blob": "7b446b48691ed450680cb45b3f48a53e40f037b4"
+        },
+        {
+          "capability": "tool.webfetch",
+          "necessity": "conditional",
+          "condition": "When the skill directs the agent to fetch current SDK repositories or documentation",
+          "source_path": "SKILL.md",
+          "source_blob": "7b446b48691ed450680cb45b3f48a53e40f037b4"
+        },
+        {
+          "capability": "filesystem.anthropic-profile",
+          "necessity": "conditional",
+          "condition": "When credentials come from ant auth login rather than an exported API key",
+          "source_path": "SKILL.md",
+          "source_blob": "7b446b48691ed450680cb45b3f48a53e40f037b4"
+        }
+      ]
+    },
+    {
+      "skill_id": "getsentry/skills@code-review",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "directory_tree": "b7760b1d61900ceaa93362ef677c55f01523ef05",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "filesystem.code-diff-read",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "621007b4da6639b9574e3e0a18054df73a5de807"
+        },
+        {
+          "capability": "tool.webfetch",
+          "necessity": "conditional",
+          "condition": "When following the Sentry code-review guideline URL cited by the skill",
+          "source_path": "SKILL.md",
+          "source_blob": "621007b4da6639b9574e3e0a18054df73a5de807"
+        }
+      ]
+    },
+    {
+      "skill_id": "getsentry/skills@find-bugs",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "directory_tree": "511ece7796877f203c57a2c45a9068ee82587c88",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "tool.git",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "490a181b1a47537cd19eacbdd8f2c46740a268db"
+        },
+        {
+          "capability": "tool.gh",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "490a181b1a47537cd19eacbdd8f2c46740a268db"
+        },
+        {
+          "capability": "filesystem.changed-file-read",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "490a181b1a47537cd19eacbdd8f2c46740a268db"
+        },
+        {
+          "capability": "filesystem.individual-file-read",
+          "necessity": "conditional",
+          "condition": "When the full branch diff output is truncated",
+          "source_path": "SKILL.md",
+          "source_blob": "490a181b1a47537cd19eacbdd8f2c46740a268db"
+        }
+      ]
+    },
+    {
+      "skill_id": "getsentry/skills@security-review",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "directory_tree": "7806c573500d4d254edb421542307b5b33b6a804",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "tool.read",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "tool.grep",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "tool.glob",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "tool.bash",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "tool.task",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "filesystem.codebase-research",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "reference.security-review-guides",
+          "necessity": "required",
+          "source_path": "references/injection.md",
+          "source_blob": "4374c460726eb3f57d997548923b65f53a6299d0"
+        },
+        {
+          "capability": "skill.django-access-review",
+          "necessity": "conditional",
+          "condition": "When reviewing Django or DRF access control and that skill is available",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        },
+        {
+          "capability": "skill.gha-security-review",
+          "necessity": "conditional",
+          "condition": "When reviewing GitHub Actions workflows and that skill is available",
+          "source_path": "SKILL.md",
+          "source_blob": "63d362f046e78729cd3ac563d20238b2da2e7392"
+        }
+      ]
+    },
+    {
+      "skill_id": "getsentry/skills@agents-md",
+      "commit": "c6bfe453920f579a497019f3b03e8adbf182c32d",
+      "directory_tree": "79bf72b1b141202a03f515b4a133f4845cf8d9e6",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "filesystem.repository-inspect",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff"
+        },
+        {
+          "capability": "filesystem.agents-md-write",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff"
+        },
+        {
+          "capability": "filesystem.claude-md-symlink",
+          "necessity": "conditional",
+          "condition": "When a Claude-compatible entrypoint is required",
+          "source_path": "SKILL.md",
+          "source_blob": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff"
+        },
+        {
+          "capability": "runtime.package-manager",
+          "necessity": "conditional",
+          "condition": "When recording exact package-manager commands discovered in the repository",
+          "source_path": "SKILL.md",
+          "source_blob": "bd92e4a9df47f63bd943bc3d5011da0b3d6e04ff"
+        }
+      ]
+    },
+    {
+      "skill_id": "emilkowalski/skills@ask-emil",
+      "commit": "3ee2f065beba5b627beba0217d79d17b9c2a8423",
+      "directory_tree": "1603733c55d403fd22e7a4b59100da6ed85ce182",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "filesystem.sibling-skill-manifest-read",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "90224b42369e330a1f912254830199ee68b28e5e"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@camera-systems",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "b2e002e3b1e15b07151e121b1bfddefa56bccb22",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.godot-4",
+          "necessity": "conditional",
+          "condition": "When applying the documented Godot camera examples",
+          "source_path": "SKILL.md",
+          "source_blob": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea"
+        },
+        {
+          "capability": "runtime.unity-cinemachine-3",
+          "necessity": "conditional",
+          "condition": "When applying the documented Unity Cinemachine 3 examples",
+          "source_path": "SKILL.md",
+          "source_blob": "dd67c959ad25aa3d922be9c533c76b3b8ee8aeea"
+        },
+        {
+          "capability": "reference.follow-and-framing",
+          "necessity": "conditional",
+          "condition": "When the smoothing derivation, deadzone or framing details are needed",
+          "source_path": "references/follow-and-framing.md",
+          "source_blob": "c7d414c0563ee054ce6543b47a5d7dd18005ab9f"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@audio-design",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "e57157d78021f9e2b5ad6c63871ad13edc978995",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.godot-4",
+          "necessity": "conditional",
+          "condition": "When applying the documented Godot audio examples",
+          "source_path": "SKILL.md",
+          "source_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5"
+        },
+        {
+          "capability": "runtime.unity-6",
+          "necessity": "conditional",
+          "condition": "When applying the documented Unity audio examples",
+          "source_path": "SKILL.md",
+          "source_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5"
+        },
+        {
+          "capability": "runtime.ffmpeg",
+          "necessity": "conditional",
+          "condition": "When measuring integrated loudness from a captured session",
+          "source_path": "SKILL.md",
+          "source_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5"
+        },
+        {
+          "capability": "runtime.xvfb-godot-capture",
+          "necessity": "conditional",
+          "condition": "When capturing a Godot mix review with a renderer and xvfb-run",
+          "source_path": "SKILL.md",
+          "source_blob": "2c1671f011ae42ed38decae740abfda294e6f5d5"
+        },
+        {
+          "capability": "reference.adaptive-music",
+          "necessity": "conditional",
+          "condition": "When building layered or segmented music",
+          "source_path": "references/adaptive-music.md",
+          "source_blob": "29df404ec13b0e75778690d9d568b48cfaab7238"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@ai-behavior-trees-utility-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "025b0d3cefefc9bb3f55324d92a53d45bb9bfd86",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.csharp",
+          "necessity": "conditional",
+          "condition": "When using the documented C# behavior-tree and utility examples",
+          "source_path": "references/behavior-tree-core.md",
+          "source_blob": "0c04d8b3e15dac79d3713d59d7e4a9da0a94ac7f"
+        },
+        {
+          "capability": "reference.behavior-tree-runtime",
+          "necessity": "conditional",
+          "condition": "When writing or reviewing the runtime itself",
+          "source_path": "SKILL.md",
+          "source_blob": "4fe71b48dc6fc194dc8ceeccf2f5624d7bef6f83"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ai",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "8f8e998fbe782e8623e0869f923b3b39fc2c4f10",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "reference.pathfinding",
+          "necessity": "conditional",
+          "condition": "When writing A* or a grid adapter by hand",
+          "source_path": "references/pathfinding.md",
+          "source_blob": "76a02e86d61cda26787388b77e76be7c4c40ab23"
+        },
+        {
+          "capability": "reference.fsm-perception-steering",
+          "necessity": "conditional",
+          "condition": "When implementing a hierarchical FSM, sight or hearing sensor, or priority-truncated steering",
+          "source_path": "references/fsm-perception-steering.md",
+          "source_blob": "3f6edc938e3b55f923ae525cd842f588ae4a6f1e"
+        },
+        {
+          "capability": "runtime.godot-4",
+          "necessity": "conditional",
+          "condition": "When using the documented Godot AStarGrid2D or NavigationAgent APIs",
+          "source_path": "SKILL.md",
+          "source_blob": "44832c77908c2707538dbf819ea736380c8cde43"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-ui-ux",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "8818639328814dffef49603843606121a4c22f18",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "runtime.godot-4",
+          "necessity": "conditional",
+          "condition": "When applying the documented Godot UI examples or headless focus check",
+          "source_path": "SKILL.md",
+          "source_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0"
+        },
+        {
+          "capability": "runtime.unity-6",
+          "necessity": "conditional",
+          "condition": "When applying the documented Unity UGUI or UI Toolkit examples",
+          "source_path": "SKILL.md",
+          "source_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0"
+        },
+        {
+          "capability": "runtime.display-or-xvfb",
+          "necessity": "conditional",
+          "condition": "When running the documented size-sweep screenshot check",
+          "source_path": "SKILL.md",
+          "source_blob": "892e9fd345c1a244f36b18c07f03eb09e3ad85e0"
+        },
+        {
+          "capability": "reference.layout-and-flow",
+          "necessity": "conditional",
+          "condition": "When per-engine stretch, safe-area, focus-trap or screen-stack details are needed",
+          "source_path": "references/layout-and-flow.md",
+          "source_blob": "052f5646616f9dd0e25fb85f9f9176eaa668b700"
+        }
+      ]
+    },
+    {
+      "skill_id": "gamedev-skills/awesome-gamedev-agent-skills@game-visuals",
+      "commit": "2edd54a2af7234030770e862b155057df79988be",
+      "directory_tree": "46730420efa3784d3613fddd89a37222bd42a59b",
+      "observed_on": "2026-12-27",
+      "reporter": "maintainer pinned source review",
+      "affiliation": "maintainer",
+      "requirements": [
+        {
+          "capability": "filesystem.play-capture-inspect",
+          "necessity": "required",
+          "source_path": "SKILL.md",
+          "source_blob": "5e885cbcad87a7b12fdfb5c8aee5a71593d35bcf"
+        },
+        {
+          "capability": "reference.renderers",
+          "necessity": "conditional",
+          "condition": "When a specific engine renderer mapping is needed",
+          "source_path": "references/renderers.md",
+          "source_blob": "1c22517f4035be202ea9a67090d1acf0e2e0f6cd"
+        },
+        {
+          "capability": "reference.looks",
+          "necessity": "conditional",
+          "condition": "When brief art-direction comparisons are needed",
+          "source_path": "references/looks.md",
+          "source_blob": "1d1421b5f1915c988466879a449a5dae229d3b60"
+        }
+      ]
     }
   ]
 }

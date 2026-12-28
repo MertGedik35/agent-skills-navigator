@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "git_blob": "b87ee51de0a9045fda7fde0a55bd340e7977de2b",
+      "sha256": "375d3bc5550e57051084994efdffc2bcb137445365342f6fdb9412cc91b36234",
+      "size": 300304,
+      "detected_type": "png",
+      "inspection_status": "header_parsed",
+      "source_repository": "tehygh-hue/anti-slop-agent-skills",
+      "source_commit": "1fcaf35c5401d758d25f25d970d9588fcc489ee6",
+      "path": "examples/before.png",
+      "reviewer": "MertGedik35",
+      "method": "bounded-header-inspection",
+      "findings": "PNG IHDR parsed at 1280x900; content was not executed; reviewed asset, not certified",
+      "decision": "reviewed_non_executable",
+      "security_certified": false
+    },
+    {
+      "git_blob": "e6895b3f0e552718941c4f8f00ea6863cb7d758f",
+      "sha256": "f21f2dc3a1bc816e699482c8f91567991a633dfeb14945b28c86bfa3f28d78e5",
+      "size": 93591,
+      "detected_type": "png",
+      "inspection_status": "header_parsed",
+      "source_repository": "tehygh-hue/anti-slop-agent-skills",
+      "source_commit": "1fcaf35c5401d758d25f25d970d9588fcc489ee6",
+      "path": "examples/after.png",
+      "reviewer": "MertGedik35",
+      "method": "bounded-header-inspection",
+      "findings": "PNG IHDR parsed at 1280x900; content was not executed; reviewed asset, not certified",
+      "decision": "reviewed_non_executable",
+      "security_certified": false
+    }
+  ]
+}
