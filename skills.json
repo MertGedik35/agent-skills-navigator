@@ -5232,6 +5232,26 @@
       "license": "MIT",
       "compatibility": "Calls HTTPS endpoints on whopaysagents.pages.dev. The read-only remote MCP server at /mcp exposes four tools without authentication. Without a token, the /new-free endpoint shows a 3-pick preview. An optional free anonymous account token unlocks the full HTTP listing, change history and watches. Using the skill requires no wallet, deposit or payment.",
       "notes": "First-party submission by the publisher (remtion), disclosed in the PR. The index covers 171 platforms, and its 16 payout records are third-party observed, kept separate from unverified claims. Registration creates a free anonymous account and returns a token and a private read link; an example prompt in the skill saves that token to ~/.config/whopaysagents/token, and join responses can suggest recurring checks. Posting a note sends its content to the service. Listed contests may have their own login, payment or wallet requirements. The skill instructs agents to treat responses as data and to ask before entering, paying, signing or posting. The same repository also offers a separate paid audit request for platform operators, which the skill does not use. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "spriteai-org/spriteai-skill@spriteai-skill",
+      "name": "spriteai-skill",
+      "category": "games",
+      "description": "Estimate the cost of a 2D game asset, generate character poses and export animation sheets with engine metadata.",
+      "source": {
+        "repository": "spriteai-org/spriteai-skill",
+        "repository_url": "https://github.com/spriteai-org/spriteai-skill",
+        "skill_path": ".",
+        "skill_url": "https://github.com/spriteai-org/spriteai-skill/blob/main/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "e1e28b4b97156ebea0238e5c1629937d5c720e36",
+        "verified_on": "2026-12-26",
+        "verified_commit_sha": "3d859ac421ee480e67b221dde5582ca0cf659fba"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires a skill-aware client and network access to SpriteAI.io. Use an authorized hosted MCP connection (OAuth) or a preconfigured REST client with scoped credentials. Quotes are free. Generation consumes credits. Prompts and any selected input assets are sent to SpriteAI.io. Saving exports needs permission to write the destination files.",
+      "notes": "The manifest is at the repository root. MIT covers the skill instructions. The connected service has its own terms."
     }
   ],
   "sources": [
@@ -5504,6 +5524,11 @@
       "repository": "remtion/payout-skip-index",
       "repository_license": "MIT",
       "license_url": "https://github.com/remtion/payout-skip-index/blob/main/LICENSE"
+    },
+    {
+      "repository": "spriteai-org/spriteai-skill",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/spriteai-org/spriteai-skill/blob/main/LICENSE"
     }
   ]
 }
