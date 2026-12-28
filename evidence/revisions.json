@@ -4936,6 +4936,18 @@
         "repository": "tehygh-hue/anti-slop-agent-skills",
         "skill_path": "skills/free/saas-landing-anti-slop"
       }
+    },
+    {
+      "skill_id": "abdumutalipabay0/itwalks@itwalks",
+      "commit": "37606bfa26c98c8729c207f325f52c15b2658908",
+      "manifest_blob": "640840397f348e4b61ff36566b60ea2cff4af323",
+      "directory_tree": "70f441b347a276903ae3f9fcbd749a350343e4d8",
+      "declared_version": null,
+      "observed_on": "2026-12-28",
+      "source": {
+        "repository": "abdumutalipabay0/itwalks",
+        "skill_path": "skills/itwalks"
+      }
     }
   ]
 }
