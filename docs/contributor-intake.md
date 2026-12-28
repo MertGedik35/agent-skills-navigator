@@ -31,7 +31,7 @@ Trusted receipts now include a public-safe `acceptance_class` (`routine`, `eleva
 Use a trusted checkout containing both exact PR commits, authenticated GitHub CLI, Git credentials for the intended destination, and the pinned maintainer dependencies in requirements-dev.txt. These are maintainer tools only.
 
 ```sh
-python -m scripts.intake_maintainer --repository MertGedik35/awesome-agent-skills --pr PR_NUMBER --bundle intake.json --base-directory . --route maintainer --output approval.json
+python -m scripts.intake_maintainer --repository MertGedik35/agent-skills-navigator --pr PR_NUMBER --bundle intake.json --base-directory . --route maintainer --output approval.json
 ```
 
 Choose fork instead of maintainer only when fork modification is authorized. Review the report and every generated file in approval.json. The candidate must match the independently reconstructed current-main catalog with the submitted additions and newly observed verification dates. The inspection's common ancestor is checked again. The trusted base schema and static metadata scan must pass. Keep both bundles private.
@@ -100,10 +100,10 @@ The explicitly owner-dispatched maintainer route updates one marked block in the
 
 The writable fork route remains an explicit owner-authenticated local publication operation, with exact destination revalidation and compare-and-swap. The default Actions route uses the main repository fallback and never assumes fork write permission. Do not change repository permissions automatically.
 
-Before closing #34, capture the following acceptance evidence:
+Intake acceptance evidence for #34:
 - Successful native catalog CI on the final main and exact review candidate; confirm the unified report and original contributor attribution.
-- Live deferred workflow and allowed artifact provenance; show bounded retries, interrupted-claim recovery and stale-head rejection. Use the existing synthetic 100-submission benchmark for offline capacity, not a requirement to run 100 live jobs. Normal capacity is two concurrent retries, up to four per sweep.
-- Demonstrate writable fork publication with a controlled, owner-authorized test destination and the non-writable fallback on #39; no unsolicited contributor messages or automatic merge.
+- Controlled, reproducible deferred and rate-limit tests covering bounded retries, interrupted-claim recovery, stale-head rejection and artifact provenance. Do not exhaust live API quota to manufacture a provider pause. Use the existing synthetic 100-submission benchmark for offline capacity, not a requirement to run 100 live jobs. Normal capacity is two concurrent retries, up to four per sweep.
+- Demonstrate writable fork publication with a controlled, owner-authorized test destination and the non-writable fallback on #39; no unsolicited contributor messages and no automatic merge outside the standing routine-acceptance policy.
 - Confirm actual repository permissions allow the authorized draft PR creation and CI dispatch. If not, stop and request an explicit owner decision. Do not weaken permissions or branch protection.
 - Record unsupported/unknown checks rather than mark them passed. Review any candidate against current main and exact original head; a previous digest or legacy candidate does not authorize a new publication or merge.
 

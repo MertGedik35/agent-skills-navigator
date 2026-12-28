@@ -16,7 +16,7 @@ def main():
     args = parser.parse_args()
     bundle = json.loads(args.bundle.read_text(encoding="utf-8"))
     repo, _ = source_location(bundle["repository"], "metadata")
-    if repo != "mertgedik35/awesome-agent-skills":
+    if repo != "mertgedik35/agent-skills-navigator":
         parser.error("Unexpected repository")
     if args.approve_digest != bundle["decision_digest"]:
         parser.error("Explicit approval digest mismatch")

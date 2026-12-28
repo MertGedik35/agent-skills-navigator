@@ -12,9 +12,9 @@ The catalog can be read using ordinary public GitHub file URLs and standard JSON
 For example, after substituting an actual immutable catalog commit for `CATALOG_COMMIT`:
 
 ```text
-https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/CATALOG_COMMIT/skills.json
-https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/CATALOG_COMMIT/metrics.json
-https://raw.githubusercontent.com/MertGedik35/awesome-agent-skills/CATALOG_COMMIT/evidence/index/routes.json
+https://raw.githubusercontent.com/MertGedik35/agent-skills-navigator/CATALOG_COMMIT/skills.json
+https://raw.githubusercontent.com/MertGedik35/agent-skills-navigator/CATALOG_COMMIT/metrics.json
+https://raw.githubusercontent.com/MertGedik35/agent-skills-navigator/CATALOG_COMMIT/evidence/index/routes.json
 ```
 
 Fetch a returned bucket by replacing only the final `routes.json` segment with its filename. Do not copy the placeholder URLs as installation commands. A host capable of hashing can skip the route file and calculate the first two lowercase hex characters of SHA-256 of the UTF-8 qualified skill ID, then append `.json`. Cache each immutable file in a session; a collision just means the same bucket contains more than one skill.

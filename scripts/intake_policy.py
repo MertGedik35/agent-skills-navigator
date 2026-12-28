@@ -14,7 +14,7 @@ from .intake_approval import approval_payload
 from .intake_bound_approval import bind_payload
 from .revision_source import checked_sha
 
-REPO = "mertgedik35/awesome-agent-skills"
+REPO = "mertgedik35/agent-skills-navigator"
 POLICY_PATH = Path("governance/acceptance-policy.json")
 SCHEMA_VERSION = "1.0.0"
 POLICY_ID = "routine-acceptance-v2"

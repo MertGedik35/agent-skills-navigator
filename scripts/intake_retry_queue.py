@@ -17,7 +17,7 @@ from .catalog import NoRedirect
 from .intake_quota import SharedQuotaGuard
 from .revision_source import checked_sha
 
-REPO = "mertgedik35/awesome-agent-skills"
+REPO = "mertgedik35/agent-skills-navigator"
 PREFIX = "/repos/" + REPO
 MAX_RETRIES = 3
 MAX_BATCH = 4

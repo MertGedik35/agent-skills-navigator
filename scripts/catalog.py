@@ -29,7 +29,7 @@ CATALOG = ROOT / "skills.json"
 METRICS = ROOT / "metrics.json"
 CATEGORY_DIR = ROOT / "docs" / "categories"
 README = ROOT / "README.md"
-REPO = "MertGedik35/awesome-agent-skills"
+REPO = "MertGedik35/agent-skills-navigator"
 NAME = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 REPOSITORY = re.compile(r"^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$")
 SHA = re.compile(r"^[a-f0-9]{40}$")
@@ -369,7 +369,7 @@ def render_categories(c, m):
         groups[skill["category"]].append(skill)
     pages = {}
     for cat in c["categories"]:
-        lines = [f"# {cat['label']}", "", "[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)", "",
+        lines = [f"# {cat['label']}", "", "[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md) · [Evidence lookup](../evidence-index.md)", "",
                  "| Skill | What it helps with | Publisher | Reported installs |",
                  "| --- | --- | --- | ---: |"]
         for s in sorted(groups[cat["id"]], key=lambda s: (s["name"], s["id"])):
