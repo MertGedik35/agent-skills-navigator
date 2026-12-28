@@ -6,12 +6,11 @@
   <img alt="Agent Skills Navigator" src="assets/brand/logo-light.svg" width="305">
 </picture>
 
-[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
-
+[![Skills: 266](https://img.shields.io/badge/skills-266-0D9488.svg)](#skill-catalog)
+[![Sources: 54](https://img.shields.io/badge/sources-54-0D9488.svg)](#machine-readable-index)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0D9488.svg)](LICENSE)
 [![Catalog checks](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/MertGedik35/agent-skills-navigator)](https://github.com/MertGedik35/agent-skills-navigator/stargazers)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-0D9488.svg)](CONTRIBUTING.md)
 
 **Stop searching for skills. Let your agent find what it needs.**
 
