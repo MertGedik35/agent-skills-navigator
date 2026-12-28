@@ -5172,6 +5172,26 @@
       "license": "MIT",
       "compatibility": "No external services or credentials; edits HTML, JSX or copy in the user's project.",
       "notes": "Author submission. Static source review only; runtime behavior not independently verified."
+    },
+    {
+      "id": "abdumutalipabay0/itwalks@itwalks",
+      "name": "itwalks",
+      "description": "Make a 3D-printable robot dog for twelve hobby servos, change it in one sentence, and find and test a walk for small legged robots in a MuJoCo simulation.",
+      "category": "engineering",
+      "source": {
+        "repository": "abdumutalipabay0/itwalks",
+        "repository_url": "https://github.com/abdumutalipabay0/itwalks",
+        "skill_path": "skills/itwalks",
+        "skill_url": "https://github.com/abdumutalipabay0/itwalks/blob/main/skills/itwalks/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "640840397f348e4b61ff36566b60ea2cff4af323",
+        "verified_on": "2026-12-28",
+        "verified_commit_sha": "37606bfa26c98c8729c207f325f52c15b2658908"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Needs uv, or Python 3.11 or newer with the packages of scripts/requirements.txt. ffmpeg is optional, for the video. No account, API key or GPU.",
+      "notes": "Author-submitted. Listed in the MIT CSAIL survey of AI for 3D modeling and robotics (case R171). Runs local Python scripts and writes a result folder. Packages are pinned with hashes. The dog command downloads the project ZIP from the project's GitHub Pages, checks it against a checksum in the skill, and after a change runs the Python scripts of that folder without a sandbox. The mcp command offers the same commands as a local MCP server. The exam command runs a controller file only with --trust; review files from strangers first. Simulation stage."
     }
   ],
   "sources": [
@@ -5429,6 +5449,11 @@
       "repository": "benjaminb10/viewlify-mcp",
       "repository_license": "MIT",
       "license_url": "https://github.com/benjaminb10/viewlify-mcp/blob/main/LICENSE"
+    },
+    {
+      "repository": "abdumutalipabay0/itwalks",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/abdumutalipabay0/itwalks/blob/main/LICENSE"
     }
   ]
 }
