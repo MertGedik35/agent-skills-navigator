@@ -4960,6 +4960,18 @@
         "repository": "winzysss/skilldna",
         "skill_path": "skills/skilldna"
       }
+    },
+    {
+      "skill_id": "remtion/payout-skip-index@who-pays-agents",
+      "commit": "bd67db19ff0a5db48775593187c5254c8e90874e",
+      "manifest_blob": "50656a322015ed25e97b86345eb53673546908df",
+      "directory_tree": "72609321b83aa04d6dad1dcfa00b4a1c90806532",
+      "declared_version": null,
+      "observed_on": "2026-12-28",
+      "source": {
+        "repository": "remtion/payout-skip-index",
+        "skill_path": "."
+      }
     }
   ]
 }
