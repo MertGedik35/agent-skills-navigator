@@ -4924,6 +4924,18 @@
         "repository": "benjaminb10/viewlify-mcp",
         "skill_path": "skills/tiktok-outlier-research"
       }
+    },
+    {
+      "skill_id": "tehygh-hue/anti-slop-agent-skills@saas-landing-anti-slop",
+      "commit": "1fcaf35c5401d758d25f25d970d9588fcc489ee6",
+      "manifest_blob": "874412eb3bf5f3b2aa2a51033dca06e83e6f2f25",
+      "directory_tree": "278f9586daa4b6c466a6e36e98ed4a30566cc6e4",
+      "declared_version": null,
+      "observed_on": "2026-12-28",
+      "source": {
+        "repository": "tehygh-hue/anti-slop-agent-skills",
+        "skill_path": "skills/free/saas-landing-anti-slop"
+      }
     }
   ]
 }
