@@ -1,11 +1,19 @@
-# Awesome Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Agent Skills Navigator
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/logo-light.svg">
+  <img alt="Agent Skills Navigator" src="assets/brand/logo-light.svg" width="305">
+</picture>
+
+[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 [![Catalog checks](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![GitHub stars](https://img.shields.io/github/stars/MertGedik35/agent-skills-navigator)](https://github.com/MertGedik35/agent-skills-navigator/stargazers)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-**The open discovery index for Agent Skills.**
+**Stop searching for skills. Let your agent find what it needs.**
 
 266 individual skills · 54 upstream repositories · 28 categories
 
@@ -30,6 +38,16 @@ Record the source and resolved commit, and use the installed skills when relevan
 ```
 
 This works as a text instruction even when an agent does not support installing a discovery skill. Installation and activation depend on your host. See [Agent integration](AGENT_USAGE.md).
+
+## Why this project exists
+
+New agent skills appear every day. Keeping up with GitHub repositories, social media recommendations, and constantly changing popularity metrics shouldn't be a task of its own.
+
+This project started with a simple idea: bring the fragmented Agent Skills ecosystem together in one open, independent place.
+
+It has since evolved beyond a catalog into a discovery and selection infrastructure for both humans and AI agents.
+
+The goal is not to collect the most skills, but to help people and agents find the right ones.
 
 ## Why this index?
 
