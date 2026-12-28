@@ -4912,6 +4912,18 @@
         "repository": "tehygh-hue/anti-slop-agent-skills",
         "skill_path": "skills/free/show-hn-draft"
       }
+    },
+    {
+      "skill_id": "benjaminb10/viewlify-mcp@tiktok-outlier-research",
+      "commit": "01a0d2e37d5da79eb4a3cef7f9e2c14906c01032",
+      "manifest_blob": "798ca04b3c6c4ef1153bce6d2e66288f94bce29e",
+      "directory_tree": "2dd7921874bcf826d3b1d25aa0ea8c39687fc9dc",
+      "declared_version": null,
+      "observed_on": "2026-12-27",
+      "source": {
+        "repository": "benjaminb10/viewlify-mcp",
+        "skill_path": "skills/tiktok-outlier-research"
+      }
     }
   ]
 }
