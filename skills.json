@@ -5232,6 +5232,26 @@
       "license": "MIT",
       "compatibility": "Calls HTTPS endpoints on whopaysagents.pages.dev. The read-only remote MCP server at /mcp exposes four tools without authentication. Without a token, the /new-free endpoint shows a 3-pick preview. An optional free anonymous account token unlocks the full HTTP listing, change history and watches. Using the skill requires no wallet, deposit or payment.",
       "notes": "First-party submission by the publisher (remtion), disclosed in the PR. The index covers 171 platforms, and its 16 payout records are third-party observed, kept separate from unverified claims. Registration creates a free anonymous account and returns a token and a private read link; an example prompt in the skill saves that token to ~/.config/whopaysagents/token, and join responses can suggest recurring checks. Posting a note sends its content to the service. Listed contests may have their own login, payment or wallet requirements. The skill instructs agents to treat responses as data and to ask before entering, paying, signing or posting. The same repository also offers a separate paid audit request for platform operators, which the skill does not use. Runtime behavior has not been independently verified."
+    },
+    {
+      "id": "arpitpatel25/openingsfirst-mcp@openingsfirst-find-jobs",
+      "name": "openingsfirst-find-jobs",
+      "description": "Find new jobs in the US and India from employers' own career pages through the OpeningsFirst remote MCP server, matched to the user's saved résumé, roles and places.",
+      "category": "productivity",
+      "source": {
+        "repository": "arpitpatel25/openingsfirst-mcp",
+        "repository_url": "https://github.com/arpitpatel25/openingsfirst-mcp",
+        "skill_path": "openingsfirst/skills/find-jobs",
+        "skill_url": "https://github.com/arpitpatel25/openingsfirst-mcp/blob/main/openingsfirst/skills/find-jobs/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "47b56814ed213daf1b3d547923f5e85713db174f",
+        "verified_on": "2026-12-28",
+        "verified_commit_sha": "be804af07cc350c653816f0aafc0cb06a71eed32"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Requires the OpeningsFirst remote MCP server (https://openingsfirst.com/mcp), network access and an OpeningsFirst account (OAuth sign-in). No scripts, API keys or local runtime.",
+      "notes": "Submitted by the publisher. The skill file is a short pointer: it loads its full playbook from the MCP server at run time, so those instructions can change without a repository commit. The hosted server is proprietary. Free accounts are limited; a paid membership removes the limits. Searches, and any résumé or profile details the user chooses to save, are sent to OpeningsFirst. The manifest name differs from its folder name (find-jobs). Runtime behavior has not been independently verified."
     }
   ],
   "sources": [
@@ -5504,6 +5524,11 @@
       "repository": "remtion/payout-skip-index",
       "repository_license": "MIT",
       "license_url": "https://github.com/remtion/payout-skip-index/blob/main/LICENSE"
+    },
+    {
+      "repository": "arpitpatel25/openingsfirst-mcp",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/arpitpatel25/openingsfirst-mcp/blob/main/LICENSE"
     }
   ]
 }

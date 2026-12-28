@@ -4972,6 +4972,18 @@
         "repository": "remtion/payout-skip-index",
         "skill_path": "."
       }
+    },
+    {
+      "skill_id": "arpitpatel25/openingsfirst-mcp@openingsfirst-find-jobs",
+      "commit": "be804af07cc350c653816f0aafc0cb06a71eed32",
+      "manifest_blob": "47b56814ed213daf1b3d547923f5e85713db174f",
+      "directory_tree": "15a364faa16b5f2be1538da4ebf72b8d45a796df",
+      "declared_version": null,
+      "observed_on": "2026-12-28",
+      "source": {
+        "repository": "arpitpatel25/openingsfirst-mcp",
+        "skill_path": "openingsfirst/skills/find-jobs"
+      }
     }
   ]
 }
