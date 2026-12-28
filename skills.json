@@ -2497,8 +2497,8 @@
         "skill_url": "https://github.com/idioma/txguard/blob/main/skills/txguard-preflight/SKILL.md",
         "ref": "main",
         "verified_blob_sha": "3bce36dcf6c62ed1a1645e8984478863f19815da",
-        "verified_on": "2026-12-27",
-        "verified_commit_sha": "031d2be47128dc3f2490c1f73415030ba96cb38c"
+        "verified_on": "2026-12-28",
+        "verified_commit_sha": "03584238cc9e5341312a42916d99112bb1cc0e0b"
       },
       "publisher_type": "first-party",
       "license": "MIT",
