@@ -1,13 +1,20 @@
-# Awesome Agent Skills [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+# Agent Skills Navigator
 
-[![Catalog checks](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/awesome-agent-skills/actions/workflows/catalog.yml)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![GitHub stars](https://img.shields.io/github/stars/MertGedik35/awesome-agent-skills)](https://github.com/MertGedik35/awesome-agent-skills/stargazers)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/brand/logo-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/brand/logo-light.svg">
+  <img alt="Agent Skills Navigator" src="assets/brand/logo-light.svg" width="305">
+</picture>
 
-**The open discovery index for Agent Skills.**
+[![Skills: 266](https://img.shields.io/badge/skills-266-0D9488.svg)](#skill-catalog)
+[![Sources: 54](https://img.shields.io/badge/sources-54-0D9488.svg)](#machine-readable-index)
+[![License: MIT](https://img.shields.io/badge/license-MIT-0D9488.svg)](LICENSE)
+[![Catalog checks](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-0D9488.svg)](CONTRIBUTING.md)
 
-243 individual skills · 43 upstream repositories · 28 categories
+**Stop searching for skills. Let your agent find what it needs.**
+
+266 individual skills · 54 upstream repositories · 28 categories
 
 An independent, human- and agent-readable catalog for the open [Agent Skills standard](https://agentskills.io/). No required framework, model, agent host, installer or cloud service. Every listing points to the original publisher; third-party skills are not copied here.
 
@@ -21,7 +28,7 @@ An independent, human- and agent-readable catalog for the open [Agent Skills sta
 
 ```text
 Before beginning implementation, inspect my project and identify the capabilities actually required.
-Use https://github.com/MertGedik35/awesome-agent-skills to find relevant Agent Skills.
+Use https://github.com/MertGedik35/agent-skills-navigator to find relevant Agent Skills.
 Compare the original sources, compatibility and dated adoption data. Distinguish
 repository stars from skill-level installs. Inspect the exact upstream skill and
 supporting scripts, then install only approved skills into this project's supported
@@ -30,6 +37,16 @@ Record the source and resolved commit, and use the installed skills when relevan
 ```
 
 This works as a text instruction even when an agent does not support installing a discovery skill. Installation and activation depend on your host. See [Agent integration](AGENT_USAGE.md).
+
+## Why this project exists
+
+New agent skills appear every day. Keeping up with GitHub repositories, social media recommendations, and constantly changing popularity metrics shouldn't be a task of its own.
+
+This project started with a simple idea: bring the fragmented Agent Skills ecosystem together in one open, independent place.
+
+It has since evolved beyond a catalog into a discovery and selection infrastructure for both humans and AI agents.
+
+The goal is not to collect the most skills, but to help people and agents find the right ones.
 
 ## Why this index?
 

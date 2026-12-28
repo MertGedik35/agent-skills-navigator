@@ -23,7 +23,7 @@ def summarize(inspection, bundle):
         "skills": len(reviews),
         "files": sum(len(r["inventory"]) for r in reviews),
         "license_candidates": sum(len(r["licenses"]["candidates"]) for r in reviews),
-        "static_signals": sum(len(f["signals"]) for r in reviews for f in r["static"]["files"]),
+        "static_signals": sum(len(f.get("signals") or []) for r in reviews for f in r["static"]["files"]),
         "requirement_signals": sum(len(r["requirements"]["signals"]) for r in reviews),
         "warnings": len(report.get("warnings", [])),
         "generated_files": len(bundle["files"]),
@@ -59,7 +59,7 @@ def format_report(summary, number, candidate, ci, run=None):
         raise ValueError("CI run identity required")
     if ci != "passed" and run is not None:
         raise ValueError("Unexpected CI identity")
-    root = "https://github.com/MertGedik35/awesome-agent-skills"
+    root = "https://github.com/MertGedik35/agent-skills-navigator"
     ci_text = f"[3/3 passed]({root}/actions/runs/{run})" if ci == "passed" else (
         "Awaiting exact-candidate CI" if ci == "pending" else "Not verified; maintainer investigation required")
     rows = [

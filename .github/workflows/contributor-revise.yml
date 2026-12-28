@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   reproduce:
-    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35'
+    if: github.repository == 'MertGedik35/agent-skills-navigator' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -51,7 +51,7 @@ jobs:
         run: python -m scripts.intake_revision_workflow reproduce
   publish:
     needs: reproduce
-    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35' && needs.reproduce.outputs.handoff != ''
+    if: github.repository == 'MertGedik35/agent-skills-navigator' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35' && needs.reproduce.outputs.handoff != ''
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
@@ -90,7 +90,7 @@ jobs:
   review:
     environment: intake-review
     needs: [reproduce, publish]
-    if: github.repository == 'MertGedik35/awesome-agent-skills' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35' && needs.publish.outputs.candidate != ''
+    if: github.repository == 'MertGedik35/agent-skills-navigator' && github.ref == 'refs/heads/main' && github.actor == 'MertGedik35' && github.triggering_actor == 'MertGedik35' && needs.publish.outputs.candidate != ''
     runs-on: ubuntu-latest
     timeout-minutes: 35
     permissions:

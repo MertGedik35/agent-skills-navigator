@@ -19,7 +19,7 @@ from .intake_publish import publish_candidate
 from .intake_review_report import summarize
 from .revision_source import checked_sha, source_location
 
-REPO = "mertgedik35/awesome-agent-skills"
+REPO = "mertgedik35/agent-skills-navigator"
 OWNER = "mertgedik35"
 MAX_HANDOFF = 64 * 1024
 

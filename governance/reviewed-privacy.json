@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "records": [
+    {
+      "git_blob": "1d416e7dc0c53e86db140897cb542f256f82affc",
+      "sha256": "ac36815ebe170386949051358c084f1d2823b80af7cd3034e6c8fcb0b1dee5f9",
+      "rules": ["credential-url"],
+      "finding_count": 1,
+      "context_labels": [
+        "finding-retained",
+        "reserved-documentation-host",
+        "userinfo-loopback-literal",
+        "userinfo-present"
+      ],
+      "provenance": "Pinned negative test fixture; reserved documentation host and loopback userinfo; matched value omitted",
+      "redacted_evidence": "One credential-url finding on a reject-path fixture line; host class reserved-documentation-host; matched value omitted",
+      "source_repository": "spriteai-org/spriteai-skill",
+      "source_commit": "3d859ac421ee480e67b221dde5582ca0cf659fba",
+      "path": "scripts/check.test.mjs",
+      "reviewer": "MertGedik35",
+      "method": "contextual-privacy-review",
+      "decision": "synthetic_non_sensitive"
+    },
+    {
+      "git_blob": "632abc3fd7c93b8a1a37fa3bed36b299c6c49517",
+      "sha256": "18ca5853dca36ca050dda0942cb8235b2f289dedc05679b61b4fbaa04d47ff50",
+      "rules": ["credential-url"],
+      "finding_count": 1,
+      "context_labels": [
+        "finding-retained",
+        "reserved-documentation-host",
+        "userinfo-present"
+      ],
+      "provenance": "Pinned negative page-render fixture rejecting credential-bearing URLs; matched value omitted",
+      "redacted_evidence": "One credential-url finding in a reject-path fixture; host class reserved-documentation-host; matched value omitted",
+      "source_repository": "remtion/payout-skip-index",
+      "source_commit": "bd67db19ff0a5db48775593187c5254c8e90874e",
+      "path": "test/pages.test.mjs",
+      "reviewer": "MertGedik35",
+      "method": "contextual-privacy-review",
+      "decision": "synthetic_non_sensitive"
+    }
+  ]
+}

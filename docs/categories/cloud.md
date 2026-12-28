@@ -1,6 +1,6 @@
 # Cloud & DevOps
 
-[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md)
+[Catalog home](../../README.md) · [Metric methodology](../../METRICS.md) · [Safe installation](../../AGENT_USAGE.md) · [Evidence lookup](../evidence-index.md)
 
 | Skill | What it helps with | Publisher | Reported installs |
 | --- | --- | --- | ---: |

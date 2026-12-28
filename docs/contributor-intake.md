@@ -24,14 +24,14 @@ Replace the SHA placeholders with verified full Git object IDs. Keep the output 
 
 Inspect immutable source revisions, complete inventory, license candidates, static signals and requirements. A successful scan is not a safety certification, license determination or functional evaluation. Unknown or unsupported inputs require manual review. Never fabricate adoption metrics.
 
-Trusted receipts now include a public-safe `acceptance_class` (`routine`, `elevated`, `exceptional` or `blocked`) and static rule IDs. Classification reduces review sorting only. It does not authorize publication or merge, and it does not replace the exact decision digest. Routine contributions may later pass separate publication and merge gates under the versioned standing policy. Elevated, exceptional and blocked contributions require explicit human review. Maintainers can group receipts with `python -m scripts.intake_review_packet RECEIPT.json ...`. See [Risk-based contributor acceptance](acceptance-policy.md).
+Trusted receipts now include a public-safe `acceptance_class` (`routine`, `elevated`, `exceptional` or `blocked`) and static rule IDs. Classification reduces review sorting only. It does not authorize publication or merge, and it does not replace the exact decision digest. Accurately disclosed paid, authentication, optional-install and local-write attributes can remain `routine` when every mandatory check passes. Elevated, exceptional and blocked contributions require explicit human review. Maintainers can group receipts with `python -m scripts.intake_review_packet RECEIPT.json ...`. See [Risk-based contributor acceptance](acceptance-policy.md).
 
 ## Local preparation and publication
 
 Use a trusted checkout containing both exact PR commits, authenticated GitHub CLI, Git credentials for the intended destination, and the pinned maintainer dependencies in requirements-dev.txt. These are maintainer tools only.
 
 ```sh
-python -m scripts.intake_maintainer --repository MertGedik35/awesome-agent-skills --pr PR_NUMBER --bundle intake.json --base-directory . --route maintainer --output approval.json
+python -m scripts.intake_maintainer --repository MertGedik35/agent-skills-navigator --pr PR_NUMBER --bundle intake.json --base-directory . --route maintainer --output approval.json
 ```
 
 Choose fork instead of maintainer only when fork modification is authorized. Review the report and every generated file in approval.json. The candidate must match the independently reconstructed current-main catalog with the submitted additions and newly observed verification dates. The inspection's common ancestor is checked again. The trusted base schema and static metadata scan must pass. Keep both bundles private.
@@ -54,7 +54,7 @@ Reconciliation is read-only and checks the deterministic fallback branch. Public
 
 ## Limits and acceptance
 
-Per-run budgets protect the review process, not catalog size: 200 requests, a cooperative 120-second deadline, 256 KiB per reviewed blob, 2 MiB per skill, 16 MiB aggregate inventory and 16,384 aggregate file entries. Individual requests can exceed the cooperative deadline. Unsupported files or exhausted budgets require manual review. Static scanning cannot establish safety or functional compatibility. License candidates require human interpretation.
+Per-run budgets protect the review process, not catalog size: 200 requests, a cooperative 120-second deadline, 640 KiB per reviewed blob, 3 MiB per skill, 16 MiB aggregate inventory and 16,384 aggregate file entries. Individual requests can exceed the cooperative deadline. Unsupported files, unreviewed binaries, unresolved privacy findings or exhausted budgets remain fail-closed. Identity-bound reviews of completely inspected non-executable images or demonstrably synthetic privacy fixtures can complete inspection; reviewed is not certified. Static scanning cannot establish safety or functional compatibility. License candidates require human interpretation.
 
 Synthetic source tests and disposable local Git repositories do not establish live GitHub fork permissions or credentials. Verify both routes, exact candidate CI and attribution before accepting production operation. Never bypass branch protection. Merge remains a separate gate from publication and candidate CI.
 
@@ -80,7 +80,7 @@ This workflow does not modify contributor branches, close original PRs, send mes
 
 ### Policy-based routine acceptance
 
-**Policy-based routine acceptance** runs after successful intake, refresh or deferred retry, on a bounded schedule, or by owner dispatch on `main`. It uses trusted `main` code, reinspects eligible contributor pull requests, and writes only public-safe receipts. The publication gate may prepare and publish a bounded batch of current `routine` candidates against one `main` SHA. The merge gate is a later job: it reinspects, requires the publication receipt, exact candidate CI, native pull-request CI, provenance and live identities, then merges at most one candidate. Classification alone never authorizes either write. Elevated, exceptional and blocked contributions stay fail-closed for automation. Disable the standing policy with `governance/acceptance-policy.json` or `ACCEPTANCE_AUTOMATION=disabled`. Do not enable GitHub unconditional auto-merge.
+**Policy-based routine acceptance** runs after successful intake, refresh or deferred retry, on a bounded schedule, or by owner dispatch on `main`. It uses trusted `main` code, reinspects eligible contributor pull requests, and writes only public-safe receipts. The publication gate may prepare and publish a bounded batch of current `routine` candidates against one `main` SHA. The automatic queue prefers the longest-waiting eligible fork pull requests. Owner dispatch of this policy workflow uses the same publication gate as scheduled and `workflow_run` activations. The merge gate is a later job: it reinspects, requires the publication receipt, exact candidate CI, native pull-request CI, provenance and live identities, then merges at most one candidate. Classification alone never authorizes either write. Elevated, exceptional and blocked contributions stay fail-closed for automation. Disable the standing policy with `governance/acceptance-policy.json` or `ACCEPTANCE_AUTOMATION=disabled`. Do not enable GitHub unconditional auto-merge.
 
 
 ### Deferred read-only intake
@@ -100,10 +100,10 @@ The explicitly owner-dispatched maintainer route updates one marked block in the
 
 The writable fork route remains an explicit owner-authenticated local publication operation, with exact destination revalidation and compare-and-swap. The default Actions route uses the main repository fallback and never assumes fork write permission. Do not change repository permissions automatically.
 
-Before closing #34, capture the following acceptance evidence:
+Intake acceptance evidence for #34:
 - Successful native catalog CI on the final main and exact review candidate; confirm the unified report and original contributor attribution.
-- Live deferred workflow and allowed artifact provenance; show bounded retries, interrupted-claim recovery and stale-head rejection. Use the existing synthetic 100-submission benchmark for offline capacity, not a requirement to run 100 live jobs. Normal capacity is two concurrent retries, up to four per sweep.
-- Demonstrate writable fork publication with a controlled, owner-authorized test destination and the non-writable fallback on #39; no unsolicited contributor messages or automatic merge.
+- Controlled, reproducible deferred and rate-limit tests covering bounded retries, interrupted-claim recovery, stale-head rejection and artifact provenance. Do not exhaust live API quota to manufacture a provider pause. Use the existing synthetic 100-submission benchmark for offline capacity, not a requirement to run 100 live jobs. Normal capacity is two concurrent retries, up to four per sweep.
+- Demonstrate writable fork publication with a controlled, owner-authorized test destination and the non-writable fallback on #39; no unsolicited contributor messages and no automatic merge outside the standing routine-acceptance policy.
 - Confirm actual repository permissions allow the authorized draft PR creation and CI dispatch. If not, stop and request an explicit owner decision. Do not weaken permissions or branch protection.
 - Record unsupported/unknown checks rather than mark them passed. Review any candidate against current main and exact original head; a previous digest or legacy candidate does not authorize a new publication or merge.
 

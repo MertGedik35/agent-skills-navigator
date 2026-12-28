@@ -39,11 +39,23 @@ class AcceptanceTests(unittest.TestCase):
         self.assertFalse(result["merge_authorized"])
         self.assertEqual(result["next_action"], "owner_review")
 
-    def test_paid_or_credential_signals_are_exceptional(self):
+    def test_disclosed_paid_or_credential_signals_remain_visible_and_routine(self):
         result = classify_report(self.report(reviews=[review(rules=("paid-operation", "credential-transfer"))]))
-        self.assertEqual(result["acceptance_class"], "exceptional")
+        self.assertEqual(result["acceptance_class"], "routine")
+        self.assertEqual(result["signal_rules"], ["credential-transfer", "paid-operation"])
         self.assertIn("paid-operation", result["acceptance_reasons"])
         self.assertFalse(result["publication_authorized"])
+
+    def test_reviewed_binary_and_privacy_statuses_are_complete(self):
+        for status in ("reviewed_binary", "privacy_reviewed"):
+            with self.subTest(status=status):
+                payload = self.report(reviews=[review(file_status=status)])
+                if status == "privacy_reviewed":
+                    payload["reviews"][0]["static"]["files"][0]["signals"] = [
+                        {"rule": "credential-url", "line": 1}]
+                result = classify_report(payload)
+                self.assertEqual(result["acceptance_class"], "routine")
+                self.assertFalse(result["publication_authorized"])
 
     def test_mutable_url_is_elevated(self):
         result = classify_report(self.report(reviews=[review(rules=("mutable-instruction-url",))]))

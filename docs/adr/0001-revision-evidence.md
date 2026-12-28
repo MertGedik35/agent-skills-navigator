@@ -1,6 +1,8 @@
 # ADR-0001: Separate revision and evaluation evidence from discovery
 
-Status: Proposed (2026-12-19)
+Status: Accepted (2026-12-28; proposed 2026-12-19)
+
+The repository owner accepted this design as the implemented evidence foundation. Open-ended external format comparisons and indefinite independent review are not closure conditions. This acceptance is not an independent security audit.
 
 ## Context
 Issues #10–#15 address community feedback about compatibility after upstream, host and model changes. Catalog v1 identifies a reviewed commit and manifest blob, not the complete skill subtree. Adoption observations do not establish functional correctness.

@@ -3,7 +3,8 @@ import hashlib
 import unittest
 
 from scripts.intake_review import review_inventory
-from scripts.intake_static_signals import operational_signals, inspection_disclaimer
+from scripts.intake_static_signals import (
+    descriptive_mentions, operational_signals, inspection_disclaimer)
 from scripts.intake_requirements import requirement_signals
 from scripts.review_public_evidence import review_text
 
@@ -44,6 +45,14 @@ class StaticSignalTests(unittest.TestCase):
                      "persistent-configuration", "paid-operation", "third-party-processing",
                      "external-side-effect"):
             self.assertIn(rule, found)
+
+    def test_pricing_or_api_mentions_are_not_operations(self):
+        text = "See the pricing page and free tier notes. This skill calls the public GitHub API.\n"
+        found = self.rules(text)
+        self.assertNotIn("paid-operation", found)
+        self.assertNotIn("credential-transfer", found)
+        descriptive = {item["rule"] for item in descriptive_mentions(text)}
+        self.assertEqual(descriptive, {"pricing-mention", "api-mention"})
 
     def test_zero_signals_are_not_safety_proof(self):
         self.assertEqual(operational_signals("Use local text only."), [])

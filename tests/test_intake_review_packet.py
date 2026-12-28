@@ -28,7 +28,7 @@ class ReviewPacketTests(unittest.TestCase):
         packet = review_packet([
             {"report": report()},
             public_summary({"report": report(rules=("mutable-instruction-url",))}),
-            {"report": report(rules=("paid-operation",))},
+            {"report": report(rules=("remote-installer",))},
             {"report": report(status="blocked")},
         ])
         self.assertEqual(packet["counts"], {

@@ -7,7 +7,7 @@ from .intake_identity import authenticate_owner
 from .intake_reconcile import reconcile
 from .revision_source import checked_sha
 
-REPO = "mertgedik35/awesome-agent-skills"
+REPO = "mertgedik35/agent-skills-navigator"
 
 
 def main():
