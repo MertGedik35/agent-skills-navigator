@@ -1020,7 +1020,7 @@
     {
       "id": "arpitpatel25/openingsfirst-mcp@openingsfirst-find-jobs",
       "name": "openingsfirst-find-jobs",
-      "description": "Find new jobs in the US and India from employers' own career pages through the OpeningsFirst remote MCP server, matched to the user's saved résumé, roles and places.",
+      "description": "Find new jobs in the US and India from employers' own career pages through the OpeningsFirst remote MCP server, matched to the user's saved resume, roles and places.",
       "category": "productivity",
       "source": {
         "repository": "arpitpatel25/openingsfirst-mcp",
@@ -1035,7 +1035,7 @@
       "publisher_type": "first-party",
       "license": "MIT",
       "compatibility": "Requires the OpeningsFirst remote MCP server (https://openingsfirst.com/mcp), network access and an OpeningsFirst account (OAuth sign-in). No scripts, API keys or local runtime.",
-      "notes": "Submitted by the publisher. The skill file is a short pointer: it loads its full playbook from the MCP server at run time, so those instructions can change without a repository commit. The hosted server is proprietary. Free accounts are limited; a paid membership removes the limits. Searches, and any résumé or profile details the user chooses to save, are sent to OpeningsFirst. The manifest name differs from its folder name (find-jobs). Runtime behavior has not been independently verified."
+      "notes": "Submitted by the publisher. The skill file is a short pointer: it loads its full playbook from the MCP server at run time, so those instructions can change without a repository commit. The hosted server is proprietary. Free accounts are limited; a paid membership removes the limits. Searches, and any resume or profile details the user chooses to save, are sent to OpeningsFirst. The manifest name differs from its folder name (find-jobs). Runtime behavior has not been independently verified."
     },
     {
       "id": "clickhouse/agent-skills@chdb-sql",
