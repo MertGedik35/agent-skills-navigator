@@ -6,15 +6,15 @@
   <img alt="Agent Skills Navigator" src="assets/brand/logo-light.svg" width="305">
 </picture>
 
-[![Skills: 266](https://img.shields.io/badge/skills-266-0D9488.svg)](#skill-catalog)
-[![Sources: 54](https://img.shields.io/badge/sources-54-0D9488.svg)](#machine-readable-index)
+[![Skills: 267](https://img.shields.io/badge/skills-267-0D9488.svg)](#skill-catalog)
+[![Sources: 55](https://img.shields.io/badge/sources-55-0D9488.svg)](#machine-readable-index)
 [![License: MIT](https://img.shields.io/badge/license-MIT-0D9488.svg)](LICENSE)
 [![Catalog checks](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml/badge.svg?branch=main&event=push)](https://github.com/MertGedik35/agent-skills-navigator/actions/workflows/catalog.yml)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-0D9488.svg)](CONTRIBUTING.md)
 
 **Stop searching for skills. Let your agent find what it needs.**
 
-266 individual skills · 54 upstream repositories · 28 categories
+267 individual skills · 55 upstream repositories · 28 categories
 
 An independent, human- and agent-readable catalog for the open [Agent Skills standard](https://agentskills.io/). No required framework, model, agent host, installer or cloud service. Every listing points to the original publisher; third-party skills are not copied here.
 
