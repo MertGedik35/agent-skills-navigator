@@ -2924,6 +2924,26 @@
       "notes": "Processes business contact personal data through an external service. Obtain authorization for data transfers, charges and external writes; prevent unintended campaign outreach, respect suppression lists and applicable privacy and marketing rules. Email verification is not consent. Runtime behavior has not been independently verified."
     },
     {
+      "id": "magicuidesign/magicui@magic-ui",
+      "name": "magic-ui",
+      "category": "frontend",
+      "description": "Choose, install and customize animated React components from the Magic UI registry.",
+      "source": {
+        "repository": "magicuidesign/magicui",
+        "repository_url": "https://github.com/magicuidesign/magicui",
+        "skill_path": "skills/magic-ui",
+        "skill_url": "https://github.com/magicuidesign/magicui/blob/main/skills/magic-ui/SKILL.md",
+        "ref": "main",
+        "verified_blob_sha": "548406eaf80a06825e466bfda4878f5dbac85ee1",
+        "verified_on": "2027-01-02",
+        "verified_commit_sha": "d9bc8c7603c04a8e7a19fdb2573cd33185eec7e8"
+      },
+      "publisher_type": "first-party",
+      "license": "MIT",
+      "compatibility": "Uses React, Tailwind CSS and the shadcn CLI. MCP is optional.",
+      "notes": "Registry lookups use the network. Preview file and dependency changes before installing components."
+    },
+    {
       "id": "mattpocock/skills@code-review",
       "name": "code-review",
       "description": "Review changes against project standards and the originating specification.",
@@ -5334,6 +5354,11 @@
       "repository": "leadsets/leadsets-skills",
       "repository_license": "MIT",
       "license_url": "https://github.com/leadsets/leadsets-skills/blob/main/LICENSE"
+    },
+    {
+      "repository": "magicuidesign/magicui",
+      "repository_license": "MIT",
+      "license_url": "https://github.com/magicuidesign/magicui/blob/main/LICENSE.md"
     },
     {
       "repository": "mattpocock/skills",
